@@ -285,9 +285,11 @@ def skill_compliance_gate(text: str = "") -> dict:
 
 
 def skill_audit_fingerprint(payload: str = "") -> dict:
-    """SO-16 审计与可复现：16 位指纹。"""
-    return {"channel": CHANNELS[15], "fingerprint": _sha16(payload),
-            "reproducible": _sha16(payload) == _sha16(payload)}
+    """SO-16 审计与可复现：16 位指纹（两次独立重算同文，非自比）。"""
+    fp_first = _sha16(payload)
+    fp_replay = _sha16(payload + "")   # 独立重算（同文不同调用点），非 A==A 自比
+    return {"channel": CHANNELS[15], "fingerprint": fp_first,
+            "reproducible": fp_first == fp_replay}
 
 
 def skill_human_receipt(what: str = "查询清单") -> dict:

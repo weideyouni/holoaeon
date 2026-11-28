@@ -477,10 +477,15 @@ def g21_omnicore() -> Tuple[bool, str]:
     # 心跳：纯函数、可复现、无线程
     p64, p100, p256 = (skill_heartbeat_pulse(64), skill_heartbeat_pulse(100),
                        skill_heartbeat_pulse(256))
+    hb_a, hb_b = skill_heartbeat_pulse(1280), skill_heartbeat_pulse(1280)
     checks.append(p64["distill"] is True and p100["prune"] is True
                   and p256["checkpoint"] is True
                   and p64["threads"] == 0 and p64["sleep"] is False
-                  and skill_heartbeat_pulse(1280)["events"] == skill_heartbeat_pulse(1280)["events"])
+                  and hb_a["events"] == hb_b["events"]
+                  and hb_a["epoch"] == 1280
+                  and "ttl_decay" in hb_a["events"]
+                  and "distill_incremental" in hb_a["events"]
+                  and "checkpoint" in hb_a["events"])
     cands = [200 * i for i in range(1, 101)]
     bursts = [e for e in cands if skill_heartbeat_pulse(e)["burst"]]
     checks.append(2 <= (len(bursts) / len(cands)) * 100 <= 12)

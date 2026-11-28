@@ -1,0 +1,166 @@
+{
+ "batch": "V103",
+ "date": "2026-11-28",
+ "doc_pins": {
+  "test_v22_eng_skills": "448ad6e8f1ed9025",
+  "test_v64_hangover_zero": "2eedca75db5c615f",
+  "test_v70_prehistory_criteria": "d7f792d981c783cd",
+  "test_v84_tautology_golden_watch": "4ddd3e950885905c"
+ },
+ "doc_version": "0.9.103",
+ "doc_version_before": "0.9.102",
+ "env_lesson": "主套唯一入口 python -m unittest discover -s tests（cwd=holoaeon 仓根；带 -t . 会 ImportError not importable）；claims_gate 的 expected 取自最新回执自身 doc_version，故递版后先落 doc_version=0.9.103 回执对齐 readback 再复跑；SUMS 覆盖 holoaeon/fusion_upgrade/protocol.py 等活缺陷修法文件，改字节须同批重建该行（LF 归一化）；PHC-2025 pin 钉 README.zh-CN.md 全文 sha16，改 ZH 字节须随源重钉；SUMS 不含 spec.py / README 双语 / 四测试 / 回执；一次性脚本同一 old 串多处出现时 count==1 断言会炸，须用键锚点。",
+ "executor": "doubao-work mainagent (local windows powershell)",
+ "genome_change_class": "doc_version_advance",
+ "global_load": {
+  "head_match": "10/10",
+  "issues": 0,
+  "result": "PASS",
+  "status_file": "holoaeon_lathe/GLOBAL_LOAD_STATUS_20261122.json",
+  "note": "PASS 读数取自 2026-11-22 STATUS 的历史值；本批 FG-V3 记忆回填（FR2-04/FR2-05）后会刷新 STATUS/LOAD 头部，刷新前不虚称已对齐。"
+ },
+ "honest_boundaries": [
+  "主套五条派生红同根于 readback_consistent doc_version 失配（expected 取自 v102 回执 0.9.102，readback 实测 0.9.103），落本回执对齐后转绿；落盘前不虚记 0 红",
+  "DT-04 判据为 exact/lag 双档（PE head 等于 HEAD 或 HEAD~1），兄弟仓六仓 head=null 属各仓自身收口范围，forgaeon 不越权代回填",
+  "cluster 九仓 51/51 只在本机 PowerShell 验真；托管 CI 按诚实降级口径只跑 self + V3 lint，不虚称九仓已过",
+  "探针能力边界：DT-07 为已知病型双独立 AST 机检；豁免 4 处为人工判读快照 append-only（PROBE_EXEMPTIONS），豁免非静默",
+  "评分数值（89.96 等）为外部指针，按零评分纪律不入账；V2 六项状态如实回填 done 4 + partial 2",
+  "五地不虚称 5of5：S1 本地、S2 Gitee、S3 GitHub、S4 vector-sea 编号件、S5 HF 各自实测分列，网络失败如实记 BLOCKED",
+  "零剂量、合规红线、本地 PowerShell、不 force／不改写历史、令牌明文不入库文件"
+ ],
+ "main_suite_after": {
+  "before_vs_after": "red 5 -> 0；ran 2415 不变；skipped py313 0 / py311 3 不变",
+  "attribution": "五红同根于 readback_consistent：回执 doc_version 对齐 0.9.103 后 expected 同步，五条派生面全绿，无第二条病源。",
+  "py311": {
+   "failures": 0,
+   "ran": 2415,
+   "errors": 0,
+   "skipped": 3,
+   "seconds": 54.743,
+   "rc": 0,
+   "verdict": "OK",
+   "red_ids": []
+  },
+  "py313": {
+   "failures": 0,
+   "ran": 2415,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 44.449,
+   "rc": 0,
+   "verdict": "OK",
+   "red_ids": []
+  }
+ },
+ "main_suite_before": {
+  "attribution": "五红同根于 readback_consistent：expected 取自最新回执 v102 doc_version=0.9.102，readback spec 实测 0.9.103 失配；五条主套 FAIL 为该红的派生面，无独立第二病源。落 v103 回执后 expected 对齐 0.9.103，预期五条转绿。",
+  "failures": 5,
+  "ran": 2415,
+  "errors": 0,
+  "py313": {
+   "failures": 5,
+   "ran": 2415,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": null,
+   "rc": 1
+  },
+  "py311": {
+   "failures": null,
+   "ran": null,
+   "errors": null,
+   "skipped": 3,
+   "seconds": null,
+   "rc": null
+  },
+  "red_ids": [
+   "test_v75_claims_gate.TestReadback.test_06_baseline_green",
+   "test_v77_registry_coverage.T8RealRepoEightFaces.test_real_repo_pass",
+   "test_v77_registry_coverage.T9SelfDigestAndReport.test_report_has_all_faces",
+   "test_v85_ci_step_names.TestNoRegression.test_n3_other_faces_still_pass",
+   "test_v88_p2c_supply.TestV88SupplyChain.test_gate_green_real"
+  ]
+ },
+ "notes": [
+  "FG-V3：forgaeon 锻闸 V3 同仓升级（ring28 不变、不建新仓不占新号）——病型库扩充 DT-07（双独立 AST 探针）与 DT-08（全量指纹复算）；self 硬项 16（红 0/skip 0）、核心闸 29/29、批总闸 51/51（core 29 + ledger 11 + README 锁 11）、单测 46 例；forge_gate 三通道 阳性 9/9 红 + 阴性 8/8 绿；cluster 九仓 活缺陷 6（全 DT-04 head STALE）/ DT-07+08 修后 4/0 / 豁免披露 4（exempt 2 + observe 2，append-only）/ 冻结披露 3（resolved 3）",
+  "三对账 TRIAD_RECONCILE：FR2-03 netaeon:221 双命中先证红后修复（FRZ-03 resolved）；FR2-04 DT-04 head 漂检 exact/lag 双档 + 记忆登记刷新；FR2-05 执行端记忆回填；FR2-06 CI 诚实降级不虚称九仓",
+  "首扫判例：15 命中人工逐条判读 = 真缺陷 11 + 误报 2 + 边界 2；扫得出≠全是病 与 扫不出≠没有病 同列；兄弟仓活缺陷 11 处修法（holoaeon 4 / netaeon 6 / polisaeon 1），豁免 4 处不改",
+  "DOC 递版 0.9.102→0.9.103；四测试同批重钉；genesis.spec_sha256_measured 重钉新 spec；PHC-2025 pin 随 README.zh 台账行重算；registry self_digest 重算回填；test_fg2 退役 docs legacy"
+ ],
+ "readme": {
+  "en": {
+   "bytes": 244234,
+   "lines": 2164,
+   "sha16": "5ee7d6a905b6497d",
+   "ledger": "Latest V103"
+  },
+  "zh": {
+   "bytes": 196194,
+   "lines": 1526,
+   "sha16": "9efd4ca52667efd2",
+   "ledger": "最新 V103"
+  }
+ },
+ "receipt_position_note": "pass-1：先落 doc_version=0.9.103 解 claims_gate doc_version_spec 与主套五条派生红；pass-2：双解释器实测秒数/verdict、claims_gate digest、SUMS 与 v3_gate 读数回填。本文件不属 SHA256SUMS。",
+ "registration_readback": {
+  "claims_registry_json": {
+   "bytes": 26962,
+   "sha16": "44b5e3f67215d174"
+  },
+  "claims_self_digest": "ff89eaa258b9d2ab",
+  "genome_dna_json": {
+   "bytes": 13456,
+   "sha16": "1840c041e98d3289"
+  },
+  "genome_spec_sha256_measured": "20bb0bbf86ce5be7c4562688f68fa1df3d1797eb4a0b17766e48cd780f3b73a8",
+  "ledger_sources_doc_version": {
+   "as_of": "2026-11-28",
+   "observed": "0.9.103"
+  },
+  "genome_hash_note": "verification_measured.genome_hash 与 genome_revision 本批未动（只依赖 axioms/homology/loci）；仅 spec_sha256_measured 重钉。"
+ },
+ "repo": "holoaeon",
+ "repo_path": "F:\\doubaowork\\holoaeon",
+ "schema": "holoaeon.receipt/v1",
+ "spec": {
+  "bytes": 30028,
+  "doc_version": "0.9.103（designed（单机批处理无长驻并发路由场景）；WAL 预归航采纳（append-only 账两态、replay 扩容后逐条重路由）；批总闸 54/54（网 20+匹配 16+扩容 10+账本 6+README 锁 2），unittest 50/50 py313/py311 双过；节点注册表 v2 版本机制启用（19 节点结构不动，v3+ 待碳基点单）；NA-V1 旧件归档 docs/（三 .bak 依 .gitignore 本地留存 + README_NA-V1.md 入库）；V90（NA-V1 纪元族第五员建仓）在先：netaeon 打捞之网独立仓 F:\\doubaowork\\netaeon 首笔 663fa67（10 files / 1110 insertions，master，tracked 10 / commits 1）——19 节点归航路由网（18 仓 C01-C18 指针 import salvage_gate.DIMENSIONS + mirraeon 第 19 节点 MIR）× 25 机制轴边坐标系（指针 import meridian_link.KERNEL_MECHANISMS 零复制）；网=路由不是仓库（名字主键、零评分、确定性双向子串路由可回测）；仓内实跑：net_core 15/15 + project_match 16/16 + net_ledger 6/6 + README 锁 2 = 批总闸 39/39，unittest 28/28 py311/py313 双过（纯标准库，holoaeon 仅指针基座）；基座侧：README.md 两处增量插入（§0.8 纪元族五员 bullet + C18 段末 netaeon 整段，229497→230528B / 2099→2116 行，不覆写纪律）过 check_sums 362/0 与 readme_claims PASS mismatch=0；装载六仓（GLOBAL_LOAD repos 五→六 + loader REPOS 硬编码 + STATUS head_match 6/6 PASS issues=0）；CTUP N7 增补 netaeon_note/netaeon_facts，sites 三仓→四仓；project_registry 六项目（history 末条 NA-V1 实测改写）；PROJECT_ENTRY.json 未建（投喂八步未列，待碳基点单）；远端 Gitee/GitHub/HF 均未建（本批仅 S1 本地）；A 类 7 项一条未动；V89-I（MR-V8）/V89-H（MR-V7）/V89-G（MR-V6）/V89-F（MR-V5）/V89-E（MR-V4）/V89-D（MR-V3）在先；VERSION/layers/PACK_ORDER 冻结维度全未动）",
+  "md5_16": "aca4fe06f368b96f",
+  "sha256": "20bb0bbf86ce5be7c4562688f68fa1df3d1797eb4a0b17766e48cd780f3b73a8"
+ },
+ "sub_batch": "FG-V3",
+ "updated_at": "2026-11-28T00:00:00+08:00",
+ "verification": {
+  "check_sums": {
+   "mismatches": [],
+   "ok": true,
+   "total": 363
+  },
+  "checklist_entries": 363,
+  "claims_gate_rerun": "PASS (mismatch 0) — 本回执落地后复跑；digest 341ee53f47ea5987；13 面全绿；totals doc_claims=21 historical=3 narrative=9 regulation_pins=7；chain_position 25/25；constants 30；readback doc_version_spec=0.9.103",
+  "genome_dna_gate": "PASS（pass=true，problems=[]）",
+  "redline": 160,
+  "unittest_errors": 0,
+  "unittest_failures": 0,
+  "unittest_main": 2415,
+  "unittest_main_py313": {
+   "failed": 0,
+   "ran": 2415,
+   "rc": 0,
+   "skipped": 0,
+   "verdict": "OK",
+   "seconds": 44.449
+  },
+  "unittest_main_py311": {
+   "failed": 0,
+   "ran": 2415,
+   "rc": 0,
+   "skipped": 3,
+   "verdict": "OK",
+   "seconds": 54.743
+  },
+  "unittest_note": "双解释器同值 2415：py313 2415 OK 44.449s；py311 2415 OK (skipped=3) 54.743s。五条派生红随本回执落地消红（py313 复跑 rc=0）。附带 1 条 Temp 临时目录 FileNotFoundError 为测试自身清理噪音，不阻断。",
+  "unittest_skipped": 3,
+  "v3_gate": "OK（34/34 PASS；A12 SUMS 363 条复算一致，mismatches=[]；A13 ci.yml↔ci_preflight，A14 恒真金哨）"
+ }
+}

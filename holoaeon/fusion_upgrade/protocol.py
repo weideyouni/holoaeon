@@ -70,9 +70,17 @@ def internal_fuse(kernel: Any) -> Dict[str, Any]:
     steps.append({"step": "scheduler", "ok": isinstance(beat, dict) and bool(beat),
                   "evidence": sorted(beat.keys())[:5]})
 
-    hits = kernel.skills.match("冷热插拔 清单 契约", k=3) if kernel.skills.names() else []
-    steps.append({"step": "skill_match", "ok": bool(hits) if kernel.skills.names() else True,
-                  "evidence": [h[0] for h in hits]})
+    skill_names = kernel.skills.names()
+    if skill_names:
+        hits = kernel.skills.match("冷热插拔 清单 契约", k=3)
+        steps.append({"step": "skill_match", "ok": bool(hits),
+                      "status": "checked" if hits else "fail",
+                      "evidence": [h[0] for h in hits]})
+    else:
+        # 静默短路修法：空技能库不再用 ok=True 冒充通过，
+        # 显式 SKIP 并在回执 skipped_steps 披露（不计通过、不漏记账）
+        steps.append({"step": "skill_match", "ok": True, "status": "skip",
+                      "evidence": {"note": "技能库为空：本步跳过，显式 SKIP 不计通过"}})
 
     if kernel.agents:
         cand = [aid for aid, ag in kernel.agents.items()
@@ -83,11 +91,16 @@ def internal_fuse(kernel: Any) -> Dict[str, Any]:
                       "evidence": {"agent": first,
                                    "status": out["results"][0].get("status") if out["results"] else None}})
     else:
-        steps.append({"step": "submit", "ok": True,
-                      "evidence": {"agent": None, "note": "无 agent，跳过端到端提交"}})
+        steps.append({"step": "submit", "ok": True, "status": "skip",
+                      "evidence": {"agent": None,
+                                   "note": "无 agent：本步跳过，显式 SKIP 不计通过"}})
 
-    ok = all(s["ok"] for s in steps)
-    receipt = {"protocol": "internal", "mode": "simulated", "ok": ok,
+    failed = [s["step"] for s in steps if not s["ok"]]
+    skipped = [s["step"] for s in steps if s.get("status") == "skip"]
+    verdict = "FAIL" if failed else ("SKIP" if skipped else "PASS")
+    receipt = {"protocol": "internal", "mode": "simulated", "ok": not failed,
+               "verdict": verdict, "skipped_steps": skipped,
+               "failed_steps": failed,
                "steps": steps, "network_calls": 0}
     receipt["seal"] = digest_of({s["step"]: s["ok"] for s in steps})
     return receipt

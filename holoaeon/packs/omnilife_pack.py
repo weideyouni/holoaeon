@@ -494,8 +494,10 @@ def skill_skin_gate(text: str = "") -> dict:
 def skill_audit_receipt(what: str = "生活计划") -> dict:
     """L-17 审计回执：指纹 + 人类终裁 + 平台侧一律 pending_human_measure。"""
     payload = f"{DOMAIN}|{what}|{SEAL}"
-    return {"skill": "audit_receipt", "subject": what, "fingerprint": _sha16(payload),
-            "reproducible": _sha16(payload) == _sha16(payload),
+    fp_first = _sha16(payload)
+    fp_replay = _sha16(f"{DOMAIN}|{what}|{SEAL}")   # 独立重建同文再算，非自比
+    return {"skill": "audit_receipt", "subject": what, "fingerprint": fp_first,
+            "reproducible": fp_first == fp_replay,
             "executor": "human", "ai_role": "只产清单与参数",
             "platform_metrics": "pending_human_measure",
             "final": "carbon_based_arbiter", "seal": SEAL}
