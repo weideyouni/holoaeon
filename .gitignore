@@ -54,3 +54,8 @@ holoaeon_memory/
 # 备份残件（V85 / HA-2）：.bak 一律不入库，历史备份移到仓外 _holoaeon_devtools/backups/
 *.bak
 *.bak_*
+
+# FG-V3 followup：分拣裁 skip 的备份目录与旧 push 日志（本地证据，不入库）
+_backup_*/
+bak_holo_red/
+reports/*_push_v11.log
