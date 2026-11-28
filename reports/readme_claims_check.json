@@ -2,7 +2,7 @@
  "schema": "README-CLAIMS-CHECK-v1.0",
  "measured": {
   "doc_version": "0.9.103",
-  "head": "e421e1c",
+  "head": "a61fea0",
   "unittest_main": 2415,
   "unittest_v3": 11,
   "unittest_verax": 21,
