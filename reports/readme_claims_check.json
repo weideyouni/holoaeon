@@ -2,7 +2,7 @@
  "schema": "README-CLAIMS-CHECK-v1.0",
  "measured": {
   "doc_version": "0.9.103",
-  "head": "a61fea0",
+  "head": "2ba95db",
   "unittest_main": 2415,
   "unittest_v3": 11,
   "unittest_verax": 21,
@@ -10,7 +10,7 @@
   "v3_gate": "OK",
   "redline_files": 160,
   "redline_violations": 0,
-  "sums_total": 380,
+  "sums_total": 423,
   "sums_ok": true
  },
  "readme": {
@@ -35,7 +35,7 @@
    },
    {
     "claim": "清单条数",
-    "readme": "380 条 0 不匹配",
+    "readme": "423 条 0 不匹配",
     "measured": "True",
     "verdict": "MATCH"
    },
@@ -85,7 +85,7 @@
    },
    {
     "claim": "清单条数",
-    "readme": "380 条 0 不匹配",
+    "readme": "423 条 0 不匹配",
     "measured": "True",
     "verdict": "MATCH"
    },

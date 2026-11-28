@@ -128,19 +128,19 @@
   "repo": {
     "README.md": {
       "bytes": 244234,
-      "sha256": "93a53029af2297fcc84df022466b516590bf4d07137d3881d93a39701caedbe5"
+      "sha256": "948c772a779d5b50f2d9e0a5a387a146c33b082025481bee206fb5ef23ca619a"
     },
     "README.zh-CN.md": {
       "bytes": 196226,
-      "sha256": "b4bb338783c15d246910f18747a2b92be7732aef1aa8d41b3ac6583e3d79b778"
+      "sha256": "08c5fffdd26e0d4b97a9c210ac97c85da263ca76e9bce0c0043a43f925998060"
     },
     "README_FUSION_V4_20261102.md": {
       "bytes": 56256,
       "sha256": "faa420e7a225b76e556d66e7616bba53f1409e0c0575f4abbb3286086cbd4afa"
     },
     "SHA256SUMS": {
-      "bytes": 36035,
-      "sha256": "f0eb73c73044c62692afecfd7461cb796e17c1c9452e18395461b7ad4f03985d"
+      "bytes": 40350,
+      "sha256": "ed1abd7e6f8b88b4ac17f320d57105e698a80a8e54055eb2bf2ae1e118b2600a"
     },
     "data/B0_基线票据_v4fusion.md": {
       "bytes": 6662,
@@ -291,8 +291,8 @@
       "sha256": "e156699ed4bc7384aacda951b33eb8e746b5e80fc9399c913c00e2aa2c9f0c54"
     },
     "data/dual_repo_sums.json": {
-      "bytes": 2749,
-      "sha256": "38d6fedbbcf5f8f323fb4b22a163c51cc47bf440123375c4b96a03be8c98e7da"
+      "bytes": 2784,
+      "sha256": "4544302aa0092a82b568357f942bedb6128bc5078267087ed1870b50adcd5b87"
     },
     "data/extension_slots.json": {
       "bytes": 6540,
@@ -431,8 +431,8 @@
       "sha256": "565ba9e7b69b4a04685ab381621c37eb5fe86af4753337b0f0bba12f739123fe"
     },
     "holoaeon/fusion_upgrade/dual_sync.py": {
-      "bytes": 12914,
-      "sha256": "485b1848c4520a9c4bbe9ab6f7ff2ba934d1e523bf308b08110da16b6fedf2b8"
+      "bytes": 13233,
+      "sha256": "c5307929beb00a12f4c00e9058d08bad66cfd8abf507b90a61f605a053965acf"
     },
     "holoaeon/fusion_upgrade/external_skill_registry.py": {
       "bytes": 6302,
@@ -492,7 +492,7 @@
     },
     "reports/b8_dual_sync.json": {
       "bytes": 612,
-      "sha256": "e97dbffe16b6cf2af73d21c1f3aab45914b13d2bacd513e789ed59886bb90992"
+      "sha256": "360e90e6c864c701ce31f1006c74d3dc3092085b0532616d96897348d482b0a8"
     },
     "reports/contract_v1_check.json": {
       "bytes": 635,

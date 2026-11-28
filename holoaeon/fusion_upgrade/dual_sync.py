@@ -72,6 +72,10 @@ SUMS_EXCLUDES = (
     "reports/daily_gate_20261103.json",
     "reports/feishu_fetch.json",
     "reports/feishu_v3_fetch.json",
+    # FG-V3 followup：127 件历史投喂/回执入库后，build_sums 按 tracked 全集重建，
+    # reports/ci_preflight.json 被 ci_preflight.py 每次运行重写（:56 DEFAULT_OUT），
+    # 属运行期产物，入清单必红 → 与 v44/b8/b9/readme_claims 同族排除。
+    "reports/ci_preflight.json",
 )
 
 
