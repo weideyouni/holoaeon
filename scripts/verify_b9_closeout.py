@@ -11,7 +11,7 @@
   V6  判据里不含形容词型判据（更完美/极致/最优/显著提升/最大程度）
   V7  交付 zip 在位，sha16 与 reports/b9_closeout.json 一致
   V8  五地清单 package 含 zip、missing=0
-  V9  v3_gate 32/32 且 A1 三数 = 25/47/9
+  V9  v3_gate 全绿（≥32 条）且 A1 三数 = 25/47/9
   V10 B8 双仓校验 11/11
   V11 DNA 版本为 V1.2（清单 dna_id 与机读件一致）
   V12 规格版本仍为 0.9.1
@@ -129,7 +129,8 @@ def check_v3_gate():
         return False, "gate json missing"
     a1 = next((c for c in gate.get("checks", []) if c.get("id") == "A1"), None)
     detail = a1.get("detail") if a1 else None
-    ok = gate.get("passed") == gate.get("total") == 32 and gate.get("failed") == []
+    # 判据随闸扩容：V3.0 时代 32 条，A14.1 后 34 条；只锁「全绿且不少于 32」，锁定 A1 三数。
+    ok = gate.get("passed") == gate.get("total") and (gate.get("total") or 0) >= 32 and gate.get("failed") == []
     ok = ok and detail == {"agents": 25, "skills": 47, "packs": 9}
     return bool(ok), "passed=%s total=%s a1=%s" % (gate.get("passed"), gate.get("total"), detail)
 
@@ -164,7 +165,7 @@ CHECKS = [
     ("V6", "判据无形容词", check_no_adjectives),
     ("V7", "zip sha16 与出票一致", check_zip),
     ("V8", "清单含 zip 且 missing=0", check_manifest),
-    ("V9", "v3_gate 32/32", check_v3_gate),
+    ("V9", "v3_gate 全绿（≥32 条）", check_v3_gate),
     ("V10", "B8 双仓 11/11", check_b8),
     ("V11", "DNA V1.2 一致", check_dna),
     ("V12", "spec 0.9.1", check_spec),

@@ -57,6 +57,13 @@ SUMS_EXCLUDES = (
     "reports/b9_closeout.json",
     "reports/b9_closeout_check.json",
     "reports/ivsa_recon.json",
+    # V4.4-B1 收尾：reports/v44_model_gateway_check.json 由 verify_v44 每次重写
+    # （A11 记录 prev_run，天然非幂等），静态清单收录必红；与 b8/b9/five_site 同族
+    # 归为「写型校验器自写回执」，清单与五地基线双向排除（five_site_dna.REPO_FILES 同步）。
+    "reports/v44_model_gateway_check.json",
+    # V4.4-B1 同批：reports/readme_claims_check.json 由 readme_claims_check.py 每次重写
+    # （内含实测计数与逐行 MATCH/MISMATCH），静态清单收录必红，归运行期产物。
+    "reports/readme_claims_check.json",
     # V78b · P0-B：以下 5 条是运行期产物（3 条未跟踪 + 2 条被 .gitignore 命中），
     # 云端 checkout 上不存在，入清单必红；排除与 check_sums 的 untracked/ignored
     # 判据双向配合——闸拦新增，清单不再收录存量。

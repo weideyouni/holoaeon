@@ -13,7 +13,7 @@
   "evidence_class": "simulated",
   "gates": {
     "b8_dual_sync": "11/11 PASS",
-    "v3_gate": "32/32"
+    "v3_gate": "34/34"
   },
   "ledger": {
     "batches": [
@@ -39,7 +39,7 @@
     "dna_id": "SG-DNA-FIVE-SITE-SYNC-V1.2",
     "missing": 0,
     "package": 28,
-    "repo": 171
+    "repo": 169
   },
   "risk_rows": 12,
   "zip": {

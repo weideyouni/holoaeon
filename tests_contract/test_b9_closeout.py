@@ -54,10 +54,14 @@ class TestB9Closeout(unittest.TestCase):
     def test_08_sums_excludes_b9_manifest_like(self):
         excluded = set(DS.SUMS_EXCLUDES)
         # V78b：+5 条运行期产物（3 未跟踪 + 2 gitignore），10 → 15
-        self.assertEqual(len(excluded), 15)
+        # V4.4-B1 收尾：+1 条写型校验器自写回执（v44_model_gateway_check），15 → 16
+        # V4.4-B1 同批：+1 条 readme_claims_check（每次重写含实测计数），16 → 17
+        self.assertEqual(len(excluded), 17)
         for rel in ("data/B9_收口票据.md", "reports/b9_closeout.json",
                     "reports/b9_closeout_check.json", "reports/five_site_manifest.json",
-                    "reports/daily_gate.json", "reports/feishu_fetch.json"):
+                    "reports/daily_gate.json", "reports/feishu_fetch.json",
+                    "reports/v44_model_gateway_check.json",
+                    "reports/readme_claims_check.json"):
             self.assertIn(rel, excluded)
 
     def test_09_spec_version_locked(self):

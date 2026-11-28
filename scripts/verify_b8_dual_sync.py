@@ -63,7 +63,9 @@ def main() -> int:
     add("V3", desc.get("dimension_contract") == {"agents": 25, "skills": 47, "packs": 9},
         desc.get("dimension_contract"))
 
-    v = DS.verify_sums(ROOT, sums_text) if sums_text else {"ok": False, "checked": 0}
+    # V78b 口径修正：holoaeon 侧清单自 V78b 起是「文本 LF 归一化 + 二进制原字节」，
+    # 复算必须同口径传 lf_caliber=True；否则 Windows CRLF 工作区会把 CRLF 文本件判成 bad_sha。
+    v = DS.verify_sums(ROOT, sums_text, lf_caliber=True) if sums_text else {"ok": False, "checked": 0}
     v["extra"] = []  # 同仓受管目录已全量入清单，extra 仅用于跨仓
     add("V4", v["ok"] and v["checked"] >= 150 and not v["missing"] and not v["bad_sha256"],
         {"checked": v["checked"], "missing": len(v["missing"]), "bad": len(v["bad_sha256"])})

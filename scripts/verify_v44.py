@@ -65,7 +65,12 @@ WRITER_PREFIXES = ("verify_", "build_", "check_", "gen_")
 # 五地清单由 five_site_dna.py 自己写自己（无 verify_/build_ 前缀），单列登记；
 # 其余 reports/*.json（如 gate_b0_v4.json / b7_gates.json）是数据闸，不属自写回执，
 # 仍逐条判漂移——否则 A10 会连「闸数据被改」一起放过。
-EXTRA_SELF_REPORTS = {"reports/five_site_manifest.json": "scripts/five_site_dna.py"}
+EXTRA_SELF_REPORTS = {
+    "reports/five_site_manifest.json": "scripts/five_site_dna.py",
+    # V4.4-B1 收尾：v44 自写回执已从 five_site_dna.REPO_FILES 移出（入 SUMS_EXCLUDES），
+    # 派生候选不再覆盖它，故在此单列登记，A10 的 prev/curr 差分照旧生效。
+    "reports/v44_model_gateway_check.json": "scripts/verify_v44.py",
+}
 _SELF_REPORTS_CACHE: Dict[str, str] = {}
 
 

@@ -108,7 +108,7 @@ REPO_FILES = [
     "reports/b7_admission_check.json",
     "reports/b7_gates.json",
     "reports/b8_dual_sync.json",
-    "reports/b8_dual_sync_check.json",
+    # reports/b8_dual_sync_check.json 由 verify_b8 每次重写，与 SUMS_EXCLUDES 同口径归运行期产物，不入基线。
     "reports/contract_v1_check.json",
     "reports/contract_v1_interop.json",
     "reports/gate_b0_v4.json",
@@ -195,7 +195,8 @@ REPO_FILES = [
     "holoaeon/fusion_upgrade/model_gateway.py",
     "scripts/verify_v44.py",
     "tests_contract/test_v44.py",
-    "reports/v44_model_gateway_check.json",
+    # V4.4 自写回执（reports/v44_model_gateway_check.json）不入基线：verify_v44 每跑一次
+    # 都会重写（A11 记录 prev_run），与 SHA256SUMS 的 SUMS_EXCLUDES 同口径归为运行期产物。
     # ---- V4.5-B1 本地运行时联调（5 件）
     "data/V4.5_本地运行时联调票据.md",
     "scripts/live_gateway_probe.py",
