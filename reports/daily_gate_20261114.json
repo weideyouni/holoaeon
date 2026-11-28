@@ -1,0 +1,140 @@
+{
+  "ticket": "daily_gate_20261114",
+  "task_id": 14761733914370,
+  "generated_at": "2026-11-14T09:08:59",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": "WIN-PIB9JHIKQ43 / client:1044603:1976275916818668 / Windows PowerShell 7.6.4",
+  "python": "3.13.16",
+  "git_head_short": "e391157",
+  "git_head_prev_short": "034f8ba",
+  "git_head_subject": "V79 回执 CI 记录校准：509d20e->43528852884 / f8db323->43529079694",
+  "git_dirty_lines": 108,
+  "evidence_class": "simulated",
+  "doc_version": "0.9.3",
+  "spec_doc_version": "0.9.74",
+  "verdict": "RED",
+  "gates": [
+    {
+      "id": 1,
+      "name": "v3_gate",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 33,
+      "total": 33,
+      "elapsed_s": 0.71,
+      "status": "PASS",
+      "exit_code": 0,
+      "a1_detail": {
+        "agents": 25,
+        "packs": 9,
+        "skills": 47
+      },
+      "expected": "32/32 且 A1=25/47/9",
+      "match": false,
+      "a1_match": true,
+      "note": "闸门自身 33/33 全 PASS（failed=[]，verdict=PASS），A1 维度锁一致；仅检查项总数由 32 增至 33（新增 A13.1 ci.yml ↔ ci_preflight 双向对齐），与验收口径 32 不符"
+    },
+    {
+      "id": 2,
+      "name": "unittest",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 1981,
+      "total": 1981,
+      "elapsed_s": 61.75,
+      "status": "PASS_TESTS_COUNT_MISMATCH",
+      "exit_code": 0,
+      "raw": "Ran 1981 tests in 60.801s / OK",
+      "expected": "34 OK",
+      "match": false,
+      "first_run": null
+    },
+    {
+      "id": 3,
+      "name": "launch_selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 25,
+      "total": 25,
+      "elapsed_s": 0.31,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "25/25",
+      "match": true
+    },
+    {
+      "id": 4,
+      "name": "skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.37,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "passed=17",
+      "match": true
+    },
+    {
+      "id": 5,
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": 156,
+      "total": 156,
+      "elapsed_s": 0.5,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "扫描文件数：156 / 结果：干净（零违规）",
+      "expected": "零违规",
+      "match": true
+    },
+    {
+      "id": 6,
+      "name": "fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.24,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "结果：17/17 全绿",
+      "expected": "17/17",
+      "match": true
+    },
+    {
+      "id": 7,
+      "name": "ivsa_main",
+      "cmd": "python main.py @ integrative-rehab-vsa",
+      "passed": 21,
+      "total": 21,
+      "elapsed_s": 0.68,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "expected": "21/21",
+      "match": true
+    }
+  ],
+  "failures": [
+    {
+      "gate": 2,
+      "item": "单测计数",
+      "expected": "34 OK",
+      "actual": "1981 tests, OK (exit 0)",
+      "kind": "验收口径与仓库现状不符（测试全通过，非代码回归）"
+    },
+    {
+      "gate": 1,
+      "item": "闸门检查项总数",
+      "expected": "32/32",
+      "actual": "33/33 全 PASS",
+      "kind": "验收口径未随闸门扩容更新（新增 A13.1 后总数为 33；A1 维度锁仍为 25/47/9）"
+    }
+  ],
+  "exception_summary": "无异常。七道闸门全部 exit 0，无任何失败用例；仅两处验收口径（闸门①总数 32、闸门②单测 34）落后于仓库现状。",
+  "notes": [
+    "仓库 HEAD 由 034f8ba 推进至 e391157（V79 回执 CI 记录校准），DOC_VERSION(holoaeon/spec.py) 由 0.9.68 升至 0.9.74。",
+    "闸门①检查项由 32 增至 33（新增 A13.1 ci.yml ↔ ci_preflight 步骤表双向对齐），自身判 PASS、failed=[]。",
+    "闸门①输出件 reports/gate_fusion_v4.json 的 doc_version 字段仍读 0.9.3，与 spec.py 的 0.9.74 长期不一致，已如实记录，未改文件。",
+    "单测由 1793 增至 1981（+188），红线文件由 155 增至 156，红线零违规。",
+    "本机 git 不在 PATH，探场改用绝对路径 C:\\Program Files\\Git\\cmd\\git.exe；未修改任何环境变量。",
+    "本次未修改任何代码、未 git push、未自动准入。",
+    "evidence_class=simulated：闸门结果为本地确定性自跑，非外部认证。"
+  ]
+}

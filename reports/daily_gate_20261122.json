@@ -1,0 +1,177 @@
+{
+  "ticket": "DAILY_GATE_20261122",
+  "task_id": "14761733914370",
+  "task_name": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-11-22T09:09:44+08:00",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": {
+    "device_name": "WIN-PIB9JHIKQ43",
+    "env_id": "client:1044603:1976275916818668",
+    "os": "Windows NT",
+    "shell": "PowerShell 7.6.4",
+    "python": "3.13.16"
+  },
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "git_head_short": "1ca8ed3",
+  "git_head_prev_short": "849baa7",
+  "git_head_subject": "V89-I 基座登记：MR-V8 短板总账 + 军团席位桥入基座（DOC 0.9.88→0.9.89）",
+  "git_dirty_lines_before": 123,
+  "git_dirty_lines_after": 124,
+  "git_dirty_lines_note": "123（自检前）→ 123（闸门①重写 reports/gate_fusion_v4.json，该件已跟踪且原已 M，计数不变）→ 124（含本票据自身，未跟踪 ??）",
+  "spec_doc_version": "0.9.89",
+  "spec_version": "0.9.1",
+  "gate_json_doc_version": "0.9.3",
+  "verdict": "RED",
+  "verdict_note": "七道闸门全部 exit 0 且本体全 PASS；判红仅因任务书两处验收计数落后于仓库真实规模，属口径过期、非语义失败。",
+  "gates": [
+    {
+      "idx": 1,
+      "name": "v3_gate",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "result": "PASS",
+      "passed": 34,
+      "total": 34,
+      "expected": "32/32",
+      "match_expected": false,
+      "exit_code": 0,
+      "elapsed_s": 1.57,
+      "n_checks": 34,
+      "a1_detail": {
+        "agents": 25,
+        "packs": 9,
+        "skills": 47
+      },
+      "a1_match": true,
+      "last_check": "A14.1 恒真判据常驻金哨（A 口径 + 白名单 + 扫描器自检）",
+      "gate_json_doc_version": "0.9.3"
+    },
+    {
+      "idx": 2,
+      "name": "unittest discover",
+      "cmd": "python -m unittest discover -s tests",
+      "result": "PASS",
+      "tests_ran": 2415,
+      "passed": 2415,
+      "total": 2415,
+      "failed": 0,
+      "ut_internal_s": 71.547,
+      "result_word": "OK",
+      "expected": "34 OK",
+      "match_expected": false,
+      "exit_code": 0,
+      "elapsed_s": 72.44,
+      "noise": "本次仅筛选 Ran/OK/FAILED/ERROR 行，未见 ERROR/FAILED 行；ResourceWarning 类告警未逐条留存。"
+    },
+    {
+      "idx": 3,
+      "name": "launch_local selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "result": "PASS",
+      "passed": 25,
+      "total": 25,
+      "expected": "25/25",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 0.3,
+      "last_check": "G25 persona_quartet — 8/8 四人全维度数字分身包（4技能/5角色/1工作流/4主体×7维度/归因仿真）"
+    },
+    {
+      "idx": 4,
+      "name": "verify_skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "result": "PASS",
+      "passed": 17,
+      "total": null,
+      "expected": "passed=17",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 0.32
+    },
+    {
+      "idx": 5,
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "result": "PASS",
+      "files_scanned": 160,
+      "violations": 0,
+      "expected": "零违规",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 0.53
+    },
+    {
+      "idx": 6,
+      "name": "verify_fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "result": "PASS",
+      "passed": 17,
+      "total": 17,
+      "expected": "17/17",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 0.23,
+      "snapshot_dimensions": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      }
+    },
+    {
+      "idx": 7,
+      "name": "ivsa main.py",
+      "cmd": "cd F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa; python main.py",
+      "result": "PASS",
+      "passed": 21,
+      "total": 21,
+      "expected": "21/21",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 1.1,
+      "skipped": false,
+      "last_check": "G21 模型适配横切层(8模块/4协议/26预设/8策略/8用量,非第七机制,不监听)",
+      "redline_line": "零诊疗零剂量/急症转120, C0 计算假设不写成疗效/L4 体外动物不外推/场必须参数化, 经络穴位气血仅隐喻, HRR/HDC 只建模不运行, VHDL 仅软件参考仿真未上板, 模型适配为离线参考不启动网关, 仿真≠证明/不代决策/碳基终裁"
+    }
+  ],
+  "failures": [
+    {
+      "gate": 1,
+      "class": "acceptance_criteria_stale",
+      "semantic_failure": false,
+      "assertion": "v3_gate 通过项总数",
+      "expected": "32/32",
+      "actual": "34/34（全 PASS，failed=[]）",
+      "note": "V14 起闸门新增 A14 系列检查项，任务书 32/32 未同步。"
+    },
+    {
+      "gate": 2,
+      "class": "acceptance_criteria_stale",
+      "semantic_failure": false,
+      "assertion": "unittest 用例数",
+      "expected": "34 OK",
+      "actual": "Ran 2415 tests / OK",
+      "note": "用例数随 V24→V89 批次持续增长；README L314 已写 2415 OK，任务书 34 OK 未同步。"
+    }
+  ],
+  "exception_summary": "无异常：七道闸门全部 exit 0，无 ERROR/FAILED 用例，无脚本中断。",
+  "counts_delta": {
+    "unittest": "2392 -> 2415 (+23)",
+    "v3_gate_total": "34 -> 34 (0)",
+    "redline_files": "159 -> 160 (+1)",
+    "doc_version": "0.9.80 -> 0.9.89",
+    "git_head": "d7cda13 -> 1ca8ed3"
+  },
+  "notes": [
+    "本轮为只读自检：未修改代码、未改文档、未 git push、未自动准入。",
+    "HEAD 自 11-20 的 d7cda13 推进到 1ca8ed3，其间为 V89 D/E/F/G/H/I 六个基座登记提交（MR-V3..V8），DOC 0.9.80→0.9.89。",
+    "README L314 门禁行已为 v3_gate 34/34 · selftest 25/25 · unittest 2415 OK · redline 160 文件 0 违规，与实测一致。",
+    "README L453 文档示例仍写 v3_gate 32/32（历史示例段，未纳入验收口径，仅记录）。",
+    "reports/gate_fusion_v4.json 的 doc_version 仍为 0.9.3，与 spec.DOC_VERSION 0.9.89 长期不一致（沿用历史观察，未定性）。",
+    "闸门①输出件为已跟踪文件，每次自检重写，属正常副作用；本票据未跟踪、不提交。",
+    "两处红色均为任务书验收口径落后（32/32、34 OK），建议口径修订为『闸门本体 PASS + A1 维度锁 25/47/9 即通过，总数与测试计数按回读动态取值』——仍未获用户裁定。",
+    "连续第 12 个观测日出现同型判红（零语义失败）。"
+  ]
+}

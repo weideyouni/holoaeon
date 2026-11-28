@@ -1,0 +1,125 @@
+{
+  "ticket": "daily_gate_20261112",
+  "task_id": 14761733914370,
+  "generated_at": "2026-11-12T09:15:17",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": "WIN-PIB9JHIKQ43 / client:1044603:1976275916818668 / Windows PowerShell 7.6.4",
+  "python": "3.13.16",
+  "git_head_short": "54ab736",
+  "git_head_prev_short": "9657456",
+  "git_dirty_lines": 71,
+  "evidence_class": "simulated",
+  "doc_version": "0.9.3",
+  "verdict": "RED",
+  "gates": [
+    {
+      "id": 1,
+      "name": "v3_gate",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 32,
+      "total": 32,
+      "elapsed_s": 0.95,
+      "status": "PASS",
+      "exit_code": 0,
+      "a1_detail": {
+        "agents": 25,
+        "packs": 9,
+        "skills": 47
+      },
+      "expected": "32/32 且 A1 detail=agents25/skills47/packs9",
+      "match": true
+    },
+    {
+      "id": 2,
+      "name": "unittest",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 742,
+      "total": 742,
+      "elapsed_s": 10.66,
+      "status": "PASS_TESTS_COUNT_MISMATCH",
+      "exit_code": 0,
+      "raw": "Ran 742 tests in 10.018s / OK",
+      "expected": "34 OK",
+      "match": false
+    },
+    {
+      "id": 3,
+      "name": "launch_selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 25,
+      "total": 25,
+      "elapsed_s": 0.3,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "25/25",
+      "match": true
+    },
+    {
+      "id": 4,
+      "name": "skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.37,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "passed=17",
+      "match": true
+    },
+    {
+      "id": 5,
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": 134,
+      "total": 134,
+      "elapsed_s": 0.42,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "扫描文件数：134 / 结果：干净（零违规）",
+      "expected": "零违规",
+      "match": true
+    },
+    {
+      "id": 6,
+      "name": "fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.22,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "结果：17/17 全绿",
+      "expected": "17/17",
+      "match": true
+    },
+    {
+      "id": 7,
+      "name": "ivsa_main",
+      "cmd": "python main.py @ integrative-rehab-vsa",
+      "passed": 21,
+      "total": 21,
+      "elapsed_s": 0.93,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "expected": "21/21",
+      "match": true
+    }
+  ],
+  "failures": [
+    {
+      "gate": 2,
+      "item": "单测计数",
+      "expected": "34 OK",
+      "actual": "742 tests, OK (exit 0)",
+      "kind": "验收口径与仓库现状不符（测试全通过，非代码回归）"
+    }
+  ],
+  "exception_summary": "无异常；仅闸门②计数口径不符：验收写 34 OK，实测 742 tests OK（测试套件随新批次由 578 增至 742）。",
+  "notes": [
+    "仓库 HEAD 由 9657456 推进至 54ab736（新批次落地），DOC_VERSION 仍 0.9.3，A1 维度锁 25/47/9 未变。",
+    "红线条目随仓库增长由 130 增至 134 个文件，扫描零违规。",
+    "本次未修改任何代码、未 git push、未自动准入。",
+    "evidence_class=simulated：闸门结果为本地确定性自跑，非外部认证。"
+  ]
+}

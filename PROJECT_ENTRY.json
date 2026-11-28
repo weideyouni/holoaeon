@@ -1,0 +1,28 @@
+{
+  "schema": "HOLO-PROJECT-ENTRY/1.0",
+  "project": "holoaeon",
+  "root": "F:\\doubaowork\\holoaeon",
+  "remote": {
+    "gitee": "https://gitee.com/weideyouni/holoaeon.git",
+    "github": "https://github.com/weideyouni/holoaeon.git",
+    "hf": "https://huggingface.co/weideyouni/holoaeon",
+    "vector_sea": "F:\\doubaowork\\vector-sea\\holoaeon-v4-cold-hot-plug"
+  },
+  "receipt_dir": "reports",
+  "anchor_dir": "F:\\doubaowork\\holoaeon_lathe",
+  "lathe": "F:\\doubaowork\\holoaeon_lathe\\engine_lathe.py",
+  "memory": "F:\\doubaowork\\holoaeon_memory",
+  "vector_sea": "F:\\doubaowork\\vector-sea",
+  "gate_cmds": [
+    "python -m holoaeon.selftest",
+    "python scripts\\v3_gate.py",
+    "python -m unittest discover -s tests",
+    "python scripts\\check_sums.py",
+    "python -m holoaeon.claims_gate verify"
+  ],
+  "unity_skill": "C:\\Users\\Administrator\\AppData\\Local\\DoubaoWork\\User Data\\Default\\.doubaowork\\agent_mode\\workspace\\.user_skills\\cross-thread-unity-protocol",
+  "feed_globs": [
+    "AGENT_FEED_*.md"
+  ],
+  "not_committed": "PROJECT_ENTRY.json 与 AGENT_FEED_*.md 属不提交件；只做入口索引，不进 SHA256SUMS"
+}

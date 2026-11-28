@@ -1,0 +1,272 @@
+{
+  "ticket": "DAILY_GATE_20261127",
+  "task_id": "14761733914370",
+  "task_name": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-11-27T09:18:07+08:00",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": {
+    "device_name": "WIN-PIB9JHIKQ43",
+    "env_id": "client:1044603:1976275916818668",
+    "os": "windows",
+    "shell": "PowerShell 7.6.4",
+    "python": "3.13.16"
+  },
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "git_head_short": "ee7870a",
+  "git_head_prev_short": "feedd8e",
+  "git_head_subject": "FG-V1 forgaeon 锻闸建仓批：基座 DOC 0.9.100→0.9.101（纪元族第十员 ring28 六病型前置闸）",
+  "git_dirty_lines_before": 148,
+  "git_dirty_lines_after": 148,
+  "note": "工作树 148 行未提交（?? 未跟踪与增量产物），日常只读自检不提交；闸① 重写 reports/gate_fusion_v4.json 后 git 无差异。",
+  "spec_doc_version": "0.9.101",
+  "spec_version": "0.9.1",
+  "gate_json_doc_version": "0.9.3",
+  "verdict": "RED",
+  "verdict_note": "六道闸绿、闸②（unittest）红：Ran 2415 tests, failures=6，属真实语义失败（semantic_failure=true），非此前『验收文本计数落后』一类口径问题。根因指向 HEAD ee7870a 把 holoaeon/spec.py 的 DOC_VERSION 0.9.100→0.9.101，但 data/genome_dna.json 的 genesis.spec_sha256_measured 与 claims 回读登记账未同步刷新。另：任务书字面验收『v3_gate 32/32、单测 34 OK』与仓库真实规模『34/34、2415 tests』长期不符，本票据按动态回读计。",
+  "gates": [
+    {
+      "id": "g1",
+      "name": "v3_gate 基线综合闸",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 34,
+      "total": 34,
+      "exit": 0,
+      "sec": 2.08,
+      "verdict": "PASS",
+      "a1_detail": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "a1_ok": true,
+      "a1_match_expected": true,
+      "sums": "OK → 363 条复算一致（report_only，不自动重建）",
+      "json_verdict": "PASS",
+      "failed": []
+    },
+    {
+      "id": "g2",
+      "name": "unittest 全量回归",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 2409,
+      "total": 2415,
+      "exit": 1,
+      "sec": 48.84,
+      "verdict": "FAIL",
+      "ran_tests": 2415,
+      "failures": 6,
+      "internal_sec": 47.605
+    },
+    {
+      "id": "g3",
+      "name": "launch_local selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 25,
+      "total": 25,
+      "exit": 0,
+      "sec": 0.76,
+      "verdict": "PASS",
+      "tail": "==> 25/25"
+    },
+    {
+      "id": "g4",
+      "name": "verify_skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "exit": 0,
+      "sec": 0.78,
+      "verdict": "PASS",
+      "matrix_id": "SG-MATRIX-SKILL-HOLOAEON-V3.0",
+      "groups": 17,
+      "mount_mounted": 12,
+      "mount_core_after": 12,
+      "pack_summary": {
+        "key": "skill_matrix",
+        "skills": 6,
+        "roles": 2,
+        "workflows": 1,
+        "agents_created": 2
+      }
+    },
+    {
+      "id": "g5",
+      "name": "redline_scan 红线扫描",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": null,
+      "total": 160,
+      "exit": 0,
+      "sec": 0.97,
+      "verdict": "PASS",
+      "files_scanned": 160,
+      "violations": 0,
+      "note": "闸⑤ 输出无 passed 键，判绿依据 violations=0 / 『干净（零违规）』"
+    },
+    {
+      "id": "g6",
+      "name": "verify_fusion_upgrade 融合升级校验",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "exit": 0,
+      "sec": 0.67,
+      "verdict": "PASS",
+      "snapshot_dimensions": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "manhours": 15.0
+    },
+    {
+      "id": "g7",
+      "name": "ivsa 集成自检（integrative-rehab-vsa）",
+      "cmd": "python main.py",
+      "passed": 21,
+      "total": 21,
+      "exit": 0,
+      "sec": 1.44,
+      "verdict": "PASS",
+      "workdir": "F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa",
+      "tail": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "note": "首跑 exit=1 / 0.54s 系 .ps1 文件内中文字面路径被 ANSI 解码成乱码导致 Push-Location 失败（脚本侧编码缺陷，非产品问题）；改用内联中文路径补跑得 exit=0 / 1.44s / 21/21，票据采用补跑实测值。"
+    }
+  ],
+  "failures": [
+    {
+      "gate": "g2",
+      "semantic_failure": true,
+      "test": "test_genome_dna.TestSpecUntouched.test_spec_sha256_matches_dna_master",
+      "loc": "tests/test_genome_dna.py:379",
+      "expected": "aff78e54b38e7c24a18f20a7f6ec074934b19e93429f2ccbf870b1a3bdc30f8f",
+      "actual": "3140b5c15a0b21e96055d4f43a74db26d36e611b4f65afd7cbdaaafd70ccf05a",
+      "root_cause": "HEAD ee7870a 改了 holoaeon/spec.py（DOC 0.9.100→0.9.101）但未重算 data/genome_dna.json 的 genesis.spec_sha256_measured（仍为旧 spec 内容的 hash）。spec.py 批注释自述该锁点为 genome_dna.py:260『基因组 hash 闭环锁死』。"
+    },
+    {
+      "gate": "g2",
+      "semantic_failure": true,
+      "test": "test_v75_claims_gate.TestReadback.test_06_baseline_green",
+      "loc": "tests/test_v75_claims_gate.py:132",
+      "expected": "'PASS'",
+      "actual": "'FAIL'",
+      "faces": [
+        {
+          "id": "doc_version_spec",
+          "detail": "MISMATCH readback='0.9.101' expected='0.9.100'"
+        },
+        {
+          "id": "PHC-2025",
+          "detail": "source_sha16 漂移 f0777718e1a38761 → d266f306bb6f3d99"
+        }
+      ],
+      "root_cause": "claims 回读基线仍钉在 0.9.100，与 spec.py 实测 0.9.101 不一致；同时 PHC-2025 源 sha16 漂移。"
+    },
+    {
+      "gate": "g2",
+      "semantic_failure": true,
+      "test": "test_v77_registry_coverage.T8RealRepoEightFaces.test_real_repo_pass",
+      "loc": "tests/test_v77_registry_coverage.py:196",
+      "expected": "'PASS'",
+      "actual": "'FAIL'",
+      "faces": [
+        {
+          "id": "doc_version_spec",
+          "detail": "MISMATCH readback='0.9.101' expected='0.9.100'"
+        },
+        {
+          "id": "PHC-2025",
+          "detail": "source_sha16 漂移 f0777718e1a38761 → d266f306bb6f3d99"
+        },
+        {
+          "id": "unregistered_conflict:doc_version",
+          "kind": "unregistered_conflict",
+          "detail": "doc_version 两账不同（登记 '0.9.100' / 实测 '0.9.101'）且未登记冲突"
+        }
+      ],
+      "root_cause": "两账 doc_version 不一致且未走 ledger_conflicts 登记；data/claims_registry.json 顶层亦无 doc_version 字段，pin 存于回读基线侧。"
+    },
+    {
+      "gate": "g2",
+      "semantic_failure": true,
+      "test": "test_v77_registry_coverage.T9SelfDigestAndReport.test_report_has_all_faces",
+      "loc": "tests/test_v77_registry_coverage.py:224",
+      "expected": "all(snap['faces'][f] for f in cg.FACES) == True",
+      "actual": "False",
+      "root_cause": "自摘要报告未覆盖全部 face（上述 FAIL face 未落入报告）。"
+    },
+    {
+      "gate": "g2",
+      "semantic_failure": true,
+      "test": "test_v85_ci_step_names.TestNoRegression.test_n3_other_faces_still_pass",
+      "loc": "tests/test_v85_ci_step_names.py:186",
+      "expected": "readback_consistent 面保持 PASS",
+      "actual": "readback_consistent 面色变（False）",
+      "root_cause": "同 doc_version_spec 漂移导致的连带面变。"
+    },
+    {
+      "gate": "g2",
+      "semantic_failure": true,
+      "test": "test_v88_p2c_supply.TestV88SupplyChain.test_gate_green_real",
+      "loc": "tests/test_v88_p2c_supply.py:63",
+      "expected": "mismatch == 0",
+      "actual": "mismatch == 3",
+      "root_cause": "供应链闸对 3 个面判不一致，与上述 doc_version/PHC-2025 漂移同源。"
+    }
+  ],
+  "exception_summary": [
+    "闸② 6 项 FAIL 同一根因族：spec.py DOC_VERSION 升 0.9.101 后，genome_dna.json genesis.spec_sha256_measured 与 claims/registry 回读基线（doc_version/PHC-2025 sha16）未同步刷新 → 6 断言连锁红。",
+    "闸⑦ 首跑假红：run_gates_20261127_timed.ps1 内中文字面路径被 PowerShell ANSI 解码乱码，Push-Location PathNotFound；改用内联中文路径补跑 exit=0、21/21，已覆盖 timings 中 g7 记录。",
+    "闸⑤ 输出无 passed 键（仅『扫描文件数/零违规』两行），票据按 violations=0 判绿。",
+    "闸② 非失败噪声：嵌套子跑 Ran 35 / Ran 37 tests OK；ERROR: FileNotFoundError … v75_claims_4xzszmya\\nope.json 为测试内故意负例；大量 ResourceWarning（tautology_scan.py:473 未关句柄）。",
+    "reports/gate_fusion_v4.json 的 doc_version=0.9.3 与 spec.py DOC_VERSION=0.9.101 长期不一致（字段口径不同或输出件未刷新，未定性）。"
+  ],
+  "acceptance_check": {
+    "as_written_in_task": {
+      "v3_gate": "32/32",
+      "unittest": "34 OK",
+      "selftest": "25/25",
+      "skill_matrix": "passed=17",
+      "redline": "零违规",
+      "fusion": "17/17",
+      "ivsa": "21/21"
+    },
+    "as_measured": {
+      "v3_gate": "34/34 (A1 detail 25/47/9 命中)",
+      "unittest": "2415 tests, failures=6",
+      "selftest": "25/25",
+      "skill_matrix": "17/17",
+      "redline": "160 files, 0 violations",
+      "fusion": "17/17 (锁 25/47/9)",
+      "ivsa": "21/21"
+    },
+    "criteria_drift": {
+      "class": "acceptance_criteria_stale",
+      "items": [
+        "v3_gate 32/32 → 实际 34/34",
+        "unittest 34 OK → 实际 2415 tests（动态增长）"
+      ],
+      "semantic_failure": true,
+      "note": "计数口径落后为历史遗留；但今日闸② 6 项 FAIL 是真实语义失败，红不再仅由口径造成。"
+    }
+  },
+  "counts_delta": {
+    "vs_20261126": {
+      "git_head": "1c19beb → ee7870a",
+      "spec_doc_version": "0.9.98 → 0.9.101",
+      "dirty": "144 → 148 (+4)",
+      "unittest_ran": "2415 → 2415（同规模，结果由 OK 变 FAILED(failures=6)）",
+      "v3_gate": "34/34 → 34/34",
+      "redline_files": "160 → 160"
+    }
+  },
+  "notes": [
+    "本票只读采集：未修改任何代码、未 git push、未自动准入。",
+    "全部 evidence_class=simulated；不接受作为临床/生产依据。",
+    "任务书失败处理口径：任一红须报『哪道闸、期望值 vs 实际值』并提示『当日批次停工』，不得自行改码或降级口径 —— 本票遵此，仅报不修。",
+    "处置权归属：spec.py 批注释自认两条 RED 冻结派单（genome_dna.py:260 hash 闭环、netaeon net_expand.py DT-02 归基座 OTA），是否属预期内先证红，待碳基裁定。"
+  ]
+}

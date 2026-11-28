@@ -1,0 +1,194 @@
+{
+  "ticket": "DAILY_GATE_20261120",
+  "task_id": "14761733914370",
+  "task_name": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-11-20T09:10:11+08:00",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": {
+    "device_name": "WIN-PIB9JHIKQ43",
+    "env_id": "client:1044603:1976275916818668",
+    "os": "Windows NT",
+    "shell": "PowerShell 7.6.4",
+    "python": "3.13.16"
+  },
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "git_head_short": "d7cda13",
+  "git_head_prev_short": "36a8deb",
+  "git_head_subject": "PA-V1-REMOTE 基座补正：五地终值回执回填 + 清单 digest 重算",
+  "git_dirty_lines_before": 112,
+  "git_dirty_lines_after": 114,
+  "spec_doc_version": "0.9.80",
+  "spec_version": "0.9.1",
+  "gate_json_doc_version": "0.9.3",
+  "verdict": "RED",
+  "verdict_note": "七道闸门全部 exit 0、零失败用例、零语义失败；判红仅因任务书验收口径（v3_gate 32/32、单测 34 OK）与仓库当前真实规模（34/34、2392 OK）不匹配。按『不得降级口径』纪律，票据如实判红。",
+  "gates": [
+    {
+      "gate": 1,
+      "name": "v3_gate 面门禁",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 34,
+      "total": 34,
+      "elapsed_s": 3.25,
+      "exit_code": 0,
+      "status": "PASS",
+      "expected": "32/32",
+      "expected_a1": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "a1_detail": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "a1_match": true,
+      "n_checks": 34,
+      "last_check": "A14.1 恒真判据常驻金哨（A 口径 + 白名单 + 扫描器自检）",
+      "raw": {
+        "passed": 34,
+        "total": 34,
+        "failed": [],
+        "verdict": "PASS"
+      },
+      "match": false,
+      "match_reason": "总数 34 vs 验收口径 32（A1 维度锁与末项 A14.1 金哨均 PASS，属口径落后，非语义失败）"
+    },
+    {
+      "gate": 2,
+      "name": "主测试套件 unittest discover",
+      "cmd": "python -m unittest discover -s tests",
+      "tests_ran": 2392,
+      "result": "OK",
+      "passed": 2392,
+      "total": 2392,
+      "failed_count": 0,
+      "elapsed_s": 74.76,
+      "exit_code": 0,
+      "status": "PASS",
+      "expected": "34 OK",
+      "match": false,
+      "match_reason": "实际 2392 OK vs 验收口径 34 OK（本地 skipped=3 / 云端 py3.12 skipped=33，V80 ENV_DELTA D01 类环境差已在 README 双口径披露）",
+      "noise": "ResourceWarning（tautology_scan / test_v88_p2c_supply 未关闭文件句柄）属告警噪声，不影响 Ran/OK 判定"
+    },
+    {
+      "gate": 3,
+      "name": "launch_local selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 25,
+      "total": 25,
+      "elapsed_s": 0.31,
+      "exit_code": 0,
+      "status": "PASS",
+      "expected": "25/25",
+      "raw": "==> 25/25",
+      "last_check": "G25 persona_quartet — 8/8 四人全维度数字分身包",
+      "match": true
+    },
+    {
+      "gate": 4,
+      "name": "技能矩阵校验 verify_skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": null,
+      "elapsed_s": 0.35,
+      "exit_code": 0,
+      "status": "PASS",
+      "expected": "passed=17",
+      "raw": {
+        "passed": 17
+      },
+      "match": true
+    },
+    {
+      "gate": 5,
+      "name": "红线扫描 redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "files_scanned": 159,
+      "violations": 0,
+      "elapsed_s": 0.53,
+      "exit_code": 0,
+      "status": "PASS",
+      "expected": "零违规",
+      "raw": "扫描文件数：159 / 结果：干净（零违规）",
+      "match": true
+    },
+    {
+      "gate": 6,
+      "name": "融合升级校验 verify_fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.24,
+      "exit_code": 0,
+      "status": "PASS",
+      "expected": "17/17",
+      "raw": "结果：17/17 全绿",
+      "snapshot_dimensions": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "match": true
+    },
+    {
+      "gate": 7,
+      "name": "ivsa 落地自检",
+      "cmd": "python main.py (cwd=F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa)",
+      "passed": 21,
+      "total": 21,
+      "elapsed_s": 0.66,
+      "exit_code": 0,
+      "status": "PASS",
+      "expected": "21/21",
+      "raw": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "last_check": "G21 模型适配横切层(8模块/4协议/26预设/8策略/8用量,非第七机制,不监听)",
+      "match": true,
+      "skipped": false
+    }
+  ],
+  "failures": [
+    {
+      "gate": 1,
+      "assertion": "v3_gate 检查项总数",
+      "expected": "32/32",
+      "actual": "34/34（末项 A14.1 恒真判据常驻金哨）",
+      "class": "acceptance_criteria_stale",
+      "semantic_failure": false
+    },
+    {
+      "gate": 2,
+      "assertion": "主测试套件用例数",
+      "expected": "34 OK",
+      "actual": "2392 OK（Ran 2392 tests / OK / exit 0）",
+      "class": "acceptance_criteria_stale",
+      "semantic_failure": false
+    }
+  ],
+  "exception_summary": "无异常。七道闸门全部正常运行、全部 exit_code=0；无超时、无进程被杀、无脚本报错；单测仅出现 ResourceWarning 告警噪声（不影响 Ran/OK）。",
+  "counts_delta": {
+    "doc_version": "0.9.80（与 11-19 持平，PA-V1 四提交未升 DOC）",
+    "main_tests": "2392（与 11-19 持平）",
+    "gate1_total": "34（与 11-19 持平）",
+    "redline_files": "159（与 11-19 持平）",
+    "dirty_lines": "112 → 113（仅 reports/gate_fusion_v4.json 被本闸门重写）"
+  },
+  "notes": [
+    "HEAD 由 001ae31（V88 收口补正三）推进到 d7cda13，新增 4 个 PA-V1 提交：7c098b3 PA-V1 基座通道（polisaeon 城邦入口注册数据通道 C1）→ 7871773 PA-V1 回执补正（清单 360 条口径对齐 + PHC-2025 二次重钉）→ 36a8deb PA-V1-REMOTE 基座联动（C1 副本同步 polisaeon 新入口 + 回执五地终值回填）→ d7cda13 PA-V1-REMOTE 基座补正（五地终值回执回填 + 清单 digest 重算）。",
+    "PA-V1 四提交未升 DOC_VERSION（仍 0.9.80）、未增主测试用例（仍 2392），属基座通道与回执口径补正类提交；本轮实测计数与之吻合，无新增/丢失用例。",
+    "README 门禁行与实测一致：`v3_gate 34/34` · `selftest 25/25` · `unittest 2392 OK`（local skipped=3 / cloud py3.12 skipped=33）；检徽 `tests-2392%2B11%2B21` 已随 V88 刷新。",
+    "任务书验收口径（v3_gate 32/32、单测 34 OK）已连续第 11 个观测日落后于仓库真实规模；本轮按纪律不降级口径、如实判红，修订建议仍待用户/技术总监裁定。",
+    "reports/gate_fusion_v4.json 的 doc_version 字段仍为 0.9.3，与 holoaeon/spec.py 的 DOC_VERSION=0.9.80 长期不一致（连续多日记录），疑似该输出件 doc_version 取自另一固定口径而非实时 spec，待确认字段来源。",
+    "git 不在沙箱 PATH，全部 git 只读调用使用 `C:\\Program Files\\Git\\cmd\\git.exe` 绝对路径，未修改环境变量。",
+    "本轮为纯只读自检：未修改任何仓库代码与文档，未 git add/commit/push，未重建清单，未刷新五地回执，未自动准入任何批次。",
+    "11-18 因本地环境 + vm 双通道阻断未产出票据（按纪律未造假）；11-16 周检（weekly_batch_check_20261116.md）同样缺票据。该两项缺口仍未补。",
+    "本周批次推进检查（TaskID 14893517998850）自建立以来仍未成功执行过一次；十二批台账.csv 与本批台账仍未读取核对。若需推进，需在该任务触发轮另行执行。",
+    "evidence_class=simulated：本票据记录的是本机真实执行的命令与回读结果，但按任务书口径不构成第三方认证。"
+  ],
+  "git_dirty_lines_note": "112（自检前）→ 113（闸门①重写 reports/gate_fusion_v4.json）→ 114（含本票据自身，未跟踪 ??）"
+}

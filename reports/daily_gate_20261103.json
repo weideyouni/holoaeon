@@ -1,0 +1,19 @@
+{
+  "task": "HoloAeon V4 每日基线闸门自检",
+  "date": "2026-11-03",
+  "verdict": "PASS",
+  "overall": "全绿 7/7",
+  "evidence_class": "simulated",
+  "gates": [
+    {"id": "G1", "name": "v3_gate", "passed": 32, "total": 32, "ok": true, "a1_detail": {"agents": 25, "skills": 47, "packs": 9}, "elapsed_s": 0.4},
+    {"id": "G2", "name": "unittest_tests", "passed": 34, "total": 34, "ok": true, "elapsed_s": 0.3},
+    {"id": "G3", "name": "launch_local_selftest", "passed": 25, "total": 25, "ok": true, "elapsed_s": 0.2},
+    {"id": "G4", "name": "verify_skill_matrix", "passed": 17, "total": 17, "ok": true, "runtime_skills": 1199, "elapsed_s": 0.2},
+    {"id": "G5", "name": "redline_scan", "passed": 0, "total": 0, "ok": true, "violations": 0, "scanned": 83, "elapsed_s": 0.3},
+    {"id": "G6", "name": "verify_fusion_upgrade", "passed": 17, "total": 17, "ok": true, "elapsed_s": 0.2},
+    {"id": "G7", "name": "ivsa_main", "passed": 21, "total": 21, "ok": true, "elapsed_s": 0.5}
+  ],
+  "anomalies": [],
+  "failures": [],
+  "note": "G5 redline 零违规为口径（violations=0），passed/total 记 0 表示无计数闸。全部只读，未改代码、未 push、未准入。"
+}

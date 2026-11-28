@@ -1,0 +1,141 @@
+{
+  "ticket": "daily_gate_20261113",
+  "task_id": 14761733914370,
+  "generated_at": "2026-11-13T09:08:07",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": "WIN-PIB9JHIKQ43 / client:1044603:1976275916818668 / Windows PowerShell 7.6.4",
+  "python": "3.13.16",
+  "git_head_short": "034f8ba",
+  "git_head_prev_short": "54ab736",
+  "git_head_subject": "V74 回执补正：head 占位 224d2bd -> cea4ef8（V74 主体提交真实 sha）",
+  "git_dirty_lines": 121,
+  "git_dirty_lines_after": 124,
+  "evidence_class": "simulated",
+  "doc_version": "0.9.3",
+  "spec_doc_version": "0.9.68",
+  "verdict": "RED",
+  "gates": [
+    {
+      "id": 1,
+      "name": "v3_gate",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 32,
+      "total": 32,
+      "elapsed_s": 0.96,
+      "status": "PASS",
+      "exit_code": 0,
+      "a1_detail": {
+        "agents": 25,
+        "packs": 9,
+        "skills": 47
+      },
+      "expected": "32/32 且 A1=25/47/9",
+      "match": true
+    },
+    {
+      "id": 2,
+      "name": "unittest",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 1793,
+      "total": 1793,
+      "elapsed_s": 25.87,
+      "status": "PASS_TESTS_COUNT_MISMATCH",
+      "exit_code": 0,
+      "raw": "Ran 1793 tests in 25.111s / OK",
+      "expected": "34 OK",
+      "match": false,
+      "first_run": {
+        "elapsed_s": 53.59,
+        "raw": "Ran 1793 tests / FAILED (failures=2)",
+        "exit_code": 1,
+        "failed_cases": [
+          "test_v64_hangover_zero.TestBatchSurface.test_doc_version_bumped",
+          "test_v70_prehistory_criteria.DocAndDimensions.test_doc_version_bumped"
+        ],
+        "assertion": "'0.9.68' != '0.9.67'",
+        "note": "运行期间并发写入批次正在改这两处写死断言；约 2 分钟后文件已为 0.9.68，单跑与重跑均 OK"
+      }
+    },
+    {
+      "id": 3,
+      "name": "launch_selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 25,
+      "total": 25,
+      "elapsed_s": 0.34,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "25/25",
+      "match": true
+    },
+    {
+      "id": 4,
+      "name": "skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.34,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "passed=17",
+      "match": true
+    },
+    {
+      "id": 5,
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": 155,
+      "total": 155,
+      "elapsed_s": 0.5,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "扫描文件数：155 / 结果：干净（零违规）",
+      "expected": "零违规",
+      "match": true
+    },
+    {
+      "id": 6,
+      "name": "fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.25,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "结果：17/17 全绿",
+      "expected": "17/17",
+      "match": true
+    },
+    {
+      "id": 7,
+      "name": "ivsa_main",
+      "cmd": "python main.py @ integrative-rehab-vsa",
+      "passed": 21,
+      "total": 21,
+      "elapsed_s": 0.95,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "expected": "21/21",
+      "match": true
+    }
+  ],
+  "failures": [
+    {
+      "gate": 2,
+      "item": "单测计数",
+      "expected": "34 OK",
+      "actual": "1793 tests, OK (exit 0)",
+      "kind": "验收口径与仓库现状不符（测试最终全通过，非代码回归）"
+    }
+  ],
+  "exception_summary": "无异常。闸门②首跑出现 2 例 FAILED（DOC 断言 0.9.67 vs 0.9.68），系 V75 批次正在并发落地、写死断言尚未同步的瞬时窗口；约 2 分钟后单跑 2/2 OK，全量重跑 1793 tests OK。",
+  "notes": [
+    "仓库 HEAD 由 54ab736 推进至 034f8ba（V74 回执补正），DOC_VERSION(holoaeon/spec.py) 已由 0.9.67 升至 0.9.68（V75 双注册簿闸门批）。",
+    "闸门①输出件 reports/gate_fusion_v4.json 的 doc_version 字段仍读 0.9.3，与 spec.py 的 0.9.68 不一致，已如实记录，未改文件。",
+    "单测由 742 增至 1793（+1051），红线文件由 134 增至 155，均随 V75 批次增长，红线零违规。",
+    "运行期间仓库有并发写入：dirty 行数 121 -> 124，属另一执行端正在落地 V75 的中间态。",
+    "本次未修改任何代码、未 git push、未自动准入。",
+    "evidence_class=simulated：闸门结果为本地确定性自跑，非外部认证。"
+  ]
+}

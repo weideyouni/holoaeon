@@ -1,0 +1,143 @@
+{
+  "ticket": "daily_gate_20261116",
+  "task_id": 14761733914370,
+  "generated_at": "2026-11-16T09:13:00",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": "WIN-PIB9JHIKQ43 / client:1044603:1976275916818668 / Windows PowerShell 7.6.4",
+  "python": "3.13.16",
+  "git_head_short": "ae17afd",
+  "git_head_prev_short": "a024922",
+  "git_head_subject": "docs: README double strategic blueprint upgraded to full version (status labels / capability matrix / eight gates / repo relation / collaboration & integration); claims_registry PHC-2025 pin re-verified after README source change",
+  "git_dirty_lines": 119,
+  "evidence_class": "simulated",
+  "doc_version": "0.9.3",
+  "spec_doc_version": "0.9.78",
+  "verdict": "RED",
+  "gates": [
+    {
+      "id": 1,
+      "name": "v3_gate",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 34,
+      "total": 34,
+      "elapsed_s": 1.62,
+      "status": "PASS",
+      "exit_code": 0,
+      "a1_detail": {
+        "agents": 25,
+        "packs": 9,
+        "skills": 47
+      },
+      "expected": "32/32 且 A1=25/47/9",
+      "match": false,
+      "a1_match": true,
+      "n_checks": 34,
+      "note": "闸门自身 34/34 全 PASS（failed=[]，verdict=PASS），A1 维度锁 25/47/9 一致；检查项总数自 11-15 起为 34（含 A14.1 恒真判据常驻金哨），验收口径写死 32"
+    },
+    {
+      "id": 2,
+      "name": "unittest",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 2182,
+      "total": 2182,
+      "elapsed_s": 70.31,
+      "status": "PASS_TESTS_COUNT_MISMATCH",
+      "exit_code": 0,
+      "raw": "Ran 2182 tests in 69.333s / OK",
+      "expected": "34 OK",
+      "match": false,
+      "first_run": null,
+      "note": "零 FAIL/ERROR；仅 V75 负例用例的 FileNotFoundError（Temp\\v75_claims_xxx\\nope.json）属预期噪声。2182 与 11-15 一致，未再变动"
+    },
+    {
+      "id": 3,
+      "name": "launch_selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 25,
+      "total": 25,
+      "elapsed_s": 0.35,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "25/25",
+      "match": true
+    },
+    {
+      "id": 4,
+      "name": "skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.37,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "passed=17",
+      "match": true
+    },
+    {
+      "id": 5,
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": 157,
+      "total": 157,
+      "elapsed_s": 0.54,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "扫描文件数：157 / 结果：干净（零违规）",
+      "expected": "零违规",
+      "match": true
+    },
+    {
+      "id": 6,
+      "name": "fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.23,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "结果：17/17 全绿",
+      "expected": "17/17",
+      "match": true
+    },
+    {
+      "id": 7,
+      "name": "ivsa_main",
+      "cmd": "python main.py @ integrative-rehab-vsa",
+      "passed": 21,
+      "total": 21,
+      "elapsed_s": 1.23,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "expected": "21/21",
+      "match": true
+    }
+  ],
+  "failures": [
+    {
+      "gate": 2,
+      "item": "单测计数",
+      "expected": "34 OK",
+      "actual": "2182 tests, OK (exit 0)",
+      "kind": "验收口径与仓库现状不符（测试全通过，非代码回归）"
+    },
+    {
+      "gate": 1,
+      "item": "闸门检查项总数",
+      "expected": "32/32",
+      "actual": "34/34 全 PASS",
+      "kind": "验收口径未随闸门扩容更新（含 A14.1 后总数为 34；A1 维度锁仍为 25/47/9）"
+    }
+  ],
+  "exception_summary": "无异常。七道闸门全部 exit 0，无任何失败用例；两处红仍为验收口径落后（闸门①总数 32、闸门②单测 34）。",
+  "notes": [
+    "HEAD 由 a024922 推进至 ae17afd，为纯文档提交（README 双战略蓝图升级 + claims_registry PHC-2025 锚点复验），不影响代码与门禁；DOC_VERSION(spec.py) 保持 0.9.78。",
+    "闸门①仍为 34/34 全 PASS、failed=[]，A1 维度锁 25/47/9 未变；检查项总数保持 11-15 起的 34。",
+    "闸门①输出件 reports/gate_fusion_v4.json 的 doc_version 字段仍读 0.9.3，与 spec.py 的 0.9.78 长期不一致（连续多日记录），未改文件。",
+    "单测 2182 与 11-15 持平；红线文件 157 与 11-15 持平，零违规。",
+    "11-15 记录的「2177 vs 2182 +5 差异」本轮已获解释：README 双口径明确写下本地 2182(skipped=3) / 云端 py3.12 2177(skipped=33)，+5 属 V80 ENV_DELTA 登记的本地/云端环境差（D01），非计数错误。",
+    "本机 git 不在 PATH，探场使用绝对路径 C:\\Program Files\\Git\\cmd\\git.exe；未修改任何环境变量。",
+    "本次未修改任何代码、未 git push、未自动准入。",
+    "evidence_class=simulated：闸门结果为本地确定性自跑，非外部认证。"
+  ]
+}

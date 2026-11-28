@@ -1,0 +1,200 @@
+{
+  "ticket": "DAILY_GATE_20261126",
+  "task_id": "14761733914370",
+  "task_name": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-11-26T09:10:33+08:00",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": {
+    "device_name": "WIN-PIB9JHIKQ43",
+    "env_id": "client:1044603:1976275916818668",
+    "os": "Windows NT",
+    "shell": "PowerShell 7.6.4",
+    "python": "3.13.16"
+  },
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "git_head_short": "1c19beb",
+  "git_head_prev_short": "dbb0e4b",
+  "git_head_subject": "V98 QC-V2: DOC 0.9.97->0.9.98 + qicangaeon 缺陷修法批登记（回执 verification 补齐 unittest_main 双解释器 2415 OK / claims_gate PASS mismatch0 / SUMS 363 / README 复算闸 PASS）",
+  "git_dirty_lines_before": 144,
+  "git_dirty_lines_after": 144,
+  "git_dirty_lines_note": "144（自检前）→ 144（两次只读执行后均无新增；reports/gate_fusion_v4.json 重写后 git 无差异，STATUS 为空）→ 本票据落盘后为未跟踪 ??，计数将 +1（票据自身，不入库）",
+  "spec_doc_version": "0.9.98",
+  "spec_version": "0.9.1",
+  "gate_json_doc_version": "0.9.3",
+  "verdict": "RED",
+  "verdict_note": "七道闸门全部 exit 0 且本体全 PASS（A1 维度锁 25/47/9 吻合、双闸快照锁一致）；判红仅因任务书两处验收计数落后于仓库真实规模，属口径过期、非语义失败。",
+  "gates": [
+    {
+      "idx": 1,
+      "name": "v3_gate",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "result": "PASS",
+      "passed": 34,
+      "total": 34,
+      "failed": [],
+      "expected": "32/32",
+      "match_expected": false,
+      "exit_code": 0,
+      "elapsed_s": 1.95,
+      "a1_detail": {
+        "agents": 25,
+        "packs": 9,
+        "skills": 47
+      },
+      "a1_match": true,
+      "last_check": "A14.1 恒真判据常驻金哨（A 口径 + 白名单 + 扫描器自检）",
+      "sums_line": "[SUMS] OK → 363 条复算一致（report_only，不自动重建）",
+      "gate_json_doc_version": "0.9.3"
+    },
+    {
+      "idx": 2,
+      "name": "unittest discover",
+      "cmd": "python -m unittest discover -s tests",
+      "result": "PASS",
+      "tests_ran": 2415,
+      "passed": 2415,
+      "total": 2415,
+      "failed": 0,
+      "ut_internal_s": 42.339,
+      "result_word": "OK",
+      "expected": "34 OK",
+      "match_expected": false,
+      "exit_code": 0,
+      "elapsed_s": 43.54,
+      "noise": "ERROR 行 1 条（历史同型：Temp 路径 v75_claims_*\\nope.json 属测试内故意负例，同轮整体 OK）；ResourceWarning 类告警未逐条留存。"
+    },
+    {
+      "idx": 3,
+      "name": "launch_local selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "result": "PASS",
+      "passed": 25,
+      "total": 25,
+      "expected": "25/25",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 0.74,
+      "last_check": "[PASS] G25 persona_quartet — 8/8 四人全维度数字分身包（4技能/5角色/1工作流/4主体×7维度/归因仿真）"
+    },
+    {
+      "idx": 4,
+      "name": "verify_skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "result": "PASS",
+      "passed": 17,
+      "total": 17,
+      "groups": 17,
+      "ok": true,
+      "matrix_id": "SG-MATRIX-SKILL-HOLOAEON-V3.0",
+      "mount": {
+        "mounted": 12,
+        "core_skills_before": 0,
+        "core_skills_after": 12
+      },
+      "expected": "passed=17",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 0.77,
+      "selftest_detail_checks": 17,
+      "pack_summary": {
+        "key": "skill_matrix",
+        "skills": 6,
+        "roles": 2,
+        "workflows": 1,
+        "agents_created": 2,
+        "index_path": "F:\\doubaowork\\holoaeon\\data\\skill_matrix_index.json",
+        "baseline_path": "F:\\doubaowork\\holoaeon\\data\\skill_matrix_baseline.json"
+      }
+    },
+    {
+      "idx": 5,
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "result": "PASS",
+      "files_scanned": 160,
+      "violations": 0,
+      "expected": "零违规",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 1.0,
+      "raw": "扫描文件数：160\n结果： 干净（零违规）"
+    },
+    {
+      "idx": 6,
+      "name": "verify_fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "result": "PASS",
+      "passed": 17,
+      "total": 17,
+      "expected": "17/17",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 0.66,
+      "snapshot_dimensions": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "total_manhours": "15"
+    },
+    {
+      "idx": 7,
+      "name": "ivsa main.py",
+      "cmd": "cd F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa; python main.py",
+      "result": "PASS",
+      "passed": 21,
+      "total": 21,
+      "assertions_passed": 21,
+      "assertions_total": 21,
+      "expected": "21/21",
+      "match_expected": true,
+      "exit_code": 0,
+      "elapsed_s": 1.36,
+      "skipped": false,
+      "last_check": "[PASS] G21 模型适配横切层(8模块/4协议/26预设/8策略/8用量,非第七机制,不监听)",
+      "redline_line": "红线: 零诊疗零剂量/急症转120, C0 计算假设不写成疗效/L4 体外动物不外推/场必须参数化, 经络穴位气血仅隐喻, HRR/HDC 只建模不运行, VHDL 仅软件参考仿真未上板, 模型适配为离线参考不启动网关, 仿真≠证明/不代决策/碳基终裁"
+    }
+  ],
+  "failures": [
+    {
+      "gate": 1,
+      "class": "acceptance_criteria_stale",
+      "semantic_failure": false,
+      "assertion": "v3_gate 通过项总数",
+      "expected": "32/32",
+      "actual": "34/34（全 PASS，failed=[]）",
+      "note": "V14 起闸门新增 A14 系列检查项，任务书 32/32 未同步。"
+    },
+    {
+      "gate": 2,
+      "class": "acceptance_criteria_stale",
+      "semantic_failure": false,
+      "assertion": "unittest 用例数",
+      "expected": "34 OK",
+      "actual": "Ran 2415 tests / OK",
+      "note": "用例数随批次持续增长；README 门禁行已写 2415 OK，任务书 34 OK 未同步。"
+    }
+  ],
+  "exception_summary": "无异常：七道闸门全部 exit 0，单测整体 OK（2415），无 FAIL/FAILED 用例，无脚本中断，工作树 144 未增。",
+  "counts_delta": {
+    "unittest": "2415 -> 2415（持平）",
+    "v3_gate_total": "34 -> 34",
+    "redline_files": "160 -> 160",
+    "doc_version": "0.9.89(11-22) -> 0.9.98（V97/V98 两次 QC 批）",
+    "git_head": "1ca8ed3(11-22) -> 1c19beb"
+  },
+  "notes": [
+    "本轮为只读自检：未修改代码、未改文档、未 git push、未自动准入。",
+    "HEAD 自 11-22 的 1ca8ed3 推进到 1c19beb；中途 d749eb3(0.9.90) → 662b141(MR-V10 0.9.96) → dbb0e4b(V97 0.9.97) → 1c19beb(V98 0.9.98)。",
+    "闸① SUMS 复算 363 条一致（report_only，不自动重建），与 V97/V98 提交信息所述一致。",
+    "闸⑥ 六机制对照 6 行、12→17 显式映射 mapped=12/pending=5、十二批九字段写满（空缺失列表），快照锁 {25,47,9} 与闸① A1 detail 完全一致。",
+    "reports/gate_fusion_v4.json 的 doc_version 仍为 0.9.3，与 spec.DOC_VERSION 0.9.98 长期不一致（沿用历史观察，未定性）。",
+    "闸门①输出件为已跟踪文件，每次自检重写，2026-11-26 两次执行后 git 无差异（已在库内），属正常副作用。",
+    "两处红色均为任务书验收口径落后（32/32、34 OK）；建议口径修订为『闸门本体 PASS + A1 维度锁 25/47/9 即通过，总数与测试计数按回读动态取值』——仍未获用户裁定。",
+    "本票据未跟踪、不提交；evidence_class=simulated。"
+  ]
+}

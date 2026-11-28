@@ -1,0 +1,263 @@
+{
+  "ticket": "DAILY_GATE_20261128",
+  "task_id": "14761733914370",
+  "task_name": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-11-28T09:14:11+08:00",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": {
+    "device_name": "WIN-PIB9JHIKQ43",
+    "env_id": "client:1044603:1976275916818668",
+    "os": "windows",
+    "shell": "powershell",
+    "python": "3.13.16"
+  },
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "git_head_short": "ee7870a",
+  "git_head_prev_short": "feedd8e",
+  "git_head_subject": "FG-V1 forgaeon 锻闸建仓批：基座 DOC 0.9.100→0.9.101（纪元族第十员 ring28 六病型前置闸）",
+  "git_dirty_lines_after": 154,
+  "git_dirty_note": "11-27 为 148，本轮 154；其中已跟踪 ' M' 恰 6 条（data/claims_registry.json、data/genome_dna.json、holoaeon/genome_dna.py、reports/attestation.md、reports/readme_claims_check.json、scripts/verax_verify.py），其余为 ?? 未跟踪件",
+  "spec_doc_version": "0.9.101",
+  "spec_version": "0.9.1",
+  "gate_json_doc_version": "0.9.3",
+  "gate_json_note": "reports/gate_fusion_v4.json 本轮未被重写（LastWriteTime=2026-11-27 09:18:25），闸①在写 JSON 前即中止；其中 doc_version=0.9.3、passed=34/34 均为 11-27 陈旧件",
+  "verdict": "RED",
+  "verdict_note": "两红：闸① SHA256SUMS 复算不通过（4 个文件 hash 未重钉）；闸② 单测 5 条 FAIL，单点根因为 doc_version_spec 期望值滞后（最新批次回执仍为 v100_receipt.json=0.9.100，缺 v101 回执）。其余五闸全绿。",
+  "gates": [
+    {
+      "id": "g1",
+      "name": "v3_gate.py",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "exit_code": 1,
+      "sec": 0.73,
+      "passed": null,
+      "total": null,
+      "result": "RED",
+      "error": "AssertionError: SHA256SUMS 复算不通过（改元文件后必须先跑批次重建 P38-A；闸只阻断不重建）",
+      "error_chain": "scripts/v3_gate.py:479 -> :456 main -> :365 a12_constraints",
+      "gate_json_written": false,
+      "gate_json_mtime": "2026-11-27 09:18:25",
+      "sums_effective_lines": 363,
+      "sums_bad": [
+        {
+          "file": "data/claims_registry.json",
+          "listed_sha256": "f30a02ad5ffe994c94265013fccff84dbbceab0b475c4213d26c375e5a746867",
+          "actual_sha16": "c9bd3e732fef"
+        },
+        {
+          "file": "data/genome_dna.json",
+          "listed_sha256": "d7d1571d2e740c251605141b3f048106e1583026e56b301d406c53d4a0dc5c9a",
+          "actual_sha16": "6f4129a3e2a1"
+        },
+        {
+          "file": "reports/attestation.md",
+          "listed_sha256": "52320a1434e8a9be1584658ea8237195a2bb3070ca81d38ddc8e0656a34e7ea8",
+          "actual_sha16": "b880461da70f"
+        },
+        {
+          "file": "scripts/verax_verify.py",
+          "listed_sha256": "e1956c16322da68df56b5b423517d39bfac576c56acd950ba0411bdd7783ea1f",
+          "actual_sha16": "9cd8d7078ad8"
+        }
+      ],
+      "a1_detail": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "a1_detail_source": "陈旧件 reports/gate_fusion_v4.json（11-27 09:18:25 写入，checks 数组内 id=='A1'）；本轮闸①未产出新 JSON，故非本轮直读证据",
+      "a1_corroboration": "本轮 g3（G15 packs — agents=25, skills=47）与 g6（快照锁 {'agents':25,'skills':47,'packs':9}）两条独立旁证一致"
+    },
+    {
+      "id": "g2",
+      "name": "unittest discover",
+      "cmd": "python -m unittest discover -s tests",
+      "exit_code": 1,
+      "sec": 43.72,
+      "tests_ran": 2415,
+      "failures": 5,
+      "errors": 0,
+      "passed": 2410,
+      "total": 2415,
+      "result": "RED",
+      "summary_line": "Ran 2415 tests in 42.906s / FAILED (failures=5)",
+      "root_cause": "readback_consistent 面单点：doc_version_spec MISMATCH readback='0.9.101' expected='0.9.100'（claims_gate 的期望值取自最新批次回执；reports 下最新为 v100_receipt.json doc_version=0.9.100，v101_receipt.json 不存在）",
+      "failed_tests": [
+        {
+          "test": "tests/test_v75_claims_gate.py:132 TestReadback.test_06_baseline_green",
+          "assert": "'FAIL' != 'PASS'",
+          "face": "readback_consistent/doc_version_spec"
+        },
+        {
+          "test": "tests/test_v77_registry_coverage.py:196 T8RealRepoEightFaces.test_real_repo_pass",
+          "assert": "13 face 中 readback_consistent=False",
+          "face": "readback_consistent"
+        },
+        {
+          "test": "tests/test_v77_registry_coverage.py:224 T9SelfDigestAndReport.test_report_has_all_faces",
+          "assert": "assertTrue(all(snap['faces'][f] for f in cg.FACES)) -> False",
+          "face": "连带"
+        },
+        {
+          "test": "tests/test_v85_ci_step_names.py:186 TestNoRegression.test_n3_other_faces_still_pass",
+          "assert": "readback_consistent 面色变",
+          "face": "readback_consistent"
+        },
+        {
+          "test": "tests/test_v88_p2c_supply.py:63 TestV88SupplyChain.test_gate_green_real",
+          "assert": "assertEqual(res['mismatch'], 0) -> 1 != 0",
+          "face": "连带"
+        }
+      ],
+      "noise": "嵌套子跑 35/37 OK 与测试内故意负例 FileNotFoundError、多处 ResourceWarning 不计红"
+    },
+    {
+      "id": "g3",
+      "name": "launch_local selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "exit_code": 0,
+      "sec": 0.34,
+      "passed": 25,
+      "total": 25,
+      "result": "GREEN",
+      "note": "G1..G25 全 PASS，末行 ==> 25/25"
+    },
+    {
+      "id": "g4",
+      "name": "verify_skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "exit_code": 0,
+      "sec": 0.36,
+      "passed": 17,
+      "total": 17,
+      "result": "GREEN",
+      "selftest_ok": true,
+      "matrix_id": "SG-MATRIX-SKILL-HOLOAEON-V3.0",
+      "mount": {
+        "mounted": 12,
+        "core_skills_before": 0,
+        "core_skills_after": 12
+      }
+    },
+    {
+      "id": "g5",
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "exit_code": 0,
+      "sec": 0.56,
+      "passed": null,
+      "total": null,
+      "total_files": 160,
+      "violations": 0,
+      "result": "GREEN",
+      "note": "输出无 passed 键，判绿依据 violations=0（干净/零违规）"
+    },
+    {
+      "id": "g6",
+      "name": "verify_fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "exit_code": 0,
+      "sec": 0.24,
+      "passed": 17,
+      "total": 17,
+      "result": "GREEN",
+      "snapshot_dimensions": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "manhours": 15.0,
+      "manifest_digest": "2c87667b329509bc"
+    },
+    {
+      "id": "g7",
+      "name": "ivsa main.py",
+      "cmd": "python main.py",
+      "exit_code": 0,
+      "sec": 1.18,
+      "passed": 21,
+      "total": 21,
+      "result": "GREEN",
+      "workdir": "F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa",
+      "note": "G1..G21 全 PASS；自检 21/21 组 PASS | 断言 21/21 通过"
+    }
+  ],
+  "failures": [
+    {
+      "gate": "g1",
+      "assertion": "SHA256SUMS 复算一致",
+      "expected": "SHA256SUMS 内 4 项列出值与文件实测 SHA256 相等",
+      "actual": "4 项全部不等（claims_registry / genome_dna / attestation.md / verax_verify.py）",
+      "semantic_failure": true,
+      "root_cause": "FG-V1（0.9.101）改动元文件后未按闸门提示重建 SHA256SUMS（P38-A），SUMS 仍停留在 V100 世代"
+    },
+    {
+      "gate": "g2",
+      "assertion": "claims_gate doc_version_spec 回读一致",
+      "expected": "expected='0.9.100'（取自最新批次回执 v100_receipt.json）",
+      "actual": "readback='0.9.101'（holoaeon/spec.py DOC_VERSION）",
+      "semantic_failure": true,
+      "root_cause": "FG-V1 已把 DOC 升到 0.9.101，但缺 v101_receipt.json（reports 内最新回执仍为 v100，doc_version=0.9.100），期望值未随批次前移；连带 5 条用例集中于同一单点"
+    }
+  ],
+  "exception_summary": [
+    "g1: AssertionError SHA256SUMS 复算不通过（4/363 行不符）",
+    "g2: FAILED (failures=5)，全部源自 readback_consistent/doc_version_spec 单点",
+    "g2 非失败噪声：故意负例 FileNotFoundError、ResourceWarning、DeprecationWarning(utcnow)",
+    "g3~g7: 无异常，exit=0"
+  ],
+  "acceptance_check": {
+    "as_written_in_task": {
+      "v3_gate": "32/32",
+      "unittest": "34 OK"
+    },
+    "as_measured": {
+      "v3_gate": "未产出（exit=1）",
+      "unittest": "2415 tests / 5 FAIL",
+      "selftest": "25/25",
+      "skill_matrix": "17/17",
+      "redline": "160 文件零违规",
+      "fusion": "17/17",
+      "ivsa": "21/21"
+    },
+    "a1_dimension_lock": {
+      "expected": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "measured_stale_json": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "match": true
+    },
+    "criteria_drift": true,
+    "criteria_drift_note": "任务书字面 32/32、34 OK 为历史陈旧口径；仓库真实规模为 34/34、2415 tests，连续多观测日结构性不符，替代口径仍待用户裁定",
+    "green_dimensions_intact": true
+  },
+  "counts_delta": {
+    "vs_20261127": {
+      "tests": "2415 -> 2415",
+      "failures": "6 -> 5",
+      "dirty": "148 -> 154",
+      "gate1": "GREEN(34/34) -> RED(SHA256SUMS)",
+      "sums_lines": "363 -> 363",
+      "redline_files": "160 -> 160"
+    }
+  },
+  "notes": [
+    "只读自检：未修改任何代码/数据，未 git push，未自动准入，未降级口径。",
+    "工作树 6 条已跟踪改动 mtime：claims_registry.json 与 genome_dna.json = 2026-11-28 09:01:49；attestation.md = 08:22:58；verax_verify.py = 08:22:40；genome_dna.py = 07:27:52；readme_claims_check.json = 2026-11-27 08:54:38。均早于本轮 09:05 起跑，非本轮产物。",
+    "data/claims_registry.json 内容已升到 0.9.101（observed=0.9.101/2026-11-28、doc sha16=3140b5c15a0b21e9、self_digest=8a784caa57875ea9、PHC-2025 source_sha16=d266f306bb6f3d99），文件内已无 0.9.100 字样；闸②期望值来源是回执而非本文件字面。",
+    "reports/v101_receipt.json 不存在；SHA256SUMS mtime=2026-11-27 01:17:23，两者共同解释今日两红。",
+    "今日红属「修复半途」：11-27 的 6 条 FAIL 已减少到 5 条（genome DNA hash、PHC-2025 source_sha16、cross_ledger doc_version 冲突均已转好），但配套重钉未完成。",
+    "六道硬指标（selftest 25/25、skill_matrix 17/17、redline 零违规、fusion 17/17、ivsa 21/21、A1 维度锁 25/47/9）本轮全部保持。"
+  ],
+  "evidence_class_note": "全部结果 evidence_class=simulated（本机自跑输出，非外部认证）"
+}

@@ -1,0 +1,182 @@
+{
+  "contract": {
+    "aligned": true,
+    "ci_steps": 16,
+    "claimed_steps": 16,
+    "missing": [],
+    "unused": [],
+    "workflow": ".github/workflows/ci.yml"
+  },
+  "doc_version": "0.9.80",
+  "evidence_class": "measured",
+  "failed": [],
+  "gate": "ci_preflight",
+  "note": "本地复刻 ci.yml 命令；判定归各门禁自身；本地绿不代表云端绿，只代表差异已被压到最小",
+  "passed": 16,
+  "python": "3.13.16",
+  "steps": [
+    {
+      "ci_name": "Interpreter",
+      "desc": "解释器版本（CI 跑 py3.8/3.10/3.12 矩阵；本地只记录当前版本）",
+      "id": "interpreter",
+      "kind": "info",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.01,
+      "summary": "Python 3.13.16 (main, Oct 14 2026, 01:05:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    {
+      "ci_name": "Unit tests",
+      "desc": "主套 unittest（V73 起含真语料组，无 F 盘素材时按守卫跳过）",
+      "id": "unit_tests",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 38.75,
+      "summary": ".... | ---------------------------------------------------------------------- | Ran 2392 tests in 38.178s | OK"
+    },
+    {
+      "ci_name": "Contract tests",
+      "desc": "契约测试（客仓/交付包不在本机时按守卫跳过）",
+      "id": "contract_tests",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.46,
+      "summary": "............................................................................................... | ---------------------------------------------------------------------- | Ran 184 tests in 0.237s | OK"
+    },
+    {
+      "ci_name": "Dimension lock",
+      "desc": "维度锁：25/47/9 不漂移 + diff0 双口径",
+      "id": "dimension_lock",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.12,
+      "summary": "- spec_doc_version: 冻结=0.9.4  当前=0.9.80  ← 演进（正常） | - holoaeon_domain_packs: 冻结=9  当前=9  ← 一致 | - holoaeon_extra_packs: 冻结=9  当前=19  ← 演进（正常） | - holoaeon_unittests: 冻结=34/21/5  当前=(见实测，不自动跑)  ← 见 README 实测值"
+    },
+    {
+      "ci_name": "Design vocabulary gate",
+      "desc": "设计词表 D1-D8 八面",
+      "id": "design_vocab",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.1,
+      "summary": "PASS D7 分流 18、最堵通道 blood | PASS D8 维度锁 {'holoaeon_agents': 25, 'holoaeon_skills': 47, 'holoaeon_domain_packs': 9} | verdict=PASS 8/8  registry_sha16=7631bf8ea7b6caed | written: reports/design_vocab_check.json"
+    },
+    {
+      "ci_name": "Self-test",
+      "desc": "自检 25/25",
+      "id": "selftest",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.21,
+      "summary": "[PASS] G23 nephron — 62/62 肾单位 P0 包（24技能/0agent/7工作流/41字段/27码/10审视） | [PASS] G24 uplift — 46/46 补齐短板升级包（24技能/0agent/7工作流/6单元/10审视/5缺陷/10裁决/22验收） | [PASS] G25 persona_quartet — 8/8 四人全维度数字分身包（4技能/5角色/1工作流/4主体×7维度/归因仿真） | ==> 25/25"
+    },
+    {
+      "ci_name": "Red-line scan",
+      "desc": "红线扫描（网络/依赖/危险调用）",
+      "id": "redline",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.46,
+      "summary": "扫描文件数：159 | 结果： 干净（零违规）"
+    },
+    {
+      "ci_name": "NEPHRON A1 verdict",
+      "desc": "A1 判定（离载/满载字节等同 + 变异必须 FAIL），A2 只披露",
+      "id": "nephron",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.36,
+      "summary": "A1 = PASS (sha256=8e89abc924486bd1) | 变异证明：基线 PASS → 篡改后 FAIL （差异步 3） | A2 = full 中位 11.6474 ms / off 中位 11.2779 ms → 额外 3.28%（runs=3） | 机器： {'python': '3.13.16', 'implementation': 'CPython', 'system': 'Windows', 'release': '10', 'machine': 'AMD64', 'cpu_count': 32, 'processor': 'Intel64 Family 6 Model 183 Stepping 1, GenuineIntel'}"
+    },
+    {
+      "ci_name": "Claims gate",
+      "desc": "八面闸：叙述位 + 外部规定版本双注册簿",
+      "id": "claims_gate",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.53,
+      "summary": "[PASS] batch_order_monotonic | [PASS] ci_step_names_readback | F:\\doubaowork\\holoaeon\\holoaeon\\claims_gate.py:518: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC). | return (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).date()"
+    },
+    {
+      "ci_name": "Manifest integrity",
+      "desc": "SHA256SUMS 复算（V78b：LF 归一化口径 + 运行期产物不入清单）",
+      "id": "manifest_integrity",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.17,
+      "summary": "\"action_note\": \"重建由批次流程执行，闸只阻断\", | \"caliber\": \"lf_normalized_text_raw_binary\", | \"seal\": \"潮起开门，潮落闭嘴\" | }"
+    },
+    {
+      "ci_name": "v3 gate",
+      "desc": "v3 域闸（面数由 v3_gate 自报，不写死；A12 内嵌复算；A13 校验本闸与 ci.yml 的契约）",
+      "id": "v3_gate",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 1.32,
+      "summary": "[PASS] A12.1                      零依赖未破 | [PASS] A13.1                      ci.yml ↔ ci_preflight 步骤表双向对齐 | [PASS] A14.1                      恒真判据常驻金哨（A 口径 + 白名单 + 扫描器自检） | {\"passed\": 34, \"total\": 34, \"failed\": [], \"verdict\": \"PASS\"}"
+    },
+    {
+      "ci_name": "Examples 01-04",
+      "desc": "四例冒烟（逐个跑，任一失败即红）",
+      "id": "examples",
+      "kind": "multi",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.41,
+      "summary": "已安装： 25 个 agent， 47 个技能 | 描述统计： {'count': 3, 'mean': 2.0, 'std': 0.816, 'min': 1.0, 'max': 3.0} | 夏普比率： {'sharpe': 5.7752} | SMART 检查： {'specific': True, 'measurable': True, 'achievable': True, 'relevant': True, 'time_bound': True}"
+    },
+    {
+      "ci_name": "Tautology scan",
+      "desc": "恒真/同义/漂移/未登记四类 + 白名单 liveness 纪律（V88 入 CI）",
+      "id": "tautology_scan",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.91,
+      "summary": "[PASS] tautology_scan  hits=8 allowlisted=8 unregistered=0 drift=0 selfcheck=ok"
+    },
+    {
+      "ci_name": "Genome DNA gate",
+      "desc": "基因闸 G-DNA-01..04 可证伪 + 治理批三件套回填校验（V88 入 CI）",
+      "id": "genome_dna_gate",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.14,
+      "summary": "\"pass\": true, | \"problems\": [], | \"seal\": \"潮起开门，潮落闭嘴\" | }"
+    },
+    {
+      "ci_name": "Credential exclusion",
+      "desc": "三层凭据排除：.gitignore / 清单 / 文本明文，零命中（V88 入 CI）",
+      "id": "credential_exclusion",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.26,
+      "summary": "credential_exclusion_check: PASS | L1 gitignore 规则: ok | L2 清单扫描: 6 份 / 红 0 份 | L3 文本扫描: 849 文件 / 明文命中 0"
+    },
+    {
+      "ci_name": "Asset census",
+      "desc": "资产台账 vs 工作树回读普查（计数脚本自报，不写死；V88 入 CI）",
+      "id": "asset_census",
+      "kind": "run",
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.1,
+      "summary": "census: top=620 (421 目录/199 文件) | 净候选=202 | V3族=149 | top_zip=69 | 四件齐=0"
+    }
+  ],
+  "total": 16,
+  "verdict": "PASS",
+  "workflow": ".github/workflows/ci.yml"
+}

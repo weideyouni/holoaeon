@@ -1,0 +1,144 @@
+{
+  "ticket": "daily_gate_20261117",
+  "task_id": 14761733914370,
+  "generated_at": "2026-11-17T09:09:12",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": "WIN-PIB9JHIKQ43 / client:1044603:1976275916818668 / Windows PowerShell",
+  "python": "3.13.16",
+  "git_head_short": "f2e2147",
+  "git_head_prev_short": "ae17afd",
+  "git_head_subject": "V85 六件治理批：governable 三态化 + ci.yml 步骤名回读式 + claims 第 12 面 + MCP 选项C披露 + .bak 卫生",
+  "git_dirty_lines": 105,
+  "evidence_class": "simulated",
+  "doc_version": "0.9.3",
+  "spec_doc_version": "0.9.79",
+  "verdict": "RED",
+  "gates": [
+    {
+      "id": 1,
+      "name": "v3_gate",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 34,
+      "total": 34,
+      "elapsed_s": 1.59,
+      "status": "PASS",
+      "exit_code": 0,
+      "a1_detail": {
+        "agents": 25,
+        "packs": 9,
+        "skills": 47
+      },
+      "expected": "32/32 且 A1=25/47/9",
+      "match": false,
+      "a1_match": true,
+      "n_checks": 34,
+      "note": "闸门自身 34/34 全 PASS（failed=[]）；A1 维度锁 25/47/9 一致；检查项总数仍为 34，验收口径写死 32"
+    },
+    {
+      "id": 2,
+      "name": "unittest",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 2374,
+      "total": 2374,
+      "elapsed_s": 68.53,
+      "status": "PASS_TESTS_COUNT_MISMATCH",
+      "exit_code": 0,
+      "raw": "Ran 2374 tests in 67.648s / OK",
+      "expected": "34 OK",
+      "match": false,
+      "first_run": null,
+      "note": "零 FAIL/ERROR；V75 负例 FileNotFoundError（Temp\\v75_claims_gjpr1_3q\\nope.json）属预期噪声。较 11-16 的 2182 新增 192 条（V85 六件治理批），全部通过"
+    },
+    {
+      "id": 3,
+      "name": "launch_selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 25,
+      "total": 25,
+      "elapsed_s": 0.31,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "25/25",
+      "match": true
+    },
+    {
+      "id": 4,
+      "name": "skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.34,
+      "status": "PASS",
+      "exit_code": 0,
+      "expected": "passed=17",
+      "match": true
+    },
+    {
+      "id": 5,
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": 159,
+      "total": 159,
+      "elapsed_s": 0.52,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "扫描文件数：159 / 结果：干净（零违规）",
+      "expected": "零违规",
+      "match": true,
+      "note": "扫描文件数 157 -> 159"
+    },
+    {
+      "id": 6,
+      "name": "fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "elapsed_s": 0.24,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "结果：17/17 全绿",
+      "expected": "17/17",
+      "match": true
+    },
+    {
+      "id": 7,
+      "name": "ivsa_main",
+      "cmd": "python main.py @ integrative-rehab-vsa",
+      "passed": 21,
+      "total": 21,
+      "elapsed_s": 0.94,
+      "status": "PASS",
+      "exit_code": 0,
+      "raw": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "expected": "21/21",
+      "match": true
+    }
+  ],
+  "failures": [
+    {
+      "gate": 2,
+      "item": "单测计数",
+      "expected": "34 OK",
+      "actual": "2374 tests, OK (exit 0)",
+      "kind": "验收口径与仓库现状不符（测试全通过，非代码回归）"
+    },
+    {
+      "gate": 1,
+      "item": "闸门检查项总数",
+      "expected": "32/32",
+      "actual": "34/34 全 PASS",
+      "kind": "验收口径未随闸门扩容更新（A1 维度锁仍为 25/47/9）"
+    }
+  ],
+  "exception_summary": "无异常。七道闸门全部 exit 0，无任何失败用例；两处红仍为验收口径落后（闸①总数 32、闸②单测 34）。",
+  "notes": [
+    "HEAD 由 ae17afd 推进至 f2e2147（V85 六件治理批：governable 三态化 / ci.yml 步骤名回读式 / claims 第 12 面 / MCP 选项C披露 / .bak 卫生），DOC_VERSION 0.9.78 -> 0.9.79，dirty 119 -> 105。",
+    "单测 2182 -> 2374（+192，V85 批次新增），全部 OK；红线文件 157 -> 159，零违规；其余硬指标（selftest 25/25、skill_matrix 17、fusion 17/17、ivsa 21/21）未变。",
+    "README 门禁行已同步为 `unittest 2374 OK`（local skipped=3 / cloud py3.12 skipped=33），与本次实测一致，未再出现 11-15 的 2177/2182 错位。",
+    "闸门①输出件 reports/gate_fusion_v4.json 的 doc_version 字段仍读 0.9.3，与 spec.py 的 0.9.79 长期不一致（连续多日记录），未改文件。",
+    "11-16 的「每周批次推进检查」因本地环境 ENV_NOT_FOUND + vm shell 失效而未执行、未产出 md 票据；本轮为每日闸门，不补该任务。",
+    "本机 git 不在 PATH，探场使用绝对路径 C:\\Program Files\\Git\\cmd\\git.exe；未修改任何环境变量。",
+    "本次未修改任何代码、未 git push、未自动准入。",
+    "evidence_class=simulated：闸门结果为本地确定性自跑，非外部认证。"
+  ]
+}

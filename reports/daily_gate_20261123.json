@@ -1,0 +1,164 @@
+{
+  "ticket": "DAILY_GATE_20261123",
+  "task_id": "14761733914370",
+  "task_name": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-11-23T09:14:10+08:00",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": {
+    "device_name": "WIN-PIB9JHIKQ43",
+    "env_id": "client:1044603:1976275916818668",
+    "os": "Windows NT",
+    "shell": "PowerShell 7",
+    "python": "3.13.x"
+  },
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "git_head_short": "d749eb3",
+  "git_head_prev_short": "fedd024",
+  "git_head_subject": "NA-V1b 收尾：CTUP netaeon 头/条目本位对齐 + SUMS 同步（潮起开门，潮落闭嘴｜桃花庵出品·中科国度）",
+  "git_dirty_lines_before": 131,
+  "git_dirty_lines_after": 131,
+  "spec_doc_version": "0.9.90",
+  "spec_version": "0.9.1",
+  "gate_json_doc_version": "0.9.3",
+  "verdict": "RED",
+  "gates": [
+    {
+      "id": 1,
+      "name": "v3_gate",
+      "command": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "exit_code": 0,
+      "passed": 34,
+      "total": 34,
+      "failed": [],
+      "a1_detail": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "a1_match": true,
+      "matches_acceptance": false,
+      "elapsed_s": 1.58,
+      "status": "PASS",
+      "note": "本体 34/34 全 PASS；任务书口径为 32/32 → 计数不符（口径落后）"
+    },
+    {
+      "id": 2,
+      "name": "unittest",
+      "command": "python -m unittest discover -s tests",
+      "exit_code": 0,
+      "passed": 2415,
+      "total": 2415,
+      "failed": 0,
+      "errors": 0,
+      "matches_acceptance": false,
+      "elapsed_s": 71.05,
+      "internal_elapsed_s": 70.079,
+      "status": "PASS",
+      "note": "Ran 2415 tests → OK；任务书口径为 34 OK → 计数不符（口径落后）"
+    },
+    {
+      "id": 3,
+      "name": "launch_local selftest",
+      "command": "python scripts/launch_local.py selftest",
+      "exit_code": 0,
+      "passed": 25,
+      "total": 25,
+      "matches_acceptance": true,
+      "elapsed_s": 0.29,
+      "status": "PASS",
+      "note": "==> 25/25，末项 G25 persona_quartet 8/8"
+    },
+    {
+      "id": 4,
+      "name": "verify_skill_matrix",
+      "command": "python scripts/verify_skill_matrix.py",
+      "exit_code": 0,
+      "passed": 17,
+      "total": null,
+      "matches_acceptance": true,
+      "elapsed_s": 0.32,
+      "status": "PASS",
+      "note": "\"passed\": 17"
+    },
+    {
+      "id": 5,
+      "name": "redline_scan",
+      "command": "python scripts/redline_scan.py",
+      "exit_code": 0,
+      "files_scanned": 160,
+      "violations": 0,
+      "matches_acceptance": true,
+      "elapsed_s": 0.53,
+      "status": "PASS",
+      "note": "扫描 160 文件，干净（零违规）"
+    },
+    {
+      "id": 6,
+      "name": "verify_fusion_upgrade",
+      "command": "python scripts/verify_fusion_upgrade.py",
+      "exit_code": 0,
+      "passed": 17,
+      "total": 17,
+      "snapshot_lock": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "matches_acceptance": true,
+      "elapsed_s": 0.22,
+      "status": "PASS",
+      "note": "结果 17/17 全绿；总工时 15 人天"
+    },
+    {
+      "id": 7,
+      "name": "ivsa main.py",
+      "command": "cd F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa; python main.py",
+      "exit_code": 0,
+      "passed": 21,
+      "total": 21,
+      "matches_acceptance": true,
+      "elapsed_s": 0.91,
+      "status": "PASS",
+      "note": "自检 21/21 组 PASS | 断言 21/21 通过，末项 G21 模型适配横切层"
+    }
+  ],
+  "failures": [
+    {
+      "gate": 1,
+      "assertion": "v3_gate 应为 32/32",
+      "expected": "32/32",
+      "actual": "34/34",
+      "class": "acceptance_criteria_stale",
+      "semantic_failure": false
+    },
+    {
+      "gate": 2,
+      "assertion": "unittest 应为 34 OK",
+      "expected": "34 tests OK",
+      "actual": "2415 tests OK",
+      "class": "acceptance_criteria_stale",
+      "semantic_failure": false
+    }
+  ],
+  "exception_summary": "无异常：七道闸门进程全部 exit 0，无 FAILED/ERROR/超时；单测输出中的 ERROR: FileNotFoundError 为用例内负例断言（v75 claims 缺失文件路径），已被套件捕获并整体 OK。",
+  "counts_delta_vs_prev": {
+    "git_head": "fedd024 → d749eb3",
+    "unittest": "2415 → 2415",
+    "v3_gate_total": "34 → 34",
+    "redline_files": "160 → 160",
+    "doc_version": "0.9.89 → 0.9.90",
+    "dirty_lines": "124 → 131"
+  },
+  "notes": [
+    "只读执行：未修改任何源码/文档，未 git push，未自动准入，未降级验收口径。",
+    "全部 evidence_class=simulated，仿真≠证明、不代决策、碳基终裁。",
+    "闸①输出件 reports/gate_fusion_v4.json 已重写，git status 无变更（内容与本轮一致）；其 doc_version=0.9.3 与 spec DOC_VERSION=0.9.90 长期不一致，属未决口径问题。",
+    "A1 维度锁 detail={agents:25, skills:47, packs:9} 与冻结值一致。",
+    "两条 RED 均为任务书验收口径落后于仓库真实规模，零语义失败；建议口径（第 6 次提出）：闸门本体 PASS + A1 维度锁 25/47/9 即通过，总数与测试计数按回读动态取值。",
+    "当日新事实：HEAD 前移 fedd024 → d749eb3（NA-V1b 收尾 / CTUP netaeon 对齐 + SUMS 同步），DOC 0.9.89→0.9.90。"
+  ]
+}
