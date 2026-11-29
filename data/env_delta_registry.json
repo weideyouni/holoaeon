@@ -1,605 +1,634 @@
 {
-  "as_of": "2026-11-20",
-  "batch": "V89",
-  "caliber_note": "本注册簿登记「环境与环境之间的差异」，与 claims_registry 的 ledger_sources（账与账一致）不相交。云端值是执行端对账时登记的实测值，闸不联网不读 CI 日志。V89 起本机口径按程序化 result.skipped 实测（2415 / skipped 0），不再沿用 V88 的 skipped=3。",
-  "entries": [
-    {
-      "caliber_note": "v70:26 是 HAVE_SITE 模块级探测因子（装饰器 L321 的判据来源），非独立跳过点；v72:291 是 setUpClass 抛 SkipTest → skip 记 1、类内 5 个 test 不计入 Ran，这是云端 Ran 少 5 的全部来源",
-      "cloud": {
-        "evidence": "ubuntu runner 无 F 盘；模拟实测受守卫影响 30 skip + 5 个测试不被发现",
-        "value": "absent"
-      },
-      "dimension": "f_drive_assets",
-      "guards": [
-        "tests/test_v52_cinema_gate.py:187",
-        "tests/test_v68_prehistory_ledger.py:363",
-        "tests/test_v70_prehistory_criteria.py:26",
-        "tests/test_v70_prehistory_criteria.py:321",
-        "tests/test_v71_prehistory_family.py:378",
-        "tests/test_v71_prehistory_family.py:392",
-        "tests/test_v71_prehistory_family.py:399",
-        "tests/test_v72_prehistory_injection.py:291",
-        "tests/test_v73_prehistory_tutor.py:360",
-        "tests/test_v73_prehistory_tutor.py:394"
-      ],
-      "id": "D01",
-      "local": {
-        "evidence": "本机 F:\\doubaowork 存在；受守卫保护的 34 个测试全部执行",
-        "value": "present"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 5,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 30,
-        "local": 0
-      },
-      "suite": "main",
-      "title": "F 盘素材与现场证据（doubaowork 根 / 真盘子料 / 真站点 / 素材目录）"
-    },
-    {
-      "caliber_note": "test_ivsa_recon.py:26 是模块级 skipUnless 别名 GUARD，L35/40/45/58/67 五处 @GUARD 都用它；test_v43.py:64 在 AdapterBridge 的 setUp 里，两个测试各跳一次",
-      "cloud": {
-        "evidence": "仓库不含客仓；模拟实测 10 skip",
-        "value": "absent"
-      },
-      "dimension": "ivsa_guest_repo",
-      "guards": [
-        "tests_contract/test_dual_sync.py:63",
-        "tests_contract/test_ivsa_recon.py:26",
-        "tests_contract/test_ivsa_recon.py:35",
-        "tests_contract/test_ivsa_recon.py:40",
-        "tests_contract/test_ivsa_recon.py:45",
-        "tests_contract/test_ivsa_recon.py:58",
-        "tests_contract/test_ivsa_recon.py:67",
-        "tests_contract/test_plugin_runtime.py:35",
-        "tests_contract/test_plugin_runtime.py:43",
-        "tests_contract/test_v43.py:64"
-      ],
-      "id": "D02",
-      "local": {
-        "evidence": "本机客仓在，契约套 10 个相关测试全跑",
-        "value": "present"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 10,
-        "local": 0
-      },
-      "suite": "contract",
-      "title": "客仓 integrative-rehab-vsa（F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa）"
-    },
-    {
-      "caliber_note": "cdp.dna.PKG 指向仓外交付包目录；本机有包时照常全跑",
-      "cloud": {
-        "evidence": "仓库不含交付包；模拟实测 1 skip",
-        "value": "absent"
-      },
-      "dimension": "delivery_package",
-      "guards": [
-        "tests_contract/test_v43.py:50"
-      ],
-      "id": "D03",
-      "local": {
-        "evidence": "本机交付包在，DeliveryPkg 测试全跑",
-        "value": "present"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 1,
-        "local": 0
-      },
-      "suite": "contract",
-      "title": "交付包 PKG（F:\\doubaowork\\HoloAeon_V4冷热插拔赋能升级_20261102）"
-    },
-    {
-      "caliber_note": "V89 起两端不再同态：本机 0 skip（memory_of_yuan 已可导入）、云端 3 skip（仓库不含该模块）——构成主套 skip 差 +3，登记于 D08 的 explained_by",
-      "cloud": {
-        "evidence": "仓库不含该模块，导入必失败 → 三个测试各 skipTest 一次",
-        "value": "absent"
-      },
-      "dimension": "memory_of_yuan_module",
-      "guards": [
-        "tests/test_v12_v17_integration.py:134",
-        "tests/test_v12_v17_integration.py:144",
-        "tests/test_v12_v17_integration.py:154"
-      ],
-      "id": "D04",
-      "local": {
-        "evidence": "本机 V89 实测（2026-11-20）：import memory_of_yuan 成功，tests.test_v12_v17_integration 单跑 22/0 skip/0 fail，三条守卫不触发",
-        "value": "present-this-interp"
-      },
-      "measured_at": "2026-11-20",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "stable",
-      "skip_attributed": {
-        "cloud": 3,
-        "local": 0
-      },
-      "suite": "main",
-      "title": "仓外记忆模块 memory_of_yuan 未安装（两端同态）"
-    },
-    {
-      "caliber_note": "谱系条目：只证明该类差异已治，不参与现行差值解释（C8 金丝雀守此线）",
-      "cloud": {
-        "evidence": "云端 checkout LF，同一判据下 334 条 0 不匹配",
-        "value": "lf-checkout"
-      },
-      "dimension": "crlf_caliber",
-      "guards": [],
-      "id": "D05",
-      "local": {
-        "evidence": "本机工作区 CRLF，V78b 起清单按 LF 归一化比对",
-        "value": "crlf-worktree"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "stable",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "resolved_by_V78b",
-      "title": "CRLF 工作区 vs LF checkout（已治：清单 LF 归一化口径）"
-    },
-    {
-      "caliber_note": "谱系条目：只证明该类差异已治，不参与现行差值解释",
-      "cloud": {
-        "evidence": "GitHub runner 默认 UTC；V81 起闸内取 _today_cst",
-        "value": "UTC"
-      },
-      "dimension": "timezone_utc8",
-      "guards": [],
-      "id": "D06",
-      "local": {
-        "evidence": "本机 Asia/Shanghai",
-        "value": "UTC+8"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "stable",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "resolved_by_V81",
-      "title": "本机 UTC+8 vs runner UTC（已治：_today_cst 统一取 CST）"
-    },
-    {
-      "caliber_note": "版本矩阵本身不产生 skip；py3.8 若出现语法/API 差异另案登记",
-      "cloud": {
-        "evidence": "ci.yml 三版本矩阵；日志锚点取 py3.12 job",
-        "value": "3.8 / 3.10 / 3.12"
-      },
-      "dimension": "python_matrix",
-      "guards": [],
-      "id": "D07",
-      "local": {
-        "evidence": "本机 python --version 实测",
-        "value": "3.13.14"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "stable",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "title": "解释器矩阵：本机 3.13.14 vs CI 3.8 / 3.10 / 3.12"
-    },
-    {
-      "caliber_note": "V89 本机 2415/0/2415 对云端 2177/33/2144；ran −238 / executed −271 / skip +33，其中 D01 解释 −5、D04 解释 skip +3、D15 −103、D17 −43、D18 −46、D19 −18、D20 −23（合计 −238）",
-      "cloud": {
-        "evidence": "CI run 43643023044 · py3.12 job 132594550352 日志 Ran 2177 / skipped 33；py3.10 132594550278 / py3.8 132594550080 同值（三 job success）",
-        "executed": 2144,
-        "ran": 2177,
-        "skipped": 33
-      },
-      "dimension": "parity_main_suite",
-      "gap": {
-        "executed_diff": -271,
-        "explained_by": [
-          "D01",
-          "D04",
-          "D15",
-          "D17",
-          "D18",
-          "D19",
-          "D20"
-        ],
-        "ran_diff": -238,
-        "skip_diff": 33
-      },
-      "guards": [],
-      "id": "D08",
-      "local": {
-        "evidence": "本机 python -m unittest discover -s tests 实测（2026-11-20 收口前：Ran 2415 / skipped 0 / failures 0；tests_contract 184 / 0）",
-        "executed": 2415,
-        "ran": 2415,
-        "skipped": 0
-      },
-      "measured_at": "2026-11-20",
-      "risk_tier": "fast",
-      "suite": "main",
-      "title": "主套双端计数对账（tests/）"
-    },
-    {
-      "caliber_note": "临时条目生命周期已收口：本批 55 例在 run 43540948562 全部执行，not_discovered.cloud 置 0，D08 的 ran_diff 回到 -5、executed_diff 回到 -35。条目保留可追溯，但已不参与差值解释。",
-      "cloud": {
-        "evidence": "CI run 43540948562 · py3.12 job 132281135371 日志（Ran 2031 / OK skipped=33；Ran 184 / OK skipped=11）；基线 CI run 43528852884 · job 132241243161（Ran 1976 / skipped=33；184/11）（V80 推送后 run 实测 2031 = 1976 + 55）",
-        "value": "present"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D11",
-      "local": {
-        "evidence": "本机 2036 = V79 基线 1981 + 本批 55 例",
-        "value": "present"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "closed_after_cloud_rerun_43540948562",
-      "suite": "main",
-      "title": "本批（V80）新增 55 例已上云（临时条目已关闭）"
-    },
-    {
-      "caliber_note": "契约套云端发现数不变（184=184），差值全在 skip：客仓 10 + 交付包 1",
-      "cloud": {
-        "evidence": "CI run 43540948562 · py3.12 job 132281135371 日志（Ran 2031 / OK skipped=33；Ran 184 / OK skipped=11）；基线 CI run 43528852884 · job 132241243161（Ran 1976 / skipped=33；184/11）",
-        "executed": 173,
-        "ran": 184,
-        "skipped": 11
-      },
-      "dimension": "parity_contract_suite",
-      "gap": {
-        "executed_diff": -11,
-        "explained_by": [
-          "D02",
-          "D03"
-        ],
-        "ran_diff": 0,
-        "skip_diff": 11
-      },
-      "guards": [],
-      "id": "D09",
-      "local": {
-        "evidence": "本机 python -m unittest discover -s tests / tests_contract（-v 实测）",
-        "executed": 184,
-        "ran": 184,
-        "skipped": 0
-      },
-      "measured_at": "2026-11-14",
-      "risk_tier": "fast",
-      "suite": "contract",
-      "title": "契约套双端计数对账（tests_contract/）"
-    },
-    {
-      "caliber_note": "两端同态（0 skip）：登记它是为了让「每个 skipTest 都有归属」，不参与差值解释",
-      "cloud": {
-        "evidence": "回执随仓下发，云端同样可读；模拟实测 0 skip",
-        "value": "receipt-present"
-      },
-      "dimension": "in_repo_receipt_gate",
-      "guards": [
-        "tests_contract/test_v45.py:36",
-        "tests_contract/test_v45.py:45"
-      ],
-      "id": "D10",
-      "local": {
-        "evidence": "本机契约套 skipped=0，回执随仓在",
-        "value": "receipt-present"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "stable",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "suite": "contract",
-      "title": "仓内联调回执门（test_v45「尚无联调回执」）"
-    },
-    {
-      "caliber_note": "临时条目生命周期已收口：本批 46 例在 run 43548778699 全部执行，not_discovered.cloud 置 0，D08 的 ran_diff 回到 -5、executed_diff 回到 -35。条目保留可追溯，但已不参与差值解释。",
-      "cloud": {
-        "evidence": "CI run 43548778699 · py3.12 job 132306143979 日志 Ran 2077 = 云端基线 2031 + 本批 46",
-        "value": "present"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D12",
-      "local": {
-        "evidence": "本机 2082 = V80 基线 2036 + 本批 46 例",
-        "value": "present"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "closed_after_cloud_rerun_43548778699",
-      "suite": "main",
-      "title": "本批（V82）新增 46 例已上云（临时条目已关闭）"
-    },
-    {
-      "caliber_note": "临时条目生命周期已收口：本批 46 例在 run 43558490124 全部执行，not_discovered.cloud 置 0，D08 的 ran_diff 回到 -5、executed_diff 回到 -35。条目保留可追溯，但已不参与差值解释。",
-      "cloud": {
-        "evidence": "CI run 43558490124 · py3.12 job 132336649379 日志 Ran 2123 = 云端基线 2077 + 本批 46",
-        "value": "present"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D13",
-      "local": {
-        "evidence": "本机 2128 = V82 基线 2082 + 本批 46 例",
-        "value": "present"
-      },
-      "measured_at": "2026-11-14",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "closed_after_cloud_rerun_43558490124",
-      "suite": "main",
-      "title": "本批（V83）新增 46 例已上云（临时条目已关闭）"
-    },
-    {
-      "caliber_note": "V84 收口：tests/test_v84_tautology_golden_watch.py 54 例已在三解释器上跑过（ran 2177 / skipped 33），not_discovered 归 0，条目留册可追溯。",
-      "cloud": {
-        "evidence": "CI run 43643023044 · py3.12 job 132594550352 已跑到本批 54 例（Ran 2177）",
-        "value": "present"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D14",
-      "local": {
-        "evidence": "本机 2182 = V83 基线 2128 + 本批 54 例",
-        "value": "present"
-      },
-      "measured_at": "2026-11-15",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "closed_after_cloud_rerun_43643023044",
-      "suite": "main",
-      "title": "本批（V84）新增 54 例尚未上云（待 CI 回读后关闭）"
-    },
-    {
-      "caliber_note": "V41-A 新增 61 例（tests/test_ssyd_chronic_engine.py）+ V86 新增 42 例（tests/test_genome_dna.py）仅在本机；推送前云端不得假装已跑。 / V87-A 后本机主套 2328（+43），云端仍为前批 2177。 / V89 后本机主套 2415（+87），云端仍为前批 2177。",
-      "cloud": {
-        "evidence": "本批尚未推送，云端口径仍为前批 2177",
-        "value": "pending"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D15",
-      "local": {
-        "evidence": "本机 2415（V89 回读复核）= V84 2182 + V41-A 61 + V86 42 + V87-A 43 + V85 46",
-        "value": "present"
-      },
-      "measured_at": "2026-11-20",
-      "not_discovered": {
-        "cloud": 103,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "open_pending_cloud_sync",
-      "suite": "main",
-      "title": "本批 V41-A 61 例 + V86 42 例尚未上云（待 CI 回读后关闭）"
-    },
-    {
-      "batch": "V87-A",
-      "caliber_note": "本机不触发（文件在）；上云后预期 +1 skip，届时随 D08 云端回读同批登记，不得提前写进 skip 构成。",
-      "cloud": {
-        "evidence": "云端无 .user_skills 落点；skipTest 降级为 data/ctup_onboarding.json 记录格式校",
-        "value": "absent"
-      },
-      "dimension": "cross_machine_ctup_asset",
-      "guards": [
-        "tests/test_v87_molt_gene.py:207"
-      ],
-      "id": "D16",
-      "local": {
-        "evidence": "SKILL.md / unity_check.py 在本机 .user_skills 存在，SHA256 实校（a86895c5… / bf171fad…）",
-        "value": "present"
-      },
-      "measured_at": "2026-11-17",
-      "not_discovered": {
-        "cloud": 0,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "open_pending_cloud_sync",
-      "suite": "main",
-      "title": "CTUP 落点 SHA 校验跨机降级（本机校字节，云端只校记录）"
-    },
-    {
-      "batch": "V87-A",
-      "caliber_note": "上云后关闭；关闭条件 = CI 日志 Ran ≥ 2328 且 skipped 与 D16 一致。",
-      "cloud": {
-        "evidence": "本批尚未推送；云端口径仍为前批 2177",
-        "value": "pending"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D17",
-      "local": {
-        "evidence": "本机 2328 = V86 2285 + V87-A 43（Ran 2328 tests 实测）",
-        "value": "present"
-      },
-      "measured_at": "2026-11-17",
-      "not_discovered": {
-        "cloud": 43,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "open_pending_cloud_sync",
-      "suite": "main",
-      "title": "V87-A 43 例（test_genome_dna +20 / test_v87_molt_gene +23）尚未上云"
-    },
-    {
-      "batch": "V85",
-      "caliber_note": "上云后关闭；关闭条件 = CI 日志 Ran ≥ 2374 且 skipped 与 D16 一致。",
-      "cloud": {
-        "evidence": "本批尚未推送；云端口径仍为前批 2177",
-        "value": "pending"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D18",
-      "local": {
-        "evidence": "本机 2374 = V87-A 2328 + V85 46（Ran 2374 tests 实测）",
-        "value": "present"
-      },
-      "measured_at": "2026-11-17",
-      "not_discovered": {
-        "cloud": 46,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "open_pending_cloud_sync",
-      "suite": "main",
-      "title": "V85 46 例（test_v85_governable_tristate 26 / test_v85_ci_step_names 20）尚未上云"
-    },
-    {
-      "batch": "V88",
-      "caliber_note": "上云后关闭；关闭条件 = CI 日志 Ran ≥ 2392 且 skipped 与 D16 一致。",
-      "cloud": {
-        "evidence": "本批尚未推送；云端口径仍为前批 2177",
-        "value": "pending"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D19",
-      "local": {
-        "evidence": "本机 2392 = V85 2374 + V88 18（test_v88_activity_probe 7 / test_v88_batch_order 5 / test_v88_p2c_supply 6，Ran 2392 tests 实测）",
-        "value": "present"
-      },
-      "measured_at": "2026-11-19",
-      "not_discovered": {
-        "cloud": 18,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "open_pending_cloud_sync",
-      "suite": "main",
-      "title": "V88 18 例（activity_probe 7 / batch_order 5 / p2c_supply 6）尚未上云"
-    },
-    {
-      "caliber_note": "V89 新增 tests/test_v89_bayes_mech_matching.py 23 例仅在本机；推送前云端不得假装已跑。",
-      "cloud": {
-        "evidence": "本批尚未推送，云端口径仍为前批 2177",
-        "value": "pending"
-      },
-      "dimension": "batch_not_yet_on_cloud",
-      "guards": [],
-      "id": "D20",
-      "local": {
-        "evidence": "本机 V89 套件 23/23 OK（py3.13.16）",
-        "value": "present"
-      },
-      "measured_at": "2026-11-20",
-      "not_discovered": {
-        "cloud": 23,
-        "local": 0
-      },
-      "risk_tier": "fast",
-      "skip_attributed": {
-        "cloud": 0,
-        "local": 0
-      },
-      "status": "open_pending_cloud_sync",
-      "suite": "main",
-      "title": "本批 V89 新增 23 例尚未上云（待 CI 回读后关闭）"
-    }
-  ],
-  "measurement_protocol": {
-    "census_tool": "holoaeon_lathe/v80_guard_census2.py",
-    "cloud": "CI run 43540948562 · py3.12 job 132281135371 日志（Ran 2031 / OK skipped=33；Ran 184 / OK skipped=11）；基线 CI run 43528852884 · job 132241243161（Ran 1976 / skipped=33；184/11）",
-    "evidence_files": [
-      "holoaeon_lathe/V80_GUARD_CENSUS_FULL.json",
-      "holoaeon_lathe/V80_CLOUD_SIM.json",
-      "holoaeon_lathe/V80_CI_JOB_132241243161.log",
-      "holoaeon_lathe/V80_CI_JOB_132281135371_py3.12___tests_selftest_redline.log",
-      "holoaeon_lathe/V80_CI_JOB_132281135069_py3.10___tests_selftest_redline.log",
-      "holoaeon_lathe/V80_CI_JOB_132281135386_py3.8___tests_selftest_redline.log"
-    ],
-    "guard_census": "AST 静态普查 tests/ + tests_contract/（装饰器 / 模块级别名 / skipTest / raise SkipTest）",
-    "local": "本机 python -m unittest discover -s tests / tests_contract（-v 实测）",
-    "simulation": "本机云端条件模拟（v80_cloud_sim2.py：patch os.path.isdir/exists 判 F 盘与客仓/交付包不存在）"
+ "as_of": "2026-11-29",
+ "batch": "V89",
+ "caliber_note": "本注册簿登记「环境与环境之间的差异」，与 claims_registry 的 ledger_sources（账与账一致）不相交。云端值是执行端对账时登记的实测值，闸不联网不读 CI 日志。V89 起本机口径按程序化 result.skipped 实测（2415 / skipped 0），不再沿用 V88 的 skipped=3。V104 起本机口径为 2444 / skipped 0（本批净增 29 例，登记为 D21 尚未上云）。",
+ "entries": [
+  {
+   "caliber_note": "v70:26 是 HAVE_SITE 模块级探测因子（装饰器 L321 的判据来源），非独立跳过点；v72:291 是 setUpClass 抛 SkipTest → skip 记 1、类内 5 个 test 不计入 Ran，这是云端 Ran 少 5 的全部来源",
+   "cloud": {
+    "evidence": "ubuntu runner 无 F 盘；模拟实测受守卫影响 30 skip + 5 个测试不被发现",
+    "value": "absent"
+   },
+   "dimension": "f_drive_assets",
+   "guards": [
+    "tests/test_v52_cinema_gate.py:187",
+    "tests/test_v68_prehistory_ledger.py:363",
+    "tests/test_v70_prehistory_criteria.py:26",
+    "tests/test_v70_prehistory_criteria.py:321",
+    "tests/test_v71_prehistory_family.py:378",
+    "tests/test_v71_prehistory_family.py:392",
+    "tests/test_v71_prehistory_family.py:399",
+    "tests/test_v72_prehistory_injection.py:291",
+    "tests/test_v73_prehistory_tutor.py:360",
+    "tests/test_v73_prehistory_tutor.py:394"
+   ],
+   "id": "D01",
+   "local": {
+    "evidence": "本机 F:\\doubaowork 存在；受守卫保护的 34 个测试全部执行",
+    "value": "present"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 5,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 30,
+    "local": 0
+   },
+   "suite": "main",
+   "title": "F 盘素材与现场证据（doubaowork 根 / 真盘子料 / 真站点 / 素材目录）"
   },
-  "schema": "ENV-DELTA-REGISTRY-v1",
-  "self_digest": "c0faa34f7e216d3d"
+  {
+   "caliber_note": "test_ivsa_recon.py:26 是模块级 skipUnless 别名 GUARD，L35/40/45/58/67 五处 @GUARD 都用它；test_v43.py:64 在 AdapterBridge 的 setUp 里，两个测试各跳一次",
+   "cloud": {
+    "evidence": "仓库不含客仓；模拟实测 10 skip",
+    "value": "absent"
+   },
+   "dimension": "ivsa_guest_repo",
+   "guards": [
+    "tests_contract/test_dual_sync.py:63",
+    "tests_contract/test_ivsa_recon.py:26",
+    "tests_contract/test_ivsa_recon.py:35",
+    "tests_contract/test_ivsa_recon.py:40",
+    "tests_contract/test_ivsa_recon.py:45",
+    "tests_contract/test_ivsa_recon.py:58",
+    "tests_contract/test_ivsa_recon.py:67",
+    "tests_contract/test_plugin_runtime.py:35",
+    "tests_contract/test_plugin_runtime.py:43",
+    "tests_contract/test_v43.py:64"
+   ],
+   "id": "D02",
+   "local": {
+    "evidence": "本机客仓在，契约套 10 个相关测试全跑",
+    "value": "present"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 10,
+    "local": 0
+   },
+   "suite": "contract",
+   "title": "客仓 integrative-rehab-vsa（F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa）"
+  },
+  {
+   "caliber_note": "cdp.dna.PKG 指向仓外交付包目录；本机有包时照常全跑",
+   "cloud": {
+    "evidence": "仓库不含交付包；模拟实测 1 skip",
+    "value": "absent"
+   },
+   "dimension": "delivery_package",
+   "guards": [
+    "tests_contract/test_v43.py:50"
+   ],
+   "id": "D03",
+   "local": {
+    "evidence": "本机交付包在，DeliveryPkg 测试全跑",
+    "value": "present"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 1,
+    "local": 0
+   },
+   "suite": "contract",
+   "title": "交付包 PKG（F:\\doubaowork\\HoloAeon_V4冷热插拔赋能升级_20261102）"
+  },
+  {
+   "caliber_note": "V89 起两端不再同态：本机 0 skip（memory_of_yuan 已可导入）、云端 3 skip（仓库不含该模块）——构成主套 skip 差 +3，登记于 D08 的 explained_by",
+   "cloud": {
+    "evidence": "仓库不含该模块，导入必失败 → 三个测试各 skipTest 一次",
+    "value": "absent"
+   },
+   "dimension": "memory_of_yuan_module",
+   "guards": [
+    "tests/test_v12_v17_integration.py:134",
+    "tests/test_v12_v17_integration.py:144",
+    "tests/test_v12_v17_integration.py:154"
+   ],
+   "id": "D04",
+   "local": {
+    "evidence": "本机 V89 实测（2026-11-20）：import memory_of_yuan 成功，tests.test_v12_v17_integration 单跑 22/0 skip/0 fail，三条守卫不触发",
+    "value": "present-this-interp"
+   },
+   "measured_at": "2026-11-20",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "stable",
+   "skip_attributed": {
+    "cloud": 3,
+    "local": 0
+   },
+   "suite": "main",
+   "title": "仓外记忆模块 memory_of_yuan 未安装（两端同态）"
+  },
+  {
+   "caliber_note": "谱系条目：只证明该类差异已治，不参与现行差值解释（C8 金丝雀守此线）",
+   "cloud": {
+    "evidence": "云端 checkout LF，同一判据下 334 条 0 不匹配",
+    "value": "lf-checkout"
+   },
+   "dimension": "crlf_caliber",
+   "guards": [],
+   "id": "D05",
+   "local": {
+    "evidence": "本机工作区 CRLF，V78b 起清单按 LF 归一化比对",
+    "value": "crlf-worktree"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "stable",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "resolved_by_V78b",
+   "title": "CRLF 工作区 vs LF checkout（已治：清单 LF 归一化口径）"
+  },
+  {
+   "caliber_note": "谱系条目：只证明该类差异已治，不参与现行差值解释",
+   "cloud": {
+    "evidence": "GitHub runner 默认 UTC；V81 起闸内取 _today_cst",
+    "value": "UTC"
+   },
+   "dimension": "timezone_utc8",
+   "guards": [],
+   "id": "D06",
+   "local": {
+    "evidence": "本机 Asia/Shanghai",
+    "value": "UTC+8"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "stable",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "resolved_by_V81",
+   "title": "本机 UTC+8 vs runner UTC（已治：_today_cst 统一取 CST）"
+  },
+  {
+   "caliber_note": "版本矩阵本身不产生 skip；py3.8 若出现语法/API 差异另案登记",
+   "cloud": {
+    "evidence": "ci.yml 三版本矩阵；日志锚点取 py3.12 job",
+    "value": "3.8 / 3.10 / 3.12"
+   },
+   "dimension": "python_matrix",
+   "guards": [],
+   "id": "D07",
+   "local": {
+    "evidence": "本机 python --version 实测",
+    "value": "3.13.14"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "stable",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "title": "解释器矩阵：本机 3.13.14 vs CI 3.8 / 3.10 / 3.12"
+  },
+  {
+   "caliber_note": "V104 本机 2444/0/2444 对云端 2177/33/2144；ran −267 / executed −300 / skip +33，其中 D01 解释 −5、D04 解释 skip +3、D15 −103、D17 −43、D18 −46、D19 −18、D20 −23、D21 −29（合计 −267）",
+   "cloud": {
+    "evidence": "CI run 43643023044 · py3.12 job 132594550352 日志 Ran 2177 / skipped 33；py3.10 132594550278 / py3.8 132594550080 同值（三 job success）",
+    "executed": 2144,
+    "ran": 2177,
+    "skipped": 33
+   },
+   "dimension": "parity_main_suite",
+   "gap": {
+    "executed_diff": -300,
+    "explained_by": [
+     "D01",
+     "D04",
+     "D15",
+     "D17",
+     "D18",
+     "D19",
+     "D20",
+     "D21"
+    ],
+    "ran_diff": -267,
+    "skip_diff": 33
+   },
+   "guards": [],
+   "id": "D08",
+   "local": {
+    "evidence": "本机 python -m unittest discover -s tests 实测（V104 收口前：Ran 2444 / skipped 0 / failures 0；tests_contract 184 / 0）",
+    "executed": 2444,
+    "ran": 2444,
+    "skipped": 0
+   },
+   "measured_at": "2026-11-20",
+   "risk_tier": "fast",
+   "suite": "main",
+   "title": "主套双端计数对账（tests/）"
+  },
+  {
+   "caliber_note": "临时条目生命周期已收口：本批 55 例在 run 43540948562 全部执行，not_discovered.cloud 置 0，D08 的 ran_diff 回到 -5、executed_diff 回到 -35。条目保留可追溯，但已不参与差值解释。",
+   "cloud": {
+    "evidence": "CI run 43540948562 · py3.12 job 132281135371 日志（Ran 2031 / OK skipped=33；Ran 184 / OK skipped=11）；基线 CI run 43528852884 · job 132241243161（Ran 1976 / skipped=33；184/11）（V80 推送后 run 实测 2031 = 1976 + 55）",
+    "value": "present"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D11",
+   "local": {
+    "evidence": "本机 2036 = V79 基线 1981 + 本批 55 例",
+    "value": "present"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "closed_after_cloud_rerun_43540948562",
+   "suite": "main",
+   "title": "本批（V80）新增 55 例已上云（临时条目已关闭）"
+  },
+  {
+   "caliber_note": "契约套云端发现数不变（184=184），差值全在 skip：客仓 10 + 交付包 1",
+   "cloud": {
+    "evidence": "CI run 43540948562 · py3.12 job 132281135371 日志（Ran 2031 / OK skipped=33；Ran 184 / OK skipped=11）；基线 CI run 43528852884 · job 132241243161（Ran 1976 / skipped=33；184/11）",
+    "executed": 173,
+    "ran": 184,
+    "skipped": 11
+   },
+   "dimension": "parity_contract_suite",
+   "gap": {
+    "executed_diff": -11,
+    "explained_by": [
+     "D02",
+     "D03"
+    ],
+    "ran_diff": 0,
+    "skip_diff": 11
+   },
+   "guards": [],
+   "id": "D09",
+   "local": {
+    "evidence": "本机 python -m unittest discover -s tests / tests_contract（-v 实测）",
+    "executed": 184,
+    "ran": 184,
+    "skipped": 0
+   },
+   "measured_at": "2026-11-14",
+   "risk_tier": "fast",
+   "suite": "contract",
+   "title": "契约套双端计数对账（tests_contract/）"
+  },
+  {
+   "caliber_note": "两端同态（0 skip）：登记它是为了让「每个 skipTest 都有归属」，不参与差值解释",
+   "cloud": {
+    "evidence": "回执随仓下发，云端同样可读；模拟实测 0 skip",
+    "value": "receipt-present"
+   },
+   "dimension": "in_repo_receipt_gate",
+   "guards": [
+    "tests_contract/test_v45.py:36",
+    "tests_contract/test_v45.py:45"
+   ],
+   "id": "D10",
+   "local": {
+    "evidence": "本机契约套 skipped=0，回执随仓在",
+    "value": "receipt-present"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "stable",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "suite": "contract",
+   "title": "仓内联调回执门（test_v45「尚无联调回执」）"
+  },
+  {
+   "caliber_note": "临时条目生命周期已收口：本批 46 例在 run 43548778699 全部执行，not_discovered.cloud 置 0，D08 的 ran_diff 回到 -5、executed_diff 回到 -35。条目保留可追溯，但已不参与差值解释。",
+   "cloud": {
+    "evidence": "CI run 43548778699 · py3.12 job 132306143979 日志 Ran 2077 = 云端基线 2031 + 本批 46",
+    "value": "present"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D12",
+   "local": {
+    "evidence": "本机 2082 = V80 基线 2036 + 本批 46 例",
+    "value": "present"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "closed_after_cloud_rerun_43548778699",
+   "suite": "main",
+   "title": "本批（V82）新增 46 例已上云（临时条目已关闭）"
+  },
+  {
+   "caliber_note": "临时条目生命周期已收口：本批 46 例在 run 43558490124 全部执行，not_discovered.cloud 置 0，D08 的 ran_diff 回到 -5、executed_diff 回到 -35。条目保留可追溯，但已不参与差值解释。",
+   "cloud": {
+    "evidence": "CI run 43558490124 · py3.12 job 132336649379 日志 Ran 2123 = 云端基线 2077 + 本批 46",
+    "value": "present"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D13",
+   "local": {
+    "evidence": "本机 2128 = V82 基线 2082 + 本批 46 例",
+    "value": "present"
+   },
+   "measured_at": "2026-11-14",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "closed_after_cloud_rerun_43558490124",
+   "suite": "main",
+   "title": "本批（V83）新增 46 例已上云（临时条目已关闭）"
+  },
+  {
+   "caliber_note": "V84 收口：tests/test_v84_tautology_golden_watch.py 54 例已在三解释器上跑过（ran 2177 / skipped 33），not_discovered 归 0，条目留册可追溯。",
+   "cloud": {
+    "evidence": "CI run 43643023044 · py3.12 job 132594550352 已跑到本批 54 例（Ran 2177）",
+    "value": "present"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D14",
+   "local": {
+    "evidence": "本机 2182 = V83 基线 2128 + 本批 54 例",
+    "value": "present"
+   },
+   "measured_at": "2026-11-15",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "closed_after_cloud_rerun_43643023044",
+   "suite": "main",
+   "title": "本批（V84）新增 54 例尚未上云（待 CI 回读后关闭）"
+  },
+  {
+   "caliber_note": "V41-A 新增 61 例（tests/test_ssyd_chronic_engine.py）+ V86 新增 42 例（tests/test_genome_dna.py）仅在本机；推送前云端不得假装已跑。 / V87-A 后本机主套 2328（+43），云端仍为前批 2177。 / V89 后本机主套 2415（+87），云端仍为前批 2177。",
+   "cloud": {
+    "evidence": "本批尚未推送，云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D15",
+   "local": {
+    "evidence": "本机 2415（V89 回读复核）= V84 2182 + V41-A 61 + V86 42 + V87-A 43 + V85 46",
+    "value": "present"
+   },
+   "measured_at": "2026-11-20",
+   "not_discovered": {
+    "cloud": 103,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "本批 V41-A 61 例 + V86 42 例尚未上云（待 CI 回读后关闭）"
+  },
+  {
+   "batch": "V87-A",
+   "caliber_note": "本机不触发（文件在）；上云后预期 +1 skip，届时随 D08 云端回读同批登记，不得提前写进 skip 构成。",
+   "cloud": {
+    "evidence": "云端无 .user_skills 落点；skipTest 降级为 data/ctup_onboarding.json 记录格式校",
+    "value": "absent"
+   },
+   "dimension": "cross_machine_ctup_asset",
+   "guards": [
+    "tests/test_v87_molt_gene.py:207"
+   ],
+   "id": "D16",
+   "local": {
+    "evidence": "SKILL.md / unity_check.py 在本机 .user_skills 存在，SHA256 实校（a86895c5… / bf171fad…）",
+    "value": "present"
+   },
+   "measured_at": "2026-11-17",
+   "not_discovered": {
+    "cloud": 0,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "CTUP 落点 SHA 校验跨机降级（本机校字节，云端只校记录）"
+  },
+  {
+   "batch": "V87-A",
+   "caliber_note": "上云后关闭；关闭条件 = CI 日志 Ran ≥ 2328 且 skipped 与 D16 一致。",
+   "cloud": {
+    "evidence": "本批尚未推送；云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D17",
+   "local": {
+    "evidence": "本机 2328 = V86 2285 + V87-A 43（Ran 2328 tests 实测）",
+    "value": "present"
+   },
+   "measured_at": "2026-11-17",
+   "not_discovered": {
+    "cloud": 43,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "V87-A 43 例（test_genome_dna +20 / test_v87_molt_gene +23）尚未上云"
+  },
+  {
+   "batch": "V85",
+   "caliber_note": "上云后关闭；关闭条件 = CI 日志 Ran ≥ 2374 且 skipped 与 D16 一致。",
+   "cloud": {
+    "evidence": "本批尚未推送；云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D18",
+   "local": {
+    "evidence": "本机 2374 = V87-A 2328 + V85 46（Ran 2374 tests 实测）",
+    "value": "present"
+   },
+   "measured_at": "2026-11-17",
+   "not_discovered": {
+    "cloud": 46,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "V85 46 例（test_v85_governable_tristate 26 / test_v85_ci_step_names 20）尚未上云"
+  },
+  {
+   "batch": "V88",
+   "caliber_note": "上云后关闭；关闭条件 = CI 日志 Ran ≥ 2392 且 skipped 与 D16 一致。",
+   "cloud": {
+    "evidence": "本批尚未推送；云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D19",
+   "local": {
+    "evidence": "本机 2392 = V85 2374 + V88 18（test_v88_activity_probe 7 / test_v88_batch_order 5 / test_v88_p2c_supply 6，Ran 2392 tests 实测）",
+    "value": "present"
+   },
+   "measured_at": "2026-11-19",
+   "not_discovered": {
+    "cloud": 18,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "V88 18 例（activity_probe 7 / batch_order 5 / p2c_supply 6）尚未上云"
+  },
+  {
+   "caliber_note": "V89 新增 tests/test_v89_bayes_mech_matching.py 23 例仅在本机；推送前云端不得假装已跑。",
+   "cloud": {
+    "evidence": "本批尚未推送，云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D20",
+   "local": {
+    "evidence": "本机 V89 套件 23/23 OK（py3.13.16）",
+    "value": "present"
+   },
+   "measured_at": "2026-11-20",
+   "not_discovered": {
+    "cloud": 23,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "本批 V89 新增 23 例尚未上云（待 CI 回读后关闭）"
+  },
+  {
+   "batch": "V104",
+   "caliber_note": "V104 新增 29 例（插件收口批扩池：tests 侧净增 2415→2444）仅在本机；推送前云端不得假装已跑。关闭条件 = CI 日志 Ran ≥ 2444 且 skipped 与 D16 一致。",
+   "cloud": {
+    "evidence": "本批尚未推送，云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D21",
+   "local": {
+    "evidence": "本机 2444 = V89 2415 + V104 29（Ran 2444 tests 实测，skipped 0 / failures 0）",
+    "value": "present"
+   },
+   "measured_at": "2026-11-29",
+   "not_discovered": {
+    "cloud": 29,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "本批 V104 新增 29 例尚未上云（待 CI 回读后关闭）"
+  }
+ ],
+ "measurement_protocol": {
+  "census_tool": "holoaeon_lathe/v80_guard_census2.py",
+  "cloud": "CI run 43540948562 · py3.12 job 132281135371 日志（Ran 2031 / OK skipped=33；Ran 184 / OK skipped=11）；基线 CI run 43528852884 · job 132241243161（Ran 1976 / skipped=33；184/11）",
+  "evidence_files": [
+   "holoaeon_lathe/V80_GUARD_CENSUS_FULL.json",
+   "holoaeon_lathe/V80_CLOUD_SIM.json",
+   "holoaeon_lathe/V80_CI_JOB_132241243161.log",
+   "holoaeon_lathe/V80_CI_JOB_132281135371_py3.12___tests_selftest_redline.log",
+   "holoaeon_lathe/V80_CI_JOB_132281135069_py3.10___tests_selftest_redline.log",
+   "holoaeon_lathe/V80_CI_JOB_132281135386_py3.8___tests_selftest_redline.log"
+  ],
+  "guard_census": "AST 静态普查 tests/ + tests_contract/（装饰器 / 模块级别名 / skipTest / raise SkipTest）",
+  "local": "本机 python -m unittest discover -s tests / tests_contract（-v 实测）",
+  "simulation": "本机云端条件模拟（v80_cloud_sim2.py：patch os.path.isdir/exists 判 F 盘与客仓/交付包不存在）"
+ },
+ "schema": "ENV-DELTA-REGISTRY-v1",
+ "self_digest": "46195433b43f35d0"
 }

@@ -95,7 +95,7 @@
     },
     {
       "id": "H9",
-      "name": "维度 25/47/9 与 spec 0.9.1 未动",
+      "name": "维度 25/47/9 与 spec 0.9.1 未动（扩展包数取下界 >= 11）",
       "ok": true,
       "detail": {
         "lock": {
@@ -104,7 +104,7 @@
           "packs": 9
         },
         "PACK_ORDER": 9,
-        "EXTRA_PACK_ORDER": 10,
+        "EXTRA_PACK_ORDER": 20,
         "spec_version": "0.9.1"
       }
     }

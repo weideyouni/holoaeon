@@ -47,7 +47,7 @@ class TestPackSpec(unittest.TestCase):
 
     def test_version_sync(self):
         from holoaeon.spec import DOC_VERSION, VERSION
-        self.assertEqual(DOC_VERSION, "0.9.103")  # FG-V3 同批重钉（0.9.102→0.9.103；唯一精确权威点在 spec.py）
+        self.assertEqual(DOC_VERSION, "0.9.104")  # V104 同批重钉（0.9.103→0.9.104；唯一精确权威点在 spec.py）
         self.assertEqual(VERSION, "0.9.1")       # 冻结不动
 
     def test_install_on_kernel(self):

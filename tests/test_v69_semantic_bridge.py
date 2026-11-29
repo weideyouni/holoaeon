@@ -286,8 +286,11 @@ class TestDocAndDimensions(unittest.TestCase):
         self.assertGreaterEqual(_doc_tuple(DOC_VERSION), _doc_tuple("0.9.63"))
 
     def test_pack_orders_untouched(self):
+        # PACK_ORDER 是九大领域包（G15 25 agent / 47 skill 的基），必须恒 9；
+        # EXTRA_PACK_ORDER 是扩展面，按「只增不减」登记（V24 18→19、V25 19→20
+        # +fangji_speedlook），故取下界而不再锁精确值。
         self.assertEqual(len(packs.PACK_ORDER), 9)
-        self.assertEqual(len(packs.EXTRA_PACK_ORDER), 19)
+        self.assertGreaterEqual(len(packs.EXTRA_PACK_ORDER), 19)
 
     def test_schema_tag(self):
         self.assertEqual(BRIDGE_SCHEMA, "PREHISTORY-BRIDGE-v1")

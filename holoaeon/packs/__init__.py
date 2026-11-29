@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """HoloAeon 九大领域包注册表 + 横切扩展包（第十：认知主权；第十一：SD-Distill；第十二：全域生活；
 第十三：全息纪元；第十四：代谢层；第十五：肾单位 P0 认知账本；第十六：补齐短板 UPLIFT；
-第十七：四人全维度数字分身；第十八：全量技能矩阵六机制；第十九：冷热插拔赋能升级与内外融合协议）。"""
+第十七：四人全维度数字分身；第十八：全量技能矩阵六机制；第十九：冷热插拔赋能升级与内外融合协议；
+第二十五：袖珍方剂速查 1331×1331 超级矩阵 V3.0 速查插件）。"""
 from __future__ import annotations
 
 from typing import Dict, List
@@ -34,6 +35,7 @@ from .super_agent_pack import SuperAgentPack
 from .concept_anatomy_pack import ConceptAnatomyPack
 from .engineering_skills_pack import EngineeringSkillsPack
 from .swarm_intel_pack import SwarmIntelPack
+from .fangji_speedlook_pack import FangjiSpeedLookPack
 from .writing import WritingPack
 
 # 九大领域包（每次调用返回新实例，避免共享状态）
@@ -86,6 +88,12 @@ def all_packs() -> List[DomainPack]:
 # （第二十四：工程技能本地化 eng_skills，2026-11-04 增量旁挂（V22），
 #   mattpocock/skills（MIT, 310K★）蒸馏本地化：LLM提示词→确定性Python函数，
 #   8技能/4角色/2工作流，纯标准库确定性离线，同输入→同输出。）
+# （第二十五：袖珍中医临床专科必备方剂速查手册 1331×1331 超级矩阵 V3.0 速查插件
+#   fangji_speedlook，2026-11-29 增量旁挂，
+#   上游实体 SG-MASTER-FANGJI-1331x1331-SUPER-MAS-V3.0 / RUNTIME-HOLOGRAPHIC-V3.0，
+#   11³ 双轴 1331×1331，12技能/0角色/0工作流，三接入面 inproc·bus·bridge，
+#   单文件双模导入（holoaeon 内深度耦合 / 拷走 standalone 直跑），
+#   零剂量零处方、七道安全闸、neural=False、claim=0、碳基终裁。）
 # ------------------------------------------------------------------------------------
 EXTRA_PACK_REGISTRY: Dict[str, type] = {
     SovereigntyPack.key: SovereigntyPack,
@@ -107,6 +115,7 @@ EXTRA_PACK_REGISTRY: Dict[str, type] = {
     ConceptAnatomyPack.key: ConceptAnatomyPack,
     EngineeringSkillsPack.key: EngineeringSkillsPack,
     SwarmIntelPack.key: SwarmIntelPack,
+    FangjiSpeedLookPack.key: FangjiSpeedLookPack,
 }
 
 EXTRA_PACK_ORDER: List[str] = ["sovereignty", "subdistill", "omnilife", "omnicore",
@@ -115,7 +124,7 @@ EXTRA_PACK_ORDER: List[str] = ["sovereignty", "subdistill", "omnilife", "omnicor
                                 "topology_resonance", "quartet_director",
                                 "vector_sea", "dehallucination",
                                 "super_agent", "concept_anatomy",
-                                "eng_skills", "swarm_intel"]
+                                "eng_skills", "swarm_intel", "fangji_speedlook"]
 
 
 def get_extra_pack(key: str) -> DomainPack:

@@ -35,10 +35,16 @@ class TestScanReport(unittest.TestCase):
         self.assertTrue(self.rep["ok"], self.rep.get("drift"))
 
     def test_a2_hits_total_is_eight(self):
-        self.assertEqual(self.rep["hits_total"], 8)
+        """V104 起 8 → 15（fangji_speedlook_pack 锁数不变量 + 身份在位各 7 条）。
+
+        取下界 >= 8：登记只增不减，新增正当恒真用途不改判据、只加账。
+        """
+        self.assertGreaterEqual(self.rep["hits_total"], 8)
 
     def test_a3_allowlisted_all_eight(self):
-        self.assertEqual(len(self.rep["allowlisted"]), 8)
+        """同上：命中条数与登记条数必须相等，且不得有未登记命中。"""
+        self.assertGreaterEqual(len(self.rep["allowlisted"]), 8)
+        self.assertEqual(len(self.rep["allowlisted"]), self.rep["hits_total"])
         self.assertEqual(self.rep["unregistered"], [])
 
     def test_a4_drift_empty(self):
@@ -335,9 +341,13 @@ class TestCanaries(unittest.TestCase):
         self.assertIsNone(S.match_hit(hit, moved))
 
     def test_c8_eight_legit_uses_not_red(self):
-        """C8：8 处正当用途登记后必须静默通过（误伤即这条要拦的）。"""
+        """C8：正当用途登记后必须静默通过（误伤即这条要拦的）。
+
+        V104 起登记面 8 → 15（+fangji_speedlook_pack 7 条），取「>= 8 且等于命中数」。
+        """
         self.assertTrue(self.rep["ok"])
-        self.assertEqual(len(self.rep["allowlisted"]), 8)
+        self.assertGreaterEqual(len(self.rep["allowlisted"]), 8)
+        self.assertEqual(len(self.rep["allowlisted"]), self.rep["hits_total"])
         self.assertEqual(self.rep["unregistered"], [])
 
 
@@ -372,7 +382,7 @@ class TestCrossBatch(unittest.TestCase):
 class TestDocSync(unittest.TestCase):
     def test_i1_doc_version_is_current(self):  # 原名 test_i1_doc_version_is_0978（V84 建批标签；批号不写死见 test_i3）
         from holoaeon import spec
-        self.assertEqual(spec.DOC_VERSION, "0.9.103")  # FG-V3 同批重钉（0.9.102→0.9.103；唯一精确权威点在 spec.py）
+        self.assertEqual(spec.DOC_VERSION, "0.9.104")  # V104 同批重钉（0.9.103→0.9.104；唯一精确权威点在 spec.py）
 
     def test_i2_allowlist_batch_is_v84(self):
         doc = json.load(io.open(

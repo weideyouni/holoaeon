@@ -21,9 +21,13 @@ class TestT09BatchTokenPrefix(unittest.TestCase):
                     "%s-V2" % p)
 
     def test_prefixed_vs_bare_no_false_red(self):
+        # 金丝雀不写死批次号：取权威源 spec.py::DOC_VERSION 派生号，再套仓前缀，
+        # 只验「前缀被归一、与裸号同批次」，升版不误红（V104 起）。
+        cur = G._spec_batch_token()
+        self.assertTrue(cur, "spec 派生批次号缺失")
         ctx = G._ctx(texts={
-            "readme_zh": "| 最新批次 | **FG-V103 锻闸病型库扩充（DT-07/DT-08）** |\n",
-            "readme_en": "| Latest batch | **FG-V103 defect-library expansion** |\n",
+            "readme_zh": "| 最新批次 | **FG-%s 前缀等价性金丝雀** |\n" % cur,
+            "readme_en": "| Latest batch | **FG-%s prefix-equivalence canary** |\n" % cur,
         })
         self.assertEqual(G.batch_order_monotonic(ctx), [])
 

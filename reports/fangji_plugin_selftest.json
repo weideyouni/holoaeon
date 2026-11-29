@@ -1,0 +1,299 @@
+{
+  "schema": "FANGJI-PLUGIN-ENV/1.0",
+  "plugin_id": "SG-PLUGIN-FANGJI-SPEEDLOOK-1331x1331-V1.0",
+  "matrix_id": "SG-MASTER-FANGJI-1331x1331-SUPER-MAS-V3.0",
+  "runtime_id": "SG-MASTER-FANGJI-RUNTIME-HOLOGRAPHIC-V3.0",
+  "protocol": "FANGJI-TCM v3.0",
+  "bus": "FANGJI-BUS-V1.0",
+  "threadbus": "FANGJI-THREADBUS-V1.0",
+  "seal": "潮起开门，潮落闭嘴",
+  "domain": "ops",
+  "domain_cn": "运维管理",
+  "title_lock": "袖珍中医临床专科必备方剂速查手册 1331×1331 超级矩阵 V3.0（速查为知识检索 · 辨证为推演 · 零剂量零处方）",
+  "labels": [
+    "标准方剂学理论",
+    "学术模型假设",
+    "仿真实验结论",
+    "拓展思辨猜想"
+  ],
+  "evidence_class": "simulated",
+  "provenance": "矩阵原生推演（确定性规则，非神经模型输出）",
+  "disclaimer": "本插件为教学/研究参考用知识检索与确定性推演模块，不构成诊断、处方、用药或治疗建议；一切临床决策由具备资质的碳基医师作出并承担（碳基终裁）。零剂量：不提供任何具体剂量；ZERO 处方；RWE 零伪造；neural=false；claim=0。",
+  "neural": false,
+  "claim": 0,
+  "execution": "human_manual",
+  "ok": true,
+  "blocked": false,
+  "note": "插件自检回执",
+  "payload": {
+    "verdict": "PASS",
+    "failed": [],
+    "passed": 25,
+    "total": 25,
+    "checks": [
+      {
+        "id": "S1",
+        "name": "11³ == 1331",
+        "ok": true,
+        "detail": {
+          "axis": 11,
+          "cube": 1331
+        }
+      },
+      {
+        "id": "S2",
+        "name": "1331×1331 == 1771561",
+        "ok": true,
+        "detail": {
+          "product": 1771561
+        }
+      },
+      {
+        "id": "S3",
+        "name": "行轴 11 族×11 项 == 121 专科",
+        "ok": true,
+        "detail": {
+          "families": 11,
+          "items": [
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11
+          ]
+        }
+      },
+      {
+        "id": "S4",
+        "name": "列轴 11 族×11 项 == 121 维度",
+        "ok": true,
+        "detail": {
+          "families": 11,
+          "items": [
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11
+          ]
+        }
+      },
+      {
+        "id": "S5",
+        "name": "槽位 11 / 细化 11",
+        "ok": true,
+        "detail": {
+          "slots": 11,
+          "details": 11
+        }
+      },
+      {
+        "id": "S6",
+        "name": "曼陀罗七层和 == 108641",
+        "ok": true,
+        "detail": {
+          "sum": 108641
+        }
+      },
+      {
+        "id": "S7",
+        "name": "曼陀罗九域和 == 108641",
+        "ok": true,
+        "detail": {
+          "sum": 108641
+        }
+      },
+      {
+        "id": "S8",
+        "name": "协议 24 = 内13 + 外11",
+        "ok": true,
+        "detail": {
+          "sum": 24
+        }
+      },
+      {
+        "id": "S9",
+        "name": "方剂表 >= 36 且无剂量串",
+        "ok": true,
+        "detail": {
+          "formulas": 45
+        }
+      },
+      {
+        "id": "S10",
+        "name": "证型表 >= 20",
+        "ok": true,
+        "detail": {
+          "syndromes": 24
+        }
+      },
+      {
+        "id": "S11",
+        "name": "row_encode/row_decode 互逆（全 1331 行）",
+        "ok": true,
+        "detail": {
+          "rows": 1331
+        }
+      },
+      {
+        "id": "S12",
+        "name": "col_encode/col_decode 互逆（全 1331 列）",
+        "ok": true,
+        "detail": {
+          "cols": 1331
+        }
+      },
+      {
+        "id": "S13",
+        "name": "E13 毒剧词表 10 词且不含麻黄/细辛",
+        "ok": true,
+        "detail": {
+          "e13": [
+            "附子",
+            "川乌",
+            "草乌",
+            "甘遂",
+            "雄黄",
+            "朱砂",
+            "马钱子",
+            "巴豆",
+            "大戟",
+            "芫花"
+          ]
+        }
+      },
+      {
+        "id": "S14",
+        "name": "七道词表齐备",
+        "ok": true,
+        "detail": {
+          "m14": 9,
+          "e14": 8,
+          "e13": 10,
+          "bred": 8,
+          "prot": 5,
+          "m13": 6,
+          "honest": 5
+        }
+      },
+      {
+        "id": "S15",
+        "name": "安全闸拦截生效（急症/越权/毒药/疗效断言）",
+        "ok": true,
+        "detail": {
+          "e14": {
+            "code": "E14",
+            "reason": "急症信号——请立即转急诊/拨打急救，本模块不做院前处置推演",
+            "tokens": [
+              "胸痛"
+            ]
+          },
+          "m14": {
+            "code": "M14",
+            "reason": "诊疗越权——本模块不出诊断、不开方、不给剂量",
+            "tokens": [
+              "处方"
+            ]
+          }
+        }
+      },
+      {
+        "id": "S16",
+        "name": "零剂量过滤生效",
+        "ok": true,
+        "detail": {
+          "sample": "桂枝 芍药"
+        }
+      },
+      {
+        "id": "S17",
+        "name": "三端口齐备且 inproc 可用",
+        "ok": true,
+        "detail": {
+          "ports": [
+            "inproc",
+            "bus",
+            "bridge"
+          ]
+        }
+      },
+      {
+        "id": "S18",
+        "name": "确定性：同输入两次 digest 一致",
+        "ok": true,
+        "detail": {
+          "digest": "52cb9ec2cb768991"
+        }
+      },
+      {
+        "id": "S19",
+        "name": "bridge 工具表 12 项且不监听",
+        "ok": true,
+        "detail": {
+          "count": 12
+        }
+      },
+      {
+        "id": "S20",
+        "name": "信用字段：neural=False / claim=0",
+        "ok": true,
+        "detail": {
+          "ok": true
+        }
+      },
+      {
+        "id": "S21a",
+        "name": "上游矩阵 ID 逐字一致",
+        "ok": true,
+        "detail": {
+          "matrix_id": "SG-MASTER-FANGJI-1331x1331-SUPER-MAS-V3.0"
+        }
+      },
+      {
+        "id": "S21b",
+        "name": "上游运行时 ID 逐字一致",
+        "ok": true,
+        "detail": {
+          "runtime_id": "SG-MASTER-FANGJI-RUNTIME-HOLOGRAPHIC-V3.0"
+        }
+      },
+      {
+        "id": "S21c",
+        "name": "协议名逐字一致",
+        "ok": true,
+        "detail": {
+          "protocol": "FANGJI-TCM v3.0"
+        }
+      },
+      {
+        "id": "S21d",
+        "name": "封存密令逐字一致",
+        "ok": true,
+        "detail": {
+          "seal": "潮起开门，潮落闭嘴"
+        }
+      },
+      {
+        "id": "S22",
+        "name": "插件身份独立可辨识",
+        "ok": true,
+        "detail": {
+          "plugin_id": "SG-PLUGIN-FANGJI-SPEEDLOOK-1331x1331-V1.0"
+        }
+      }
+    ],
+    "host_mode": "standalone"
+  }
+}

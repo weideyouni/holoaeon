@@ -1,0 +1,252 @@
+{
+  "ticket": "DAILY_GATE_20261129",
+  "task_id": "14761733914370",
+  "task_name": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-11-29T09:19:30+08:00",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": {
+    "device_name": "WIN-PIB9JHIKQ43",
+    "env_id": "client:1044603:1976275916818668",
+    "os": "windows",
+    "shell": "powershell",
+    "python": "3.13.16"
+  },
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "git_head_short": "6e0a493",
+  "git_head_prev_short": "adc1065",
+  "git_head_subject": "FG-V3 followup: .gitignore 收纳 _backup_* / bak_holo_red / 旧 push 日志（分拣裁 skip 落地）",
+  "git_dirty_lines_after": 0,
+  "git_dirty_note": "本轮开工与收尾均 git status --porcelain 零行（工作树全净）；闸①与闸②均为只读，唯一写盘为 reports/gate_fusion_v4.json（闸门自身产物，非代码改动）",
+  "spec_doc_version": "0.9.103",
+  "spec_version": "0.9.1",
+  "gate_json_doc_version": "0.9.3",
+  "gate_json_note": "reports/gate_fusion_v4.json 本轮被闸①重写（LastWriteTime=2026-11-29 09:15:05，7768B），passed=34/34、verdict=PASS、evidence_class=simulated；其内置 doc_version 字段仍写 0.9.3（字段口径与 spec.py 的 0.9.103 长期不一致，待裁定，不影响闸结果）",
+  "verdict": "RED",
+  "verdict_note": "一红六绿：闸① SHA256SUMS 四红线已随 FG-V3 批（清单定版 423 行）转绿，34/34 PASS 且 JSON 首次按本轮落盘；但闸② 单测仍 5 条 FAIL，单点根因为 regulation_semantic_consistency 面的 PHC-2025 source_sha16 漂移（README.zh-CN.md 在 adc1065 中被改，pin 未回写）。g3~g7 全绿。",
+  "gates": [
+    {
+      "id": "g1",
+      "name": "v3_gate.py",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "exit_code": 0,
+      "sec": 1.66,
+      "passed": 34,
+      "total": 34,
+      "result": "GREEN",
+      "verdict": "PASS",
+      "gate_json_written": true,
+      "gate_json_mtime": "2026-11-29 09:15:05",
+      "gate_json_bytes": 7768,
+      "sums_effective_lines": 423,
+      "sums_bad_count": 0,
+      "sums_note": "11-28 报的 4 项 mismatch（claims_registry / genome_dna / attestation.md / verax_verify.py）在 adc1065「清单口径 423 定版」后归零；本轮零 mismatch",
+      "a1_detail": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "a1_detail_source": "本轮直读 reports/gate_fusion_v4.json（checks 数组内 id=='A1'，ok=true），非陈旧件",
+      "a1_corroboration": "g3 G15 packs — agents=25, skills=47；g6 快照锁 {'agents':25,'skills':47,'packs':9}"
+    },
+    {
+      "id": "g2",
+      "name": "unittest discover",
+      "cmd": "python -m unittest discover -s tests",
+      "exit_code": 1,
+      "sec": 75.85,
+      "tests_ran": 2415,
+      "failures": 5,
+      "errors": 0,
+      "passed": 2410,
+      "total": 2415,
+      "result": "RED",
+      "summary_line": "Ran 2415 tests in 74.872s / FAILED (failures=5)",
+      "root_cause": "regulation_semantic_consistency 面单点：PHC-2025 pin 记录的 source_sha16 与 README.zh-CN.md 实测 sha16 不一致（pin=9efd4ca52667efd2 / 实测=08c5fffdd26e0d4b，size=196226B，mtime=2026-11-29 03:56:29）。claims gate 报「改源须同时更新 verified_at 与 sha16」，而 pin 的 verified_at 仍为 2026-11-28。源头为 adc1065（README 三处同步 423）改动了 README.zh-CN.md 但未同批回写 regulation_pins。",
+      "failed_tests": [
+        {
+          "test": "tests/test_v75_claims_gate.py:132 TestReadback.test_06_baseline_green",
+          "assert": "'FAIL' != 'PASS'",
+          "face": "regulation_semantic_consistency"
+        },
+        {
+          "test": "tests/test_v77_registry_coverage.py:196 T8RealRepoEightFaces.test_real_repo_pass",
+          "assert": "verdict 'FAIL' != 'PASS'",
+          "face": "regulation_semantic_consistency"
+        },
+        {
+          "test": "tests/test_v77_registry_coverage.py:224 T9SelfDigestAndReport.test_report_has_all_faces",
+          "assert": "assertTrue(all(snap['faces'][f] for f in cg.FACES)) -> False",
+          "face": "连带（同面）"
+        },
+        {
+          "test": "tests/test_v85_ci_step_names.py:186 TestNoRegression.test_n3_other_faces_still_pass",
+          "assert": "regulation_semantic_consistency 面色变",
+          "face": "regulation_semantic_consistency"
+        },
+        {
+          "test": "tests/test_v88_p2c_supply.py:63 TestV88SupplyChain.test_gate_green_real",
+          "assert": "assertEqual(res['mismatch'], 0) -> 1 != 0",
+          "face": "连带（同面计 1 项 mismatch）"
+        }
+      ],
+      "face_snapshot": "12 面中 11 面 ok=true，唯一 ok=false 为 regulation_semantic_consistency；doc_version_spec 回读=0.9.103 与 v103 回执一致，readback_consistent ok=true（11-28 的 doc_version_spec 单点已转好）",
+      "noise": "嵌套子跑 35/37 OK、测试内故意负例 FileNotFoundError（Temp 下 nope.json）、ResourceWarning 均不计红"
+    },
+    {
+      "id": "g3",
+      "name": "launch_local selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "exit_code": 0,
+      "sec": 0.36,
+      "passed": 25,
+      "total": 25,
+      "result": "GREEN",
+      "note": "G1..G25 全 PASS，末行 ==> 25/25；G15 packs agents=25/skills=47"
+    },
+    {
+      "id": "g4",
+      "name": "verify_skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "exit_code": 0,
+      "sec": 0.37,
+      "passed": 17,
+      "total": 17,
+      "result": "GREEN",
+      "selftest_ok": true,
+      "matrix_id": "SG-MATRIX-SKILL-HOLOAEON-V3.0",
+      "index_path": "F:\\doubaowork\\holoaeon\\data\\skill_matrix_index.json",
+      "mount": {
+        "mounted": 12,
+        "core_skills_before": 0,
+        "core_skills_after": 12
+      },
+      "note": "selftest.groups=17 / passed=17 / ok=true（17 个 check 全 ok）"
+    },
+    {
+      "id": "g5",
+      "name": "redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "exit_code": 0,
+      "sec": 0.55,
+      "passed": null,
+      "total": null,
+      "total_files": 160,
+      "violations": 0,
+      "result": "GREEN",
+      "note": "输出无 passed 键，判绿依据 violations=0（结果：干净（零违规））；文件数与 11-28 同为 160"
+    },
+    {
+      "id": "g6",
+      "name": "verify_fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "exit_code": 0,
+      "sec": 0.25,
+      "passed": 17,
+      "total": 17,
+      "result": "GREEN",
+      "snapshot_dimensions": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "manhours": 15.0,
+      "manifest_digest": "2c87667b329509bc",
+      "contract_positive": "CT-ed892808863b",
+      "receipt_seal": "c260b40d25b57ebb",
+      "mapping_12_to_17": {
+        "mapped": 12,
+        "pending": 5
+      }
+    },
+    {
+      "id": "g7",
+      "name": "ivsa main.py",
+      "cmd": "python main.py",
+      "exit_code": 0,
+      "sec": 1.01,
+      "passed": 21,
+      "total": 21,
+      "result": "GREEN",
+      "workdir": "F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa",
+      "note": "G1..G21 全 PASS；自检 21/21 组 PASS | 断言 21/21 通过；红线段齐（零剂量/急症转120/仿真≠证明）"
+    }
+  ],
+  "failures": [
+    {
+      "gate": "g2",
+      "assertion": "claims_gate regulation_semantic_consistency：PHC-2025 源文件 sha16 与 pin 记录一致",
+      "expected": "source_sha16 = 9efd4ca52667efd2（data/claims_registry.json regulation_pins[PHC-2025]，verified_at=2026-11-28）",
+      "actual": "README.zh-CN.md 实测 sha16 = 08c5fffdd26e0d4b（sha256=08c5fffdd26e0d4b97a9c210ac97c85da263ca76e9bce0c0043a43f925998060，196226B，mtime 2026-11-29 03:56:29）",
+      "semantic_failure": true,
+      "root_cause": "adc1065（FG-V3 followup：README 三处同步 423）改动了 README.zh-CN.md 后，regulation_pins 的 sha16/verified_at 未同批回写；claims gate 判「改源须同时更新 verified_at 与 sha16」不成立",
+      "impact": "连带 5 条用例（v75×1、v77×2、v85×1、v88×1），均为同一面同一根因，非多处独立故障"
+    }
+  ],
+  "exception_summary": [
+    "g1: 零异常，exit=0，SHA256SUMS 423 行零 mismatch",
+    "g2: FAILED (failures=5)，全部源于 regulation_semantic_consistency / PHC-2025 source_sha16 漂移单点",
+    "g2 非失败噪声：故意负例 FileNotFoundError、ResourceWarning",
+    "g3~g7: 无异常，exit=0"
+  ],
+  "acceptance_check": {
+    "as_written_in_task": {
+      "v3_gate": "32/32",
+      "unittest": "34 OK",
+      "selftest": "25/25",
+      "skill_matrix": "passed=17",
+      "redline": "零违规",
+      "fusion": "17/17",
+      "ivsa": "21/21"
+    },
+    "as_measured": {
+      "v3_gate": "34/34 PASS",
+      "unittest": "2415 tests / 5 FAIL",
+      "selftest": "25/25",
+      "skill_matrix": "17/17",
+      "redline": "160 文件零违规",
+      "fusion": "17/17",
+      "ivsa": "21/21"
+    },
+    "a1_dimension_lock": {
+      "expected": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "measured": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      },
+      "match": true
+    },
+    "criteria_drift": true,
+    "criteria_drift_note": "任务书字面 32/32、34 OK 为历史陈旧口径；仓库真实规模为 34/34、2415 tests，连续多观测日结构性不符，替代口径仍待用户裁定；本轮如实双写，不擅改口径",
+    "green_dimensions_intact": true,
+    "coverage": "7 项验收中 6 项达线（v3_gate/selftest/skill_matrix/redline/fusion/ivsa），单测项未达线"
+  },
+  "counts_delta": {
+    "vs_20261128": {
+      "tests": "2415 -> 2415",
+      "failures": "5 -> 5",
+      "fail_root_cause": "doc_version_spec(0.9.101 vs 0.9.100) -> regulation_semantic_consistency(PHC-2025 sha16)",
+      "gate1": "RED(exit=1, 4 sums mismatch, 未写 JSON) -> GREEN(exit=0, 34/34, JSON 已写)",
+      "sums_lines": "363 -> 423",
+      "dirty": "154 -> 0",
+      "doc_version": "0.9.101 -> 0.9.103",
+      "redline_files": "160 -> 160"
+    }
+  },
+  "notes": [
+    "只读自检：未修改任何代码/数据，未 git push，未自动准入，未降级口径；唯一写盘为闸①自身产物 reports/gate_fusion_v4.json 与本票据。",
+    "11-28 的两红中，闸① SHA256SUMS 已由 adc1065 清单定版 423 转绿；闸② 的 doc_version_spec 单点已由 d399221（补落 v101 回执）、e421e1c（v103 回执）转好，现存的 5 FAIL 是另一处新漂移（PHC-2025 pin）。",
+    "pin 回写属写型动作（改 data/claims_registry.json + 可能重建 SHA256SUMS），按用户硬口径不得由自检自行改码，故只报障不修；须人工/碳基裁决后按批次处置。",
+    "工作树 DIRTY=0 为 11-27 以来首次全净，6e0a493 的 .gitignore 收纳已生效；REPORTS_COUNT=170 与 SUMS 423 行并存，红线扫描仍为 160 文件（口径未受影响）。",
+    "reports/gate_fusion_v4.json 的 doc_version 字段仍为 0.9.3，与 spec.py 的 0.9.103 长期不一致，属字段口径未确认项，不影响闸①②判定。"
+  ],
+  "evidence_class_note": "全部结果 evidence_class=simulated（本机自跑输出，非外部认证）"
+}

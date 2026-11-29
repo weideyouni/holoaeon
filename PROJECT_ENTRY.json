@@ -24,5 +24,7 @@
   "feed_globs": [
     "AGENT_FEED_*.md"
   ],
-  "not_committed": "PROJECT_ENTRY.json 与 AGENT_FEED_*.md 属不提交件；只做入口索引，不进 SHA256SUMS"
+  "not_committed": "PROJECT_ENTRY.json 与 AGENT_FEED_*.md 属不提交件；只做入口索引，不进 SHA256SUMS",
+  "head": "6e0a49355d4c2b0222b1c47ab3ff336179108aae",
+  "head_lag": 1
 }

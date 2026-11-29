@@ -127,20 +127,20 @@
   },
   "repo": {
     "README.md": {
-      "bytes": 244234,
-      "sha256": "948c772a779d5b50f2d9e0a5a387a146c33b082025481bee206fb5ef23ca619a"
+      "bytes": 245560,
+      "sha256": "7ae5051dcf53b42185e860db57556b1429668d7becb923a9223821b43699f8e9"
     },
     "README.zh-CN.md": {
-      "bytes": 196226,
-      "sha256": "08c5fffdd26e0d4b97a9c210ac97c85da263ca76e9bce0c0043a43f925998060"
+      "bytes": 197504,
+      "sha256": "72b69277171f4e7b2a2e96a2bd1a8f6bafc469b5ba72b9df62e1d6040995798f"
     },
     "README_FUSION_V4_20261102.md": {
       "bytes": 56256,
       "sha256": "faa420e7a225b76e556d66e7616bba53f1409e0c0575f4abbb3286086cbd4afa"
     },
     "SHA256SUMS": {
-      "bytes": 40350,
-      "sha256": "ed1abd7e6f8b88b4ac17f320d57105e698a80a8e54055eb2bf2ae1e118b2600a"
+      "bytes": 42112,
+      "sha256": "e7f0df862431be67599a08b220841a799de518b184214bc1d2c2aee5f2be306b"
     },
     "data/B0_基线票据_v4fusion.md": {
       "bytes": 6662,
@@ -292,7 +292,7 @@
     },
     "data/dual_repo_sums.json": {
       "bytes": 2784,
-      "sha256": "4544302aa0092a82b568357f942bedb6128bc5078267087ed1870b50adcd5b87"
+      "sha256": "152f24611164a718924db7dfacfa838c84be72fab4e3b50e8f19ddb09072a534"
     },
     "data/extension_slots.json": {
       "bytes": 6540,
@@ -475,8 +475,8 @@
       "sha256": "4cf742ad69df63243874497b5b5d31cc2cf8ea25020dca0f3adc6ee5a2fabc1d"
     },
     "reports/b6_hebbian_check.json": {
-      "bytes": 2670,
-      "sha256": "89279402836845fa57826ad9b7fcce9e15cbae52c8a34e1cf9c7480f28d13f1b"
+      "bytes": 2703,
+      "sha256": "1c942da23b7b0f645622c4b8271a3880724d35aa9a51b9b4563061c4d1a862c4"
     },
     "reports/b6_restart.json": {
       "bytes": 861,
@@ -492,7 +492,7 @@
     },
     "reports/b8_dual_sync.json": {
       "bytes": 612,
-      "sha256": "360e90e6c864c701ce31f1006c74d3dc3092085b0532616d96897348d482b0a8"
+      "sha256": "ce446dbcb0c139f4106c6111289edaa7682c449803969293d5172196fe3ac602"
     },
     "reports/contract_v1_check.json": {
       "bytes": 635,
@@ -591,8 +591,8 @@
       "sha256": "9632705c0d1402909828c8348c60440942be7aa66c9579b609dacdafb4f0321b"
     },
     "scripts/check_hebbian_store.py": {
-      "bytes": 7810,
-      "sha256": "076ba06836db50848f888f1466578734f32f7a8f139018a304d259db2f835e3b"
+      "bytes": 7941,
+      "sha256": "b3c85d6c4b6ad5c146a5c4ba5fdffee2c4a14205eb5310f216e2ec177657af69"
     },
     "scripts/check_mechanism_map.py": {
       "bytes": 3424,
@@ -723,8 +723,8 @@
       "sha256": "a928905c98ae8597fb9f73145b62d88d2be671245c117922e556314be0d46706"
     },
     "tests_contract/test_b9_closeout.py": {
-      "bytes": 2801,
-      "sha256": "32c5ec4ed3375df4868c4363dc7ed77b177d52986b979237827a4e6faa750337"
+      "bytes": 2909,
+      "sha256": "6e0d279cbd8b65f95f94487bb16042750071bbce9ecf5b21b6464f83574283b2"
     },
     "tests_contract/test_channel_map.py": {
       "bytes": 3589,
