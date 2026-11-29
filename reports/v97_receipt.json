@@ -137,11 +137,12 @@
   "schema": "holoaeon.receipt/v1",
   "spec": {
     "bytes": 23983,
-    "doc_version": "0.9.97\"  # V97（QC-V1 qicangaeon 启藏建仓批·2026-11-25）：纪元族第六员独立仓 `qicangaeon`（ring24 文明挖掘环，出网侧）首笔 `24acdca` tracked 10；打捞之网模式升格为全局七步孵化协议（INCUBATION_PROTOCOL + INCUBATION_REGISTRY）；全域装载 repos 6→7、head_match 7/7、loader issues 0；基座 README 增量插入（工程链路表增行＋纪元族增第六员），清单复算与 README 复算双绿；两网级联：netaeon 归航（入网）+ qicangaeon 出网（需求→打捞→归档）；TD-0003 登记入 mirraeon 调度账；诚实边界：Z 维五槽/IPU 一律 `designed`、归航级联 `unknown` 不虚称全通、零评分。；V96（MR-V10 会前收口批·12-01 大会前全硅基裁决）：采纳三（①军团五步协议调度器 legion_dispatch.py 落仓——真 import 133 桥与五席 pentad_roster，六步位路由（道 P4 / 法 P5+全员 / 术 P3 / 器 P2 / 升维 P1 / 横切 P5）各带 legion_track S1–S5 与 authority_source，DISPATCH_LEDGER append-only 状态机 dispatched→executing→reported→audited，13 闸 PASS；②AR-1/AR-4 落调度层——判据须锚权威源、不得以派生位互证代替验证；③ATH 同构五要素登记）；改造一（A1 修法归基座侧、处置权在豆包执行端，本仓只派 TD-0002 单）；碳基独占一（A2 令牌吊销只呈报不执行）；拒收一（评分口径复算——零评分纪律）；mirraeon 五件（legion_dispatch.py 14604B 7f5de8fbec73421c 新件 / mirror_ledger.py 27602B a0aa4ddb7e2814d9 / test_mr10_dispatch.py 11459B eb4da90f0e03d844 新件 / test_mr9_yuanjing.py 8539B 5bd791c741304e89 / README.md 27691B 737e2ec0283486a5），批总闸 202/202、legion_dispatch check 13/13、unittest 239 例 py311/py313 双过；基座侧 A1 修法：面 13 判据由「README 最新批次",
+    "doc_version": "0.9.97",
     "path": "holoaeon/spec.py",
     "sha256": "b6b1d29a7063904c20cee16f9370cde305612c982c747c6daa2ea261416fb053",
     "version_frozen": "0.9.1",
-    "version_frozen_note": "VERSION=0.9.1 / MATRIX_ID / RUNTIME_ID / DATE 全部冻结未动，仅 DOC_VERSION 0.9.96→0.9.97 与 V97 描述段变更"
+    "version_frozen_note": "VERSION=0.9.1 / MATRIX_ID / RUNTIME_ID / DATE 全部冻结未动，仅 DOC_VERSION 0.9.96→0.9.97 与 V97 描述段变更",
+    "doc_version_raw": "0.9.97\"  # V97（QC-V1 qicangaeon 启藏建仓批·2026-11-25）：纪元族第六员独立仓 `qicangaeon`（ring24 文明挖掘环，出网侧）首笔 `24acdca` tracked 10；打捞之网模式升格为全局七步孵化协议（INCUBATION_PROTOCOL + INCUBATION_REGISTRY）；全域装载 repos 6→7、head_match 7/7、loader issues 0；基座 README 增量插入（工程链路表增行＋纪元族增第六员），清单复算与 README 复算双绿；两网级联：netaeon 归航（入网）+ qicangaeon 出网（需求→打捞→归档）；TD-0003 登记入 mirraeon 调度账；诚实边界：Z 维五槽/IPU 一律 `designed`、归航级联 `unknown` 不虚称全通、零评分。；V96（MR-V10 会前收口批·12-01 大会前全硅基裁决）：采纳三（①军团五步协议调度器 legion_dispatch.py 落仓——真 import 133 桥与五席 pentad_roster，六步位路由（道 P4 / 法 P5+全员 / 术 P3 / 器 P2 / 升维 P1 / 横切 P5）各带 legion_track S1–S5 与 authority_source，DISPATCH_LEDGER append-only 状态机 dispatched→executing→reported→audited，13 闸 PASS；②AR-1/AR-4 落调度层——判据须锚权威源、不得以派生位互证代替验证；③ATH 同构五要素登记）；改造一（A1 修法归基座侧、处置权在豆包执行端，本仓只派 TD-0002 单）；碳基独占一（A2 令牌吊销只呈报不执行）；拒收一（评分口径复算——零评分纪律）；mirraeon 五件（legion_dispatch.py 14604B 7f5de8fbec73421c 新件 / mirror_ledger.py 27602B a0aa4ddb7e2814d9 / test_mr10_dispatch.py 11459B eb4da90f0e03d844 新件 / test_mr9_yuanjing.py 8539B 5bd791c741304e89 / README.md 27691B 737e2ec0283486a5），批总闸 202/202、legion_dispatch check 13/13、unittest 239 例 py311/py313 双过；基座侧 A1 修法：面 13 判据由「README 最新批次"
   },
   "sub_batch": "QC-V1",
   "td_0003": {
@@ -210,5 +211,7 @@
       "redline_violations": 0
     },
     "note": "scripts/readme_claims_check.py 实跑，中英两 README 各 8 项全 MATCH"
-  }
+  },
+  "verdict": "PASS",
+  "note": "V97 为过去批次留档回执：本笔 于 V103 DT-06 口径补登 verdict/note 两 schema 键，spec.doc_version 归一为纯值（原值留 spec.doc_version_raw）；历史测量数值未回写、未重算。"
 }
