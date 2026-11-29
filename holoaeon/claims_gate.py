@@ -1389,7 +1389,19 @@ def ci_step_names_readback(ctx=None):
 # 离线纪律：本面不起 git 子进程；提交批次经回执状态节点传入（N2 状态节点）。
 # ---------------------------------------------------------------------------
 FACE_BATCH_ORDER = "batch_order_monotonic"
-BATCH_TOKEN = re.compile(r"V\d+(?:-[A-Z][\d.]*)?")
+# T-09（2026-11-29）：加仓前缀可选段 (QC|QX|ED|FG)-。原式仅 V\d+，README 批次格
+# 若以 `FG-V2` 行首开写会被 search 截成裸 `V2`（行首误截）→ 与派生批次误红。
+# 口径变化披露：旧式只接受裸 `V\d+`（见 lathe/mk_v90_receipt_20261122.py L186
+# "BATCH_TOKEN 只接受 V\d+"），今起接受可选仓前缀，历史裸号行为不变。
+BATCH_TOKEN = re.compile(r"(?:(?i:QC|QX|ED|FG)-)?V\d+(?:-[A-Z][\d.]*)?")
+_REPO_PREFIX = re.compile(r"^(?i:QC|QX|ED|FG)-")
+
+
+def _batch_core(tok):
+    """剥仓前缀只比核心号：FG-V103 与 V103 视为同一批次（比较侧归一）。"""
+    if not isinstance(tok, str):
+        return tok
+    return _REPO_PREFIX.sub("", tok)
 
 
 def _latest_batch_token(text, label):
@@ -1435,11 +1447,11 @@ def batch_order_monotonic(ctx=None):
                  "detail": "spec.py::DOC_VERSION 不可解析为批次号（权威源缺失）"}]
     zh = _latest_batch_token(_text(c, "readme_zh", "README.zh-CN.md"), "最新批次")
     en = _latest_batch_token(_text(c, "readme_en", "README.md"), "Latest batch")
-    if zh != expected:
+    if _batch_core(zh) != _batch_core(expected):
         fails.append({"face": FACE_BATCH_ORDER, "id": "readme_zh",
                       "detail": "README 最新批次 %r != spec 派生批次 %r（历史回执 batch=%r）"
                                 % (zh, expected, rec_batch)})
-    if en != expected:
+    if _batch_core(en) != _batch_core(expected):
         fails.append({"face": FACE_BATCH_ORDER, "id": "readme_en",
                       "detail": "README(EN) latest batch %r != spec 派生批次 %r（历史回执 batch=%r）"
                                 % (en, expected, rec_batch)})
