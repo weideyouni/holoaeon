@@ -1,0 +1,60 @@
+{
+  "output": "F:\\doubaowork\\holoaeon\\reports\\fashion_vocab\\穿搭词库的解剖课_万字导学播客逐字稿.md",
+  "bytes": 157300,
+  "chars": 57348,
+  "cjk": 42979,
+  "sha256_16": "3c8a082bc94e78ef",
+  "segments": [
+    {
+      "file": "seg01.md",
+      "chars": 10883,
+      "cjk": 8327
+    },
+    {
+      "file": "seg02.md",
+      "chars": 6681,
+      "cjk": 5167
+    },
+    {
+      "file": "seg03.md",
+      "chars": 7936,
+      "cjk": 5494
+    },
+    {
+      "file": "seg04.md",
+      "chars": 5802,
+      "cjk": 4485
+    },
+    {
+      "file": "seg05.md",
+      "chars": 4860,
+      "cjk": 3736
+    },
+    {
+      "file": "seg06.md",
+      "chars": 4126,
+      "cjk": 3190
+    },
+    {
+      "file": "seg07.md",
+      "chars": 4110,
+      "cjk": 3053
+    },
+    {
+      "file": "seg08.md",
+      "chars": 3272,
+      "cjk": 2468
+    },
+    {
+      "file": "seg09.md",
+      "chars": 4091,
+      "cjk": 3114
+    },
+    {
+      "file": "seg10.md",
+      "chars": 5523,
+      "cjk": 3945
+    }
+  ],
+  "meets_28000": true
+}
