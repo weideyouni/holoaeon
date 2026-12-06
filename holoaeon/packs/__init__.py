@@ -36,6 +36,7 @@ from .concept_anatomy_pack import ConceptAnatomyPack
 from .engineering_skills_pack import EngineeringSkillsPack
 from .swarm_intel_pack import SwarmIntelPack
 from .fangji_speedlook_pack import FangjiSpeedLookPack
+from .fairytale_king_pack import FairytaleKingPack
 from .writing import WritingPack
 
 # 九大领域包（每次调用返回新实例，避免共享状态）
@@ -94,6 +95,12 @@ def all_packs() -> List[DomainPack]:
 #   11³ 双轴 1331×1331，12技能/0角色/0工作流，三接入面 inproc·bus·bridge，
 #   单文件双模导入（holoaeon 内深度耦合 / 拷走 standalone 直跑），
 #   零剂量零处方、七道安全闸、neural=False、claim=0、碳基终裁。）
+# （第二十六：童话之王创作联盟 fairytale_king，2026-12-01 增量旁挂，
+#   双笔法（罗琳式×圣埃克苏佩里式）数字分身作家架构 + 世界 IP 类比张量向量待选库
+#   （12 族×7=84，版权分层 public_domain/inspiration_only）+ 五人组策划流水线，
+#   13 技能/0 角色/0 工作流，三接入面 inproc·bus·bridge，深度耦合 holoaeon、
+#   只读加载 mirraeon（四层契约映射五人组），原创优先、正文归千问端、
+#   neural=False、claim=0、碳基终裁；不进 PACK_ORDER，G15 25/47/9 不变。）
 # ------------------------------------------------------------------------------------
 EXTRA_PACK_REGISTRY: Dict[str, type] = {
     SovereigntyPack.key: SovereigntyPack,
@@ -116,6 +123,7 @@ EXTRA_PACK_REGISTRY: Dict[str, type] = {
     EngineeringSkillsPack.key: EngineeringSkillsPack,
     SwarmIntelPack.key: SwarmIntelPack,
     FangjiSpeedLookPack.key: FangjiSpeedLookPack,
+    FairytaleKingPack.key: FairytaleKingPack,
 }
 
 EXTRA_PACK_ORDER: List[str] = ["sovereignty", "subdistill", "omnilife", "omnicore",
@@ -124,7 +132,8 @@ EXTRA_PACK_ORDER: List[str] = ["sovereignty", "subdistill", "omnilife", "omnicor
                                 "topology_resonance", "quartet_director",
                                 "vector_sea", "dehallucination",
                                 "super_agent", "concept_anatomy",
-                                "eng_skills", "swarm_intel", "fangji_speedlook"]
+                                "eng_skills", "swarm_intel", "fangji_speedlook",
+                                "fairytale_king"]
 
 
 def get_extra_pack(key: str) -> DomainPack:

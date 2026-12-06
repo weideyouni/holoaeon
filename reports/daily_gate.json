@@ -348,10 +348,14 @@
         "ci_steps": 16,
         "claimed_steps": 16,
         "last_preflight": {
-          "failed": [],
-          "passed": 16,
+          "failed": [
+            "contract_tests",
+            "manifest_integrity",
+            "v3_gate"
+          ],
+          "passed": 13,
           "total": 16,
-          "verdict": "PASS"
+          "verdict": "FAIL"
         },
         "missing": [],
         "unused": [],
@@ -363,16 +367,16 @@
     },
     {
       "detail": {
-        "allowlist_entries": 8,
-        "allowlisted": 8,
+        "allowlist_entries": 15,
+        "allowlisted": 15,
         "digest": {
-          "actual": "9424d7751cf49b96",
-          "expected": "9424d7751cf49b96",
+          "actual": "e69a8ce5b6d9c8df",
+          "expected": "e69a8ce5b6d9c8df",
           "ok": true
         },
         "drift": [],
         "first_unregistered": [],
-        "hits_total": 8,
+        "hits_total": 15,
         "liveness_missing": [],
         "scanner_selfcheck": true,
         "unregistered": 0

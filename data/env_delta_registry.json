@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-29",
- "batch": "V89",
- "caliber_note": "本注册簿登记「环境与环境之间的差异」，与 claims_registry 的 ledger_sources（账与账一致）不相交。云端值是执行端对账时登记的实测值，闸不联网不读 CI 日志。V89 起本机口径按程序化 result.skipped 实测（2415 / skipped 0），不再沿用 V88 的 skipped=3。V104 起本机口径为 2444 / skipped 0（本批净增 29 例，登记为 D21 尚未上云）。",
+ "as_of": "2026-12-06",
+ "batch": "V109",
+ "caliber_note": "本注册簿登记「环境与环境之间的差异」，与 claims_registry 的 ledger_sources（账与账一致）不相交。云端值是执行端对账时登记的实测值，闸不联网不读 CI 日志。V89 起本机口径按程序化 result.skipped 实测（2415 / skipped 0），不再沿用 V88 的 skipped=3。V104 起本机口径为 2444 / skipped 0（本批净增 29 例，登记为 D21 尚未上云）。V105 起本机口径为 2459 / skipped 0（py3.11，本批净增 15 例，登记为 D22 尚未上云）。V106 起本机口径为 2471 / skipped 0（py3.11，本批净增 12 例，登记为 D23 尚未上云）。 V109 起本机口径为 2525 / skipped 0（py3.11，本批净增 54 例，登记为 D24 尚未上云）。",
  "entries": [
   {
    "caliber_note": "v70:26 是 HAVE_SITE 模块级探测因子（装饰器 L321 的判据来源），非独立跳过点；v72:291 是 setUpClass 抛 SkipTest → skip 记 1、类内 5 个 test 不计入 Ran，这是云端 Ran 少 5 的全部来源",
@@ -213,7 +213,7 @@
    "title": "解释器矩阵：本机 3.13.14 vs CI 3.8 / 3.10 / 3.12"
   },
   {
-   "caliber_note": "V104 本机 2444/0/2444 对云端 2177/33/2144；ran −267 / executed −300 / skip +33，其中 D01 解释 −5、D04 解释 skip +3、D15 −103、D17 −43、D18 −46、D19 −18、D20 −23、D21 −29（合计 −267）",
+   "caliber_note": "V109 本机 2525/0/2525 对云端 2177/33/2144；ran −348 / executed −381 / skip +33，其中 D01 −5、D04 skip+3、D15 −103、D17 −43、D18 −46、D19 −18、D20 −23、D21 −29、D22 −15、D23 −12、D24 −54（合计 −348）",
    "cloud": {
     "evidence": "CI run 43643023044 · py3.12 job 132594550352 日志 Ran 2177 / skipped 33；py3.10 132594550278 / py3.8 132594550080 同值（三 job success）",
     "executed": 2144,
@@ -222,7 +222,7 @@
    },
    "dimension": "parity_main_suite",
    "gap": {
-    "executed_diff": -300,
+    "executed_diff": -381,
     "explained_by": [
      "D01",
      "D04",
@@ -231,20 +231,23 @@
      "D18",
      "D19",
      "D20",
-     "D21"
+     "D21",
+     "D22",
+     "D23",
+     "D24"
     ],
-    "ran_diff": -267,
+    "ran_diff": -348,
     "skip_diff": 33
    },
    "guards": [],
    "id": "D08",
    "local": {
-    "evidence": "本机 python -m unittest discover -s tests 实测（V104 收口前：Ran 2444 / skipped 0 / failures 0；tests_contract 184 / 0）",
-    "executed": 2444,
-    "ran": 2444,
+    "evidence": "本机 python -m unittest discover -s tests 实测（V109 收口：Ran 2525 / skipped 0 / failures 0，py3.11）",
+    "executed": 2525,
+    "ran": 2525,
     "skipped": 0
    },
-   "measured_at": "2026-11-20",
+   "measured_at": "2026-12-06",
    "risk_tier": "fast",
    "suite": "main",
    "title": "主套双端计数对账（tests/）"
@@ -612,6 +615,90 @@
    "status": "open_pending_cloud_sync",
    "suite": "main",
    "title": "本批 V104 新增 29 例尚未上云（待 CI 回读后关闭）"
+  },
+  {
+   "batch": "V105",
+   "caliber_note": "V105 新增 15 例（tests/test_v105_fairytale_king.py，童话之王创作联盟包）仅在本机；推送前云端不得假装已跑。关闭条件 = CI 日志 Ran ≥ 2459 且 skipped 与 D16 一致。",
+   "cloud": {
+    "evidence": "本批尚未推送，云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D22",
+   "local": {
+    "evidence": "本机 2459 = V104 2444 + V105 15（Ran 2459 tests 实测，py3.11，skipped 0 / failures 0）",
+    "value": "present"
+   },
+   "measured_at": "2026-12-01",
+   "not_discovered": {
+    "cloud": 15,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "本批 V105 新增 15 例尚未上云（待 CI 回读后关闭）"
+  },
+  {
+   "batch": "V106",
+   "caliber_note": "V106 新增 12 例（tests/test_v106_math_universe_book.py，数学宇宙书引擎）仅在本机；推送前云端不得假装已跑。关闭条件 = CI 日志 Ran ≥ 2471。",
+   "cloud": {
+    "evidence": "本批尚未推送，云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D23",
+   "local": {
+    "evidence": "本机 2471 = V105 2459 + V106 12（Ran 2471 tests 实测，py3.11，skipped 0 / failures 0）",
+    "value": "present"
+   },
+   "measured_at": "2026-12-01",
+   "not_discovered": {
+    "cloud": 12,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "本批 V106 新增 12 例尚未上云（待 CI 回读后关闭）"
+  },
+  {
+   "batch": "V109",
+   "caliber_note": "V108/V109 新增 54 例（tests/test_compress_operators.py 16 + test_cost_shift_scheduler.py 12 + test_gap_monitor.py 12 + test_numeric_narcotics_scan.py 14）仅在本机；推送前云端不得假装已跑。关闭条件 = CI 日志 Ran ≥ 2525。",
+   "cloud": {
+    "evidence": "本批尚未推送，云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "dimension": "batch_not_yet_on_cloud",
+   "guards": [],
+   "id": "D24",
+   "local": {
+    "evidence": "本机 2525 = V106 2471 + V108/V109 54（compress_operators 16 + cost_shift_scheduler 12 + gap_monitor 12 + numeric_narcotics_scan 14；Ran 2525 tests 实测，py3.11，skipped 0 / failures 0）",
+    "value": "present"
+   },
+   "measured_at": "2026-12-06",
+   "not_discovered": {
+    "cloud": 54,
+    "local": 0
+   },
+   "risk_tier": "fast",
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "status": "open_pending_cloud_sync",
+   "suite": "main",
+   "title": "本批 V108/V109 新增 54 例尚未上云（待 CI 回读后关闭）"
   }
  ],
  "measurement_protocol": {
@@ -630,5 +717,5 @@
   "simulation": "本机云端条件模拟（v80_cloud_sim2.py：patch os.path.isdir/exists 判 F 盘与客仓/交付包不存在）"
  },
  "schema": "ENV-DELTA-REGISTRY-v1",
- "self_digest": "46195433b43f35d0"
+ "self_digest": "1d2dea96a2a0b5f0"
 }

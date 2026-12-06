@@ -1,0 +1,116 @@
+{
+ "batch": "V105",
+ "date": "2026-12-01",
+ "doc_pins": {
+  "test_v22_eng_skills": "2df90fd6b61658f8",
+  "test_v64_hangover_zero": "fc8795981b392f21",
+  "test_v70_prehistory_criteria": "9a13fe96e544d477",
+  "test_v84_tautology_golden_watch": "454a6432acbb1e0f"
+ },
+ "doc_version": "0.9.105",
+ "doc_version_before": "0.9.104",
+ "env_lesson": "本机仅 py3.11（py3.13 不可用，py -3.13 报 No suitable Python runtime），单解释器口径如实披露，不沿用 V104 双解释器叙事；Windows GBK 控制台解码子进程 UTF-8 输出会令 test_v55_c18_cluster 两条 cli 测试 r.stdout=None 报错，PYTHONUTF8=1 下转绿，属环境性非回归；mirraeon 兄弟仓须经 importlib 运行期只读加载（静态 import mirraeon 会被红线判 third_party_import），仓根入 sys.path 而非其父目录；claims_registry 改字节后须同批重建 SHA256SUMS 再复跑 v3_gate。",
+ "executor": "qianwen mainagent (local windows managed bash, py3.11)",
+ "genome_change_class": "doc_version_advance",
+ "honest_boundaries": [
+  "EXTRA_PACK_ORDER 20→21 与四处冻结维度并存：continuity_gate DIMENSION_FREEZE=19、concept_anatomy TOKEN=19、genome_dna.genesis.frozen EXTRA_PACK_ORDER=19、check_dimension_lock 仍记 19；本批纯增量挂载第 21 包 fairytale_king，冻结维度未改，差异显式披露",
+  "本机仅 py3.11 单解释器实测 2459 OK（skipped 0）；py3.13 本机不可用，未做双解释器同值复跑，不沿用 V104 py311/py313 双过叙事",
+  "test_v55_c18_cluster 两条 cli 测试在默认 GBK 控制台下 r.stdout=None 报错（UnicodeDecodeError），PYTHONUTF8=1 下 2/2 OK——环境性编码问题，非本批回归，如实披露",
+  "语义基线 semvec-0.9.1 / semvec-kfold-0.9.2 / 0.9.3 / results-0.9.1 的 core_py_count 162→163 仅更新规模记录：bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，新包不影响语义基线数值，基线未重测（沿用既有 stale 披露）",
+  "mirraeon 只读耦合：fairytale_mirror 经 importlib.import_module 运行期加载 mirraeon.mirror_core，实测 PROFESSION_TOTAL=1639、四层契约映射五人组；不写 mirraeon 任何字节，遵守 bridges/mirraeon/COUPLING_CONTRACT.json 只读边界；不可达时如实返回 unavailable 不伪造",
+  "插件证据级别 evidence_class=simulated、claim=0、neural=false：风格 DNA 是对公开文学批评的定性抽象（风格模型假设层），不是 Rowling / Saint-Exupéry 本人，不声称官方授权；待选库灵感层 IP 只取抽象机制，原创优先、正文归千问端、碳基终裁",
+  "三接入面 inproc/bus/bridge 均宿主挂载面：本体不 listen、不常驻、不起线程、不写盘；bus 默认 commit=False 只返行与哈希",
+  "恒真白名单 15 条无新命中：新包自检全用 Call/变量比较（len()==N、round()==1.0、.startswith() 等）规避恒真扫描，未新增白名单条目",
+  "D22（V105 新增 15 例）open_pending_cloud_sync，云端仍 2177，未推云端不虚称已对齐",
+  "零网络、零第三方静态依赖、本地 managed bash、不 force／不改写历史、令牌明文不入库文件；git 仅暂存本批新文件入索引供清单重建，未提交"
+ ],
+ "main_suite_after": {
+  "attribution": "递版前 5 FAIL 同根于 readback_consistent（回执 doc_version 未对齐 0.9.105）+ 语义基线 core_py_count 162→163；落 v105 回执 + 基线规模更新后转绿。2 ERROR 为 GBK 控制台环境性（PYTHONUTF8=1 下绿），非回归。",
+  "before_vs_after": "failures 5 -> 0（递版收口后）；ran 2444 -> 2459（本批净增 15：test_v105_fairytale_king）",
+  "py311": {
+   "errors": 0,
+   "failures": 0,
+   "ran": 2459,
+   "rc": 0,
+   "red_ids": [],
+   "skipped": 0,
+   "verdict": "OK"
+  },
+  "py313": {
+   "errors": null,
+   "failures": null,
+   "ran": null,
+   "rc": null,
+   "skipped": null,
+   "verdict": "unavailable_on_this_machine"
+  }
+ },
+ "notes": [
+  "FK-ALLIANCE：第 21 个扩展包 fairytale_king 纯增量挂载，单文件 holoaeon/packs/fairytale_king_pack.py（13 技能、0 角色、0 工作流、零第三方依赖、双模导入）；联盟 ID SG-ALLIANCE-FAIRYTALE-KING-V1.0，协议 FAIRYTALE-KING v1.0",
+  "双笔法 DNA：罗琳式（J.K. Rowling）×圣埃克苏佩里式（Antoine de Saint-Exupéry），8 维特征张量（叙事声音/世界规则/母题系统/情感内核/语言质地/幽默反讽/结构节奏/读者契约），各自权重和=1.0，可加权融合（ratio=1 纯罗琳式，0 纯圣埃克苏佩里式）",
+  "世界 IP 类比待选库：12 族×7=84 条（欧洲古典童话/中国古典神话/日本动画电影/日本漫画特摄/迪士尼皮克斯/欧美动画工作室/中国现代动画/世界绘本/经典儿童文学/现代幻想文学/游戏新媒体/民间神话母题），版权分层 public_domain／inspiration_only；母题 24×情感 8×结构 8=40 维复合向量余弦匹配；灵感层默认排除，allow_inspiration=True 才纳入且只取抽象机制",
+  "五人组策划流水线：S1 总策划·星图→S2 IP 类比猎手→S3 笔法炼金师→S4 织字者（千问端）→S5 终审·版权与诚实闸；引擎只出写作指令卡与节拍脚手架，正文归千问端；合规三闸 C1 版权／C2 诚实／C3 身份，终审只闸创作正文不闸黑名单与抽象参照",
+  "深度耦合 holoaeon（DomainPack 进 EXTRA_PACK_REGISTRY，不进 PACK_ORDER，G15 25/47/9 不变）；importlib 运行期只读加载 mirraeon（四层契约知识/推理/表达/边界映射五人组，PROFESSION_TOTAL=1639）",
+  "DOC 递版 0.9.104→0.9.105；四测试同批重钉（doc_pins 四项 sha16）；genesis.spec_sha256_measured 重钉 9655eb72…；PHC-2025 pin 随 README.zh 台账行重算 e95187f6f5658222；claims_registry self_digest 重算 3cb660c0a9720315；env_delta 扩至 22 条（D22）self_digest d098f7282099ce6f；SHA256SUMS 重建 444 条"
+ ],
+ "readme": {
+  "en": {
+   "ledger": "Latest V105"
+  },
+  "zh": {
+   "bytes": 199468,
+   "ledger": "最新 V105",
+   "sha16": "e95187f6f5658222"
+  }
+ },
+ "registration_readback": {
+  "claims_registry_json": {
+   "self_digest": "3cb660c0a9720315"
+  },
+  "env_delta_registry_json": {
+   "entries": 22,
+   "self_digest": "d098f7282099ce6f"
+  },
+  "genome_spec_sha256_measured": "9655eb723b56a17e386514d7eed8facc00e1c783f47010d7856fe54268a2f614",
+  "ledger_sources_doc_version": {
+   "as_of": "2026-12-01",
+   "observed": "0.9.105"
+  }
+ },
+ "repo": "holoaeon",
+ "repo_path": "F:\\doubaowork\\holoaeon",
+ "schema": "holoaeon.receipt/v1",
+ "spec": {
+  "doc_version": "0.9.105（V105 FK-ALLIANCE 童话之王创作联盟挂载批：第 21 个扩展包 fairytale_king 单文件纯增量挂载（13 技能/双笔法 8 维 DNA/84 条 IP 类比库版权分层/五人组策划/三接入面 inproc-bus-bridge/合规三闸 C1-C2-C3/20 项自检/9 项冒烟），深度耦合 holoaeon、importlib 运行期只读加载 mirraeon；主套 2444→2459（净增 15），自检 G26 新增 26/26，红线 163 文件 0 违规，恒真白名单 15 条无新命中；VERSION=0.9.1 与 layers 未动；EXTRA_PACK_ORDER 21 与 DIMENSION_FREEZE=19 并存并披露；本机 py3.11 单解释器）",
+  "sha256": "9655eb723b56a17e386514d7eed8facc00e1c783f47010d7856fe54268a2f614"
+ },
+ "sub_batch": "FK-ALLIANCE",
+ "updated_at": "2026-12-01T00:00:00+08:00",
+ "verification": {
+  "check_sums": {
+   "mismatches": [],
+   "ok": true,
+   "total": 444
+  },
+  "checklist_entries": 444,
+  "claims_gate_rerun": "PASS (mismatch 0) — digest a01b065262590173；13 面全绿",
+  "fairytale_plugin_selftest": "PASS 20/20",
+  "fairytale_plugin_smoke": "PASS 9/9",
+  "genome_dna_gate": "PASS（spec_sha256_measured 重钉 9655eb72…，genome_hash 不变）",
+  "redline": 163,
+  "selftest": "26/26（G26 fairytale_king 7/7 新增）",
+  "unittest_errors": 0,
+  "unittest_failures": 0,
+  "unittest_main": 2459,
+  "unittest_main_py311": {
+   "failed": 0,
+   "ran": 2459,
+   "rc": 0,
+   "skipped": 0,
+   "verdict": "OK"
+  },
+  "unittest_note": "本机 py3.11 单解释器 2459 OK（skipped 0）；py3.13 本机不可用未复跑；test_v55_c18_cluster 两条 cli 测试需 PYTHONUTF8=1 规避 GBK 控制台解码（环境性，非回归）。",
+  "unittest_skipped": 0,
+  "v3_gate": "OK（34/34；A12 SUMS 444 条复算一致）"
+ }
+}

@@ -57,12 +57,14 @@ class TestB9Closeout(unittest.TestCase):
         # V4.4-B1 收尾：+1 条写型校验器自写回执（v44_model_gateway_check），15 → 16
         # V4.4-B1 同批：+1 条 readme_claims_check（每次重写含实测计数），16 → 17
         # FG-V3 followup：+1 条 ci_preflight（ci_preflight.py DEFAULT_OUT 每跑必重写），17 → 18
-        self.assertEqual(len(excluded), 18)
+        # V108 批次：+1 条 asset_census（scripts/asset_census.py 顶层 scandir 派生，随现状重生成、内容漂），18 → 19
+        self.assertEqual(len(excluded), 19)
         for rel in ("data/B9_收口票据.md", "reports/b9_closeout.json",
                     "reports/b9_closeout_check.json", "reports/five_site_manifest.json",
                     "reports/daily_gate.json", "reports/feishu_fetch.json",
                     "reports/v44_model_gateway_check.json",
-                    "reports/readme_claims_check.json"):
+                    "reports/readme_claims_check.json",
+                    "reports/asset_census.json"):
             self.assertIn(rel, excluded)
 
     def test_09_spec_version_locked(self):

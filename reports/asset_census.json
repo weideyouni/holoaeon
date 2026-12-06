@@ -1,19 +1,23 @@
 {
   "schema": "HOLOAEON-ASSET-CENSUS-v1.0",
   "scan_root": "F:\\doubaowork",
-  "top_items": 616,
-  "dirs": 418,
-  "files": 198,
+  "top_items": 742,
+  "dirs": 483,
+  "files": 259,
   "file_ext": {
-    ".zip": 69,
-    ".md": 55,
-    ".py": 18,
-    ".txt": 11,
+    ".md": 85,
+    ".zip": 70,
+    ".py": 26,
+    ".txt": 14,
     ".png": 10,
-    ".json": 7,
+    ".json": 9,
+    ".pdf": 7,
     ".svg": 6,
+    ".log": 5,
+    ".csv": 3,
+    ".html": 3,
+    ".docx": 3,
     ".genie": 2,
-    ".html": 2,
     ".sha256": 2,
     "(none)": 1,
     ".lock": 1,
@@ -26,15 +30,13 @@
     ".bak_20261115_lav61": 1,
     ".bak_20261115_lav62": 1,
     ".gz": 1,
-    ".csv": 1,
     ".xml": 1,
     ".mp3": 1,
-    ".ps1": 1,
-    ".log": 1
+    ".ps1": 1
   },
-  "net_candidates": 201,
+  "net_candidates": 207,
   "v3_family": 149,
-  "top_zips": 69,
+  "top_zips": 70,
   "four_pieces_ready": 0,
   "candidates": [
     {
@@ -542,6 +544,28 @@
       "four_pieces": false
     },
     {
+      "name": "南宁市智能化引擎赋能工程_20261206",
+      "v3_family": false,
+      "runtime_v3": false,
+      "selftest": false,
+      "zip": [],
+      "zip_count": 0,
+      "sha256sums": false,
+      "runtime_py": 0,
+      "four_pieces": false
+    },
+    {
+      "name": "南昌市智能化引擎赋能工程_20261120",
+      "v3_family": false,
+      "runtime_v3": false,
+      "selftest": false,
+      "zip": [],
+      "zip_count": 0,
+      "sha256sums": false,
+      "runtime_py": 0,
+      "four_pieces": false
+    },
+    {
       "name": "吉派中医1331x1331超级矩阵V3实战化_20261020",
       "v3_family": true,
       "runtime_v3": true,
@@ -656,6 +680,17 @@
       "zip_count": 1,
       "sha256sums": false,
       "runtime_py": 36,
+      "four_pieces": false
+    },
+    {
+      "name": "哈尔滨市智能化引擎赋能工程_20261205",
+      "v3_family": false,
+      "runtime_v3": false,
+      "selftest": false,
+      "zip": [],
+      "zip_count": 0,
+      "sha256sums": false,
+      "runtime_py": 0,
       "four_pieces": false
     },
     {
@@ -831,6 +866,17 @@
       "four_pieces": false
     },
     {
+      "name": "天津市智能化引擎赋能工程_20261204",
+      "v3_family": false,
+      "runtime_v3": false,
+      "selftest": false,
+      "zip": [],
+      "zip_count": 0,
+      "sha256sums": false,
+      "runtime_py": 0,
+      "four_pieces": false
+    },
+    {
       "name": "太清神鉴数字分身1331x1331超级矩阵V3实战化_20261020",
       "v3_family": true,
       "runtime_v3": true,
@@ -903,6 +949,17 @@
       "zip_count": 1,
       "sha256sums": false,
       "runtime_py": 33,
+      "four_pieces": false
+    },
+    {
+      "name": "宁波市智能化引擎赋能工程_20261205",
+      "v3_family": false,
+      "runtime_v3": false,
+      "selftest": false,
+      "zip": [],
+      "zip_count": 0,
+      "sha256sums": false,
+      "runtime_py": 0,
       "four_pieces": false
     },
     {
@@ -2451,6 +2508,17 @@
       "zip_count": 1,
       "sha256sums": false,
       "runtime_py": 36,
+      "four_pieces": false
+    },
+    {
+      "name": "贵港市智能化引擎赋能工程_20261119",
+      "v3_family": false,
+      "runtime_v3": false,
+      "selftest": false,
+      "zip": [],
+      "zip_count": 0,
+      "sha256sums": false,
+      "runtime_py": 0,
       "four_pieces": false
     },
     {

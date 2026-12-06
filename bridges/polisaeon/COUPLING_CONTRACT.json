@@ -1,0 +1,94 @@
+{
+  "schema": "YUAN-POLISAEON-COUPLING-CONTRACT/1.0",
+  "seal": "潮起开门，潮落闭嘴",
+  "signature": "桃花庵出品",
+  "coupling_id": "HOLOAEON-POLISAEON-COUPLING-20261204",
+  "base": {
+    "repo": "holoaeon",
+    "role": "账号唯一工程基座（boot 判据 B1–B8、八闸、13 域记忆、五地同步 DNA 的持有者）",
+    "root": "F:\\doubaowork\\holoaeon",
+    "entry": "F:\\doubaowork\\holoaeon\\PROJECT_ENTRY.json",
+    "boot": "F:\\doubaowork\\holoaeon_lathe\\holoaeon_boot.py"
+  },
+  "sibling": {
+    "repo": "polisaeon",
+    "role": "纪元族同族分支（πόλις 城邦 + aeon 纪元）：智慧城邦矩阵 PA，给城市名即可运转的全链路策划引擎，服务 293 地级市",
+    "root": "F:\\doubaowork\\polisaeon",
+    "entry": "F:\\doubaowork\\polisaeon\\data\\PROJECT_ENTRY_POLISAEON.json",
+    "fallback_entry": "F:\\doubaowork\\polisaeon\\README.md",
+    "package": "F:\\doubaowork\\polisaeon\\polisaeon",
+    "version": "0.3.0",
+    "visibility": "私有非开源（Gitee/GitHub/HF 三地私有远端五地同步，不设 public）"
+  },
+  "bridge": {
+    "path": "F:\\doubaowork\\holoaeon\\bridges\\polisaeon\\polisaeon_bridge.py",
+    "schema": "YUAN-POLISAEON-BRIDGE/1.0",
+    "runtime": "python 3.13 / 纯标准库 / 离线 / 确定性（除 tests 计时）",
+    "receipts": "F:\\doubaowork\\holoaeon\\reports\\polisaeon_coupling_YYYYMMDD.json"
+  },
+  "surfaces": [
+    {
+      "name": "identity",
+      "call": "doctor()",
+      "returns": "root/package/entry 在位 + git HEAD + registry 最新 head_YYYYMMDD + head_match + 对端工作树洁净度",
+      "authority": "git 实测 > registry 登记"
+    },
+    {
+      "name": "metrics",
+      "call": "metrics()",
+      "returns": "84 席（政府36/企业24/民生24）/ 111 实体 / 15 厅 / 6 链 / 3 批 / 5 簇 / 12 P0 / 1331 网格(11^3) / 111 经络碎片",
+      "authority": "源码常量回读，不采叙述"
+    },
+    {
+      "name": "gates",
+      "call": "gates()",
+      "returns": "polis_core.check_polis 36/36 + flower_seed.check_flower 30/30 + polis_meridian.check_all 82/82（五部分）+ city_tensor 24/24 + scene_graph 23/23 + voxel_cube 19/19 + bayes_modules 27/27 + bayes_kernel 22/22",
+      "authority": "对端原生闸，原位实跑，cwd 置对端仓根后复原"
+    },
+    {
+      "name": "tests",
+      "call": "tests()",
+      "returns": "python -m unittest discover -s tests -q（123 例）rc 与 Ran/OK 行",
+      "authority": "子进程实测"
+    },
+    {
+      "name": "contract",
+      "call": "contract()",
+      "returns": "本契约原文",
+      "authority": "本文件"
+    }
+  ],
+  "write_boundary": {
+    "toward_sibling": "read-only",
+    "allowed": ["读取源码与 data", "进程内调用 check_*", "子进程跑对端单测"],
+    "forbidden": ["写入/新建/删除对端仓任何文件", "对端 git add/commit/push", "修改对端 data/ 资产", "代替对端签发收据"],
+    "enforcement": "bridge 无写盘分支；selftest 断言对端 git status --porcelain 前后为空"
+  },
+  "authority_order": [
+    "holoaeon/PROJECT_ENTRY.json（基座宣言）",
+    "holoaeon_memory/project_registry.json（head_YYYYMMDD 最新键）",
+    "polisaeon/data/PROJECT_ENTRY_POLISAEON.json（仓内入口登记）",
+    "polisaeon/README.md（口径表，须与源码回读一致）"
+  ],
+  "acceptance": {
+    "composite_pass": "doctor.ok && metrics.ok && gates.ok && tests.ok",
+    "native_numbers": {
+      "polis_core": "36/36 PASS",
+      "flower_seed": "30/30 PASS",
+      "meridian_all": "82/82 PASS",
+      "city_tensor": "24/24 PASS",
+      "scene_graph": "23/23 PASS",
+      "voxel_cube": "19/19 PASS",
+      "bayes_modules": "27/27 PASS",
+      "bayes_kernel": "22/22 PASS",
+      "tests": "123 OK"
+    },
+    "fail_policy": "任一 FAIL 即整体 FAIL，不降级、不用叙述覆盖实测"
+  },
+  "inheritance": {
+    "boot_gate": "B1–B8（本桥不改判据；B3 头对齐由 registry head_YYYYMMDD 决定）",
+    "memory": "13 域不新增第 14 个 JSON；耦合登记走 holoaeon_memory/project_registry.json 顶层键",
+    "five_site": "对端 S2/S3/S5 私有远端按对端五地纪律不由本桥 push；S4 向量海由基座 manifest 承接（本仓不经 S4 新建落点）",
+    "seal_required": true
+  }
+}

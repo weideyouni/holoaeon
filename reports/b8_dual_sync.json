@@ -11,8 +11,8 @@
     "qi": 5,
     "shen": 4
   },
-  "holo_entries": 423,
-  "holo_sums_sha256": "85d7c048167e699b2e4e2cbe7180217859251bd596113620e34b54725b72b436",
+  "holo_entries": 464,
+  "holo_sums_sha256": "c959270002508f9fff809bbba9c4ce61bf83a1dd500459d30f694eefcc8513f7",
   "id": "SG-B8-DUAL-SYNC-RECEIPT-V1",
   "interface_equal": true,
   "ivsa_checked": 91,
@@ -21,6 +21,6 @@
   "license_mixed": [],
   "license_rows": 5,
   "plugin_disabled_by_default": true,
-  "seal": "d1db5e7873cd11e7216db0dd26533017e9f700c88def3abed2c1324ecb9af132",
+  "seal": "d6a9e7e9954b9a8bd096b163cdd3b35ff127519f61b92dca15df75387588f1a6",
   "verdict": "PASS"
 }

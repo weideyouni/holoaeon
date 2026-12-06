@@ -1,0 +1,113 @@
+{
+  "schema": "FAIRYTALE-PLUGIN-SMOKE/1.0",
+  "checks": [
+    {
+      "id": "K1",
+      "name": "EXTRA_PACK_ORDER 含 fairytale_king 且末位",
+      "ok": true,
+      "detail": {
+        "len": 21,
+        "last": "fairytale_king"
+      }
+    },
+    {
+      "id": "K2",
+      "name": "EXTRA_PACK_REGISTRY 键数 == EXTRA_PACK_ORDER 长度",
+      "ok": true,
+      "detail": {
+        "registry": 21,
+        "order": 21
+      }
+    },
+    {
+      "id": "K3",
+      "name": "装包后双模导入判为 holoaeon 宿主",
+      "ok": true,
+      "detail": {
+        "host_mode": "holoaeon"
+      }
+    },
+    {
+      "id": "K4",
+      "name": "describe() 六键齐备且技能 13 / 角色 0 / 工作流 0",
+      "ok": true,
+      "detail": {
+        "key": "fairytale_king",
+        "skills": 13,
+        "roles": 0,
+        "workflows": 0
+      }
+    },
+    {
+      "id": "K5",
+      "name": "install 回执三键且 skills=13 / agents=0",
+      "ok": true,
+      "detail": {
+        "report": {
+          "pack": "fairytale_king",
+          "skills": 13,
+          "agents": 0,
+          "workflows": 0
+        }
+      }
+    },
+    {
+      "id": "K6",
+      "name": "内核技能表真增 13、agent 数不变",
+      "ok": true,
+      "detail": {
+        "skills": [
+          0,
+          13
+        ],
+        "agents": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K7",
+      "name": "内核内实调 3 技能全通",
+      "ok": true,
+      "detail": {
+        "calls": {
+          "fairytale_match": {
+            "found": true,
+            "ok": true,
+            "schema": "FAIRYTALE-KING-ENV/1.0"
+          },
+          "fairytale_council": {
+            "found": true,
+            "ok": true,
+            "schema": "FAIRYTALE-KING-ENV/1.0"
+          },
+          "fairytale_port": {
+            "found": true,
+            "ok": true,
+            "schema": "FAIRYTALE-KING-ENV/1.0"
+          }
+        }
+      }
+    },
+    {
+      "id": "K8",
+      "name": "全 EXTRA_PACK_ORDER 逐个 install 不炸",
+      "ok": true,
+      "detail": {
+        "count": 21,
+        "failed": []
+      }
+    },
+    {
+      "id": "K9",
+      "name": "all_extra_packs() 可实例化全部",
+      "ok": true,
+      "detail": {
+        "count": 21
+      }
+    }
+  ],
+  "verdict": "PASS",
+  "failed": []
+}

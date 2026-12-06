@@ -1,0 +1,111 @@
+{
+ "batch": "V109",
+ "date": "2026-12-06",
+ "doc_pins": {
+  "test_compress_operators": "73684e34a5404bfb",
+  "test_cost_shift_scheduler": "67b0376c0ebcbe00",
+  "test_gap_monitor": "fcd4210c6bd16a89",
+  "compress_operators": "b798ab45c210e6ba",
+  "cost_shift_scheduler": "37f4600d1355c9fb",
+  "gap_monitor": "d0dd20879a23c42c"
+ },
+ "doc_version": "0.9.106",
+ "doc_version_before": "0.9.106",
+ "executor": "doubao mainagent (local windows managed bash, py3.11)",
+ "genome_change_class": "doc_version_frozen",
+ "sub_batch": "V108-KAKEYA-COMPRESS + V109-COST-SHIFT-GAP-MONITOR",
+ "repo": "holoaeon",
+ "repo_path": "F:\\doubaowork\\holoaeon",
+ "schema": "holoaeon.receipt/v1",
+ "updated_at": "2026-12-06T00:00:00+08:00",
+ "spec": {
+  "doc_version": "0.9.106（V108 挂谷/枯木压缩系统第二波 + V109 第三波：鲍尔式成本跨维调度与 gap_monitor 双轨；spec.py / DOC_VERSION / VERSION / genome_dna.json / gate_fusion_v4.json 按投喂 §七 冻结未动；纯标准库零第三方依赖；本机 py3.11 单解释器）",
+  "sha256": "d5042e2ea1588dbad45dc9d0ff751141f78e6efed1055ea2fa03bdeb39fd3437"
+ },
+ "honest_boundaries": [
+  "V108/V109 仅落方法架构层与改造后算法层；公式层禁用：E8/利奇格最优性、24/240/248/196560/π⁴/384/维数3/δ²/有限域计数/Lean 链/Co0 阶等结构常数与最优性结论永不进代码与结构常数",
+  "compress_operators.py / cost_shift_scheduler.py / gap_monitor.py 均为独立旁挂模块（非 DomainPack），不进 EXTRA_PACK_ORDER（仍 21），G15 25/47/9 与 G26 不变；核心包 .py 164→167（V108 +1，V109 +2）",
+  "语义基线 core_py_count 164→167 仅规模更新未重测：bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，三个新模块均不被枚举，语义基线数值不受影响",
+  "CostShiftScheduler 只承诺预算硬约束（token_used≤budget）与帕累托不降；帕累托改善是经验量不是定理，只许「不降」不许「最优」；成本模型会腐坏，必须带漂移检测（默认阈值 0.20，超阈退回默认配置）",
+  "GapMonitor 双轨：UB+LB 双证书齐备才 stop，任一失效即 continue；gap 非负、单调不增、确定性；本模块不证明最优性，双证书失效不许发 stop 信号",
+  "合成数据已知答案（3·5·7·10 簇）仅用于算子自检；对称性红利不能假设存在，平凡群走回退路径；豪斯多夫/闵可夫斯基维数与 holoaeon 离散簿记坐标不同构，不做跨构形映射",
+  "本机仅 py3.11 单解释器（py3.13 不可用）；主套 discover 纳入 tests/ 全部文件，实测 Ran 2525 OK；新三测试套 40 例独立复跑 OK（compress 16 + cost 12 + gap 12），numeric_narcotics_scan 14 例同在主套内；test_v55_c18_cluster 两条 cli 需 PYTHONUTF8=1 规避 GBK 解码（环境性非回归）",
+  "网络 git 传输层对 gitee/github 本轮不可达，记 CHANNEL_TIMEOUT（非漂移、非 MISSING/ERR）；vector-sea 仓库在 Gitee 保持私有；零第三方依赖、本地 managed bash、不 force／不改写历史"
+ ],
+ "main_suite_after": {
+  "attribution": "递版前 6 条 readback/基线红：README 与注册簿口径未随 V108/V109 新模块刷新；落 v109 回执 + 基线规模更新 + PHC-2025 pin 回填后转绿。",
+  "before_vs_after": "claims mismatch 6 -> 0（递版收口后）；主套 ran 2471→2525（V108/V109 净增 54 例：compress 16 + cost 12 + gap 12 + narcotics 14，discover 全部纳入）",
+  "py311": {
+   "errors": 0,
+   "failures": 0,
+   "ran": 2525,
+   "rc": 0,
+   "skipped": 0,
+   "verdict": "OK"
+  },
+  "py313": {
+   "errors": null,
+   "failures": null,
+   "ran": null,
+   "rc": null,
+   "skipped": null,
+   "verdict": "unavailable_on_this_machine"
+  }
+ },
+ "notes": [
+  "V108 第二波 compress_operators.py：SymmetryDetector 可回读对称性指标（平凡群走回退）；OverlapAmortizer 共享核+残差+可还原证书，伪压缩走还原集比对判红；覆盖守恒闸；合成已知答案 3·5·7·10 簇自检 16 例",
+  "V109 CostShiftScheduler：预算硬约束 token_used≤budget；帕累托不降；漂移检测超 20% 退回默认；状态可还原；确定性 self_digest；12 例测试",
+  "V109 GapMonitor：UB/LB 双证书双轨，齐备才 stop；gap 非负单调不增；阈值默认 0.05；recompute 信号用于 gap 非单调异常检测；12 例测试",
+  "DOC 保持 0.9.106 未递版；spec.py 哈希 d5042e2e… 与 genome 钉值一致；PHC-2025 pin 随 README.zh-CN.md 整文件实测重算；claims self_digest e40239dca914facb；env_delta 24 条 self_digest 1d2dea96a2a0b5f0；SHA256SUMS 重建 464 条零 mismatch",
+  "V108 投喂件状态标注 PLANNING（策划评估件），本批仅固化第二波已落码部分；第一波对账闸、第三波调度/监控按 V109 交付件执行；未推进：真实成本模型标定、gap_monitor 并入 v3_gate（保持 34/34 不变，独立模块）"
+ ],
+ "readme": {
+  "en": {
+   "ledger": "Latest V106"
+  },
+  "zh": {
+   "ledger": "最新 V106",
+   "sha16": "8b6933005771f0eb"
+  }
+ },
+ "registration_readback": {
+  "claims_registry_json": {
+   "self_digest": "e40239dca914facb"
+  },
+  "env_delta_registry_json": {
+   "entries": 24,
+   "self_digest": "1d2dea96a2a0b5f0"
+  },
+  "genome_spec_sha256_measured": "d5042e2ea1588dbad45dc9d0ff751141f78e6efed1055ea2fa03bdeb39fd3437",
+  "ledger_sources_doc_version": {
+   "as_of": "2026-12-06",
+   "observed": "0.9.106"
+  }
+ },
+ "verification": {
+  "check_sums": {
+   "mismatches": [],
+   "ok": true,
+   "total": 464
+  },
+  "checklist_entries": 464,
+  "contract_suite": "21/21 OK（test_b9_closeout + test_dual_sync）",
+  "genome_dna_gate": "PASS（spec_sha256_measured 保持 d5042e2e…，genome_hash 不变）",
+  "new_suites": "40/40 OK（compress_operators 16 + cost_shift_scheduler 12 + gap_monitor 12）；numeric_narcotics_scan 14 例同在主套 discover 内",
+  "redline": 167,
+  "selftest": "26/26（G26 fairytale_king 保持）",
+  "unittest_errors": 0,
+  "unittest_failures": 0,
+  "unittest_main": 2525,
+  "unittest_main_py311": {
+   "failed": 0,
+   "ran": 2525,
+   "rc": 0,
+   "skipped": 0,
+   "verdict": "OK"
+  },
+  "unittest_note": "本机 py3.11 单解释器主套 discover 实测 Ran 2525 OK（含 V108/V109 净增 54 例：compress 16 + cost 12 + gap 12 + narcotics 14）；py3.13 不可用未复跑；新三套 40 例独立复跑 OK；test_v55_c18_cluster 两条 cli 需 PYTHONUTF8=1（环境性非回归）。",
+  "unittest_skipped": 0,
+  "v3_gate": "OK（34/34；A12 SUMS 464 条复算一致）"
+ }
+}

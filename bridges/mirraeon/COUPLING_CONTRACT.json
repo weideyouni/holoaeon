@@ -1,0 +1,89 @@
+{
+  "schema": "YUAN-MIRRAEON-COUPLING-CONTRACT/1.0",
+  "seal": "潮起开门，潮落闭嘴",
+  "signature": "桃花庵出品",
+  "coupling_id": "HOLOAEON-MIRRAEON-COUPLING-20261130",
+  "base": {
+    "repo": "holoaeon",
+    "role": "账号唯一工程基座（boot 判据 B1–B8、八闸、13 域记忆、五地同步 DNA 的持有者）",
+    "root": "F:\\doubaowork\\holoaeon",
+    "entry": "F:\\doubaowork\\holoaeon\\PROJECT_ENTRY.json",
+    "boot": "F:\\doubaowork\\holoaeon_lathe\\holoaeon_boot.py"
+  },
+  "sibling": {
+    "repo": "mirraeon",
+    "role": "纪元族第四员：镜面·全职业数字分身矩阵（士农工商 1639 职业），polisaeon 的业侧姊妹",
+    "root": "F:\\doubaowork\\mirraeon",
+    "entry": "F:\\doubaowork\\mirraeon\\PROJECT_ENTRY.json",
+    "package": "F:\\doubaowork\\mirraeon\\mirraeon",
+    "version": "0.1.0",
+    "visibility": "public 只读观阅（许看不许分发；非开源授权）"
+  },
+  "bridge": {
+    "path": "F:\\doubaowork\\holoaeon\\bridges\\mirraeon\\mirraeon_bridge.py",
+    "schema": "YUAN-MIRRAEON-BRIDGE/1.0",
+    "runtime": "python 3.13 / 纯标准库 / 离线 / 确定性（除 tests 计时）",
+    "receipts": "F:\\doubaowork\\holoaeon\\reports\\mirraeon_coupling_YYYYMMDD.json"
+  },
+  "surfaces": [
+    {
+      "name": "identity",
+      "call": "doctor()",
+      "returns": "root/package/entry 在位 + git HEAD + registry 最新 head_YYYYMMDD + head_match + 对端工作树洁净度",
+      "authority": "git 实测 > registry 登记"
+    },
+    {
+      "name": "metrics",
+      "call": "metrics()",
+      "returns": "1639 职业 / 8 大典类 / 4 士农工商 / 4 认知蒸馏层 / 2 双脑 / 19 镜面实体 / 1331 网格(11^3)",
+      "authority": "源码常量回读，不采叙述"
+    },
+    {
+      "name": "gates",
+      "call": "gates()",
+      "returns": "mirror_ledger.check_batch（MR-V2，202 项 19 子闸）+ mirror_meridian.check_all（MR-V1，31 项）+ core/brain 原生结论",
+      "authority": "对端原生闸，原位实跑，cwd 置对端仓根后复原"
+    },
+    {
+      "name": "tests",
+      "call": "tests()",
+      "returns": "python -m unittest discover -s tests -q（239 例）rc 与 Ran/OK 行",
+      "authority": "子进程实测"
+    },
+    {
+      "name": "dual_brain_route",
+      "call": "route(action, boundary_verdict)",
+      "returns": "pass / reject / downgrade / human 四合法路径的结构化回执（boundary_passed 等 receipt_code）",
+      "authority": "mirraeon.brain_gate.route（唯一入账通路）；审计为进程内内存态（对端设计）"
+    },
+    {
+      "name": "contract",
+      "call": "contract()",
+      "returns": "本契约原文",
+      "authority": "本文件"
+    }
+  ],
+  "write_boundary": {
+    "toward_sibling": "read-only",
+    "allowed": ["读取源码与 data", "进程内调用 check_* / route", "子进程跑对端单测"],
+    "forbidden": ["写入/新建/删除对端仓任何文件", "对端 git add/commit/push", "修改对端 data/ 资产", "代替对端签发收据"],
+    "enforcement": "bridge 无写盘分支；selftest 断言对端 git status --porcelain 前后为空"
+  },
+  "authority_order": [
+    "holoaeon/PROJECT_ENTRY.json（基座宣言）",
+    "holoaeon_memory/project_registry.json（head_YYYYMMDD 最新键）",
+    "mirraeon/PROJECT_ENTRY.json（含 repo.head 建仓留档与根级 head 双头语义）",
+    "mirraeon/README.md（口径表，须与源码回读一致）"
+  ],
+  "acceptance": {
+    "composite_pass": "doctor.ok && metrics.ok && gates.ok && tests.ok",
+    "native_numbers": {"batch": "202/202 PASS", "tests": "239 OK"},
+    "fail_policy": "任一 FAIL 即整体 FAIL，不降级、不用叙述覆盖实测"
+  },
+  "inheritance": {
+    "boot_gate": "B1–B8（本桥不改判据；B3 头对齐由 registry head_YYYYMMDD 决定）",
+    "memory": "13 域不新增第 14 个 JSON；耦合登记走 holoaeon_memory/project_registry.json 顶层键",
+    "five_site": "对端 S2/S3/S4/S5 按对端 §7 不 push；S4 向量海由基座 manifest 承接（本仓不经 S4）",
+    "seal_required": true
+  }
+}

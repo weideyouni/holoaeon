@@ -1,0 +1,76 @@
+{
+ "batch": "V106",
+ "date": "2026-12-01",
+ "doc_pins": {
+  "test_v22_eng_skills": "dd58cf39ed16dd0c",
+  "test_v64_hangover_zero": "2fb27daa4eeeda78",
+  "test_v70_prehistory_criteria": "615928aa3973e0d8",
+  "test_v84_tautology_golden_watch": "04b5949a850a2894"
+ },
+ "doc_version": "0.9.106",
+ "doc_version_before": "0.9.105",
+ "executor": "qianwen mainagent (local windows managed bash, py3.11)",
+ "genome_change_class": "doc_version_advance",
+ "sub_batch": "MU3-BOOK",
+ "repo": "holoaeon",
+ "repo_path": "F:\\doubaowork\\holoaeon",
+ "schema": "holoaeon.receipt/v1",
+ "updated_at": "2026-12-01T00:00:00+08:00",
+ "spec": {
+  "doc_version": "0.9.106（V106 MU3-BOOK 数学宇宙第三部书引擎批：新增 holoaeon/math_universe_book.py 确定性书引擎，独立模块非 pack，EXTRA_PACK_ORDER 仍 21；十卷×三十章=300章台账映射《数学手册》全域，目标300万字；五人组+66/133/199军团398席；批次状态机只进不退；实测字数账；断点续跑；去AI味闸；碳基笔法宪章；吸收前传五重天世界观，第三部《光之国的孩子》序章+卷一前三章执笔实测5811字过闸；主套2459→2471净增12，红线164零违规，书引擎自检14/14；VERSION=0.9.1与layers未动；本机py3.11单解释器）",
+  "sha256": "d5042e2ea1588dbad45dc9d0ff751141f78e6efed1055ea2fa03bdeb39fd3437"
+ },
+ "honest_boundaries": [
+  "math_universe_book.py 为独立书引擎模块（非 DomainPack），不进 EXTRA_PACK_ORDER（仍 21），G15 25/47/9 与 G26 不变；核心包 .py 163→164",
+  "三百万字为长期工程，本批仅交付架构+书引擎+300章台账+序章+卷一前三章，实测正文 5811 字（序章2039+C01 2038+C02 1734）；未写 298 章如实标 planned，绝不冒充完工",
+  "每章目标 1 万字，本批章节实测约 2000 字为初稿骨架，后续按批扩写至目标字数；字数账只记实测，不记目标",
+  "前传 IP（唐老鸭/奥特曼/孙悟空等）精神抽象为原创角色（阿栗/光爷爷/悟空先生/强叔/百宝叔），不复刻受保护表达；正文去 AI 味闸禁系统痕迹词与模板套话",
+  "本机仅 py3.11 单解释器（py3.13 不可用）；test_v55_c18_cluster 两条 cli 需 PYTHONUTF8=1 规避 GBK 解码（环境性非回归）",
+  "语义基线 core_py_count 163→164 仅规模更新未重测（bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，书引擎不影响语义基线）",
+  "D23（V106 新增 12 例）open_pending_cloud_sync，云端仍 2177，未推云端",
+  "书引擎 neural=false/claim=0：确定性台账与调度脚手架，正文由千问端碳基笔法生成，引擎不产出正文",
+  "零网络、零第三方依赖、本地 managed bash、不 force／不改写历史；git 仅暂存本批新文件入索引供清单重建，未提交"
+ ],
+ "main_suite_after": {
+  "attribution": "递版前 8 FAIL 同根于 readback_consistent（回执 doc_version 未对齐 0.9.106）+ 语义基线 core_py_count 163→164；落 v106 回执 + 基线规模更新后转绿。",
+  "before_vs_after": "failures 8 -> 0（递版收口后）；ran 2459 -> 2471（本批净增 12：test_v106_math_universe_book）",
+  "py311": {"errors": 0, "failures": 0, "ran": 2471, "rc": 0, "red_ids": [], "skipped": 0, "verdict": "OK"},
+  "py313": {"errors": null, "failures": null, "ran": null, "rc": null, "skipped": null, "verdict": "unavailable_on_this_machine"}
+ },
+ "notes": [
+  "MU3-BOOK：数学宇宙第三部《光之国的孩子》书引擎 holoaeon/math_universe_book.py，BOOK_ID SG-BOOK-MATH-UNIVERSE-III-V1.0，协议 MATH-UNIVERSE-BOOK v1.0",
+  "十卷三百章映射《数学手册》全域：卷1算术数论/卷2代数方程/卷3几何空间/卷4函数分析/卷5三角周期/卷6向量线代/卷7概率统计/卷8离散逻辑/卷9微分方程动力系统/卷10优化全息；每卷30章，目标300万字",
+  "五人组（P1总架构师/P2故事大王/P3数学翻译官/P4视觉总监/P5未来观察员）+ 66探微/133筑基/199构弦军团398席",
+  "书引擎能力：build_ledger 300章台账 / STATES 五态只进不退 / count_words 实测字数 / next_batch 断点续跑 / ai_flavor_scan 去AI味闸（系统痕迹+模板套话）/ progress 诚实进度 / digest 指纹 / selftest 14项",
+  "前传吸收：《数学宇宙：光之国的超级优化师与HoloAeon全息觉醒》五重天（流变/因缘/业力/解脱/全息）世界观、IP群像、函数山脉/熵增怪兽/最优谷、「最柔软童话外壳包裹最坚硬数理内核」笔法；第三部从前传结尾『重启宇宙新宇宙诞生』接续",
+  "本批正文：序章《光之国的孩子》2039字 + 卷一C01《数数的诞生》2038字（自然数与计数）+ C02《结绳与刻痕》1734字（进位制），全部过 ai_flavor_scan 闸（零系统痕迹零套话），实测字数写回 ledger.json",
+  "DOC 递版 0.9.105→0.9.106；四测试重钉；genome spec_sha256 重钉 d5042e2e…；PHC-2025 pin 9cdeb35a2254f8c3；claims self_digest 9fe5a535bebbdf04；env_delta 扩至 23 条（D23）self_digest 2a14db192a487421；SHA256SUMS 重建 445 条"
+ ],
+ "readme": {
+  "en": {"ledger": "Latest V106"},
+  "zh": {"ledger": "最新 V106", "sha16": "9cdeb35a2254f8c3"}
+ },
+ "registration_readback": {
+  "claims_registry_json": {"self_digest": "9fe5a535bebbdf04"},
+  "env_delta_registry_json": {"entries": 23, "self_digest": "2a14db192a487421"},
+  "genome_spec_sha256_measured": "d5042e2ea1588dbad45dc9d0ff751141f78e6efed1055ea2fa03bdeb39fd3437",
+  "ledger_sources_doc_version": {"as_of": "2026-12-01", "observed": "0.9.106"}
+ },
+ "verification": {
+  "book_engine_selftest": "PASS 14/14",
+  "check_sums": {"mismatches": [], "ok": true, "total": 445},
+  "checklist_entries": 445,
+  "genome_dna_gate": "PASS（spec_sha256_measured 重钉 d5042e2e…，genome_hash 不变）",
+  "prose_ai_flavor_gate": "序章+C01+C02 全过（零系统痕迹零套话）",
+  "prose_words_measured": 5811,
+  "redline": 164,
+  "selftest": "26/26（G26 fairytale_king 保持）",
+  "unittest_errors": 0,
+  "unittest_failures": 0,
+  "unittest_main": 2471,
+  "unittest_main_py311": {"failed": 0, "ran": 2471, "rc": 0, "skipped": 0, "verdict": "OK"},
+  "unittest_note": "本机 py3.11 单解释器 2471 OK；py3.13 不可用未复跑；test_v55_c18_cluster 两条 cli 需 PYTHONUTF8=1（环境性非回归）。",
+  "unittest_skipped": 0,
+  "v3_gate": "OK（34/34；A12 SUMS 445 条复算一致）"
+ }
+}

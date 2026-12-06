@@ -76,6 +76,10 @@ SUMS_EXCLUDES = (
     # reports/ci_preflight.json 被 ci_preflight.py 每次运行重写（:56 DEFAULT_OUT），
     # 属运行期产物，入清单必红 → 与 v44/b8/b9/readme_claims 同族排除。
     "reports/ci_preflight.json",
+    # V108 批次：reports/asset_census.json 由 scripts/asset_census.py 顶层 scandir
+    # F:\doubaowork 派生，每次扫描随现状重生成、内容会漂（docstring 自述「本机留痕，
+    # 不入 SHA256SUMS 清单」），与 ci_preflight/readme_claims 同族运行期产物排除。
+    "reports/asset_census.json",
 )
 
 

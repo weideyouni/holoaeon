@@ -1284,6 +1284,38 @@ def g25_persona_quartet() -> Tuple[bool, str]:
                          + (f" 失败项序号={bad}" if bad else ""))
 
 
+def g26_fairytale_king() -> Tuple[bool, str]:
+    """童话之王创作联盟包：13技能/0角色/0工作流/注册末位/84条IP库/双笔法/五人组/确定性。"""
+    from .kernel import Kernel
+    from .packs import EXTRA_PACK_ORDER, get_extra_pack
+    from .packs.fairytale_king_pack import (
+        IP_LIBRARY, SEATS, STYLE_DIMS, fairytale_selftest, fairytale_council,
+        fairytale_digest, fairytale_mirror,
+    )
+    checks: List[bool] = []
+    checks.append("fairytale_king" in EXTRA_PACK_ORDER
+                  and EXTRA_PACK_ORDER[-1] == "fairytale_king"
+                  and get_extra_pack("fairytale_king").key == "fairytale_king")
+    st = fairytale_selftest()
+    checks.append(st["payload"]["verdict"] == "PASS")
+    k = Kernel()
+    rep = get_extra_pack("fairytale_king").install(k)
+    checks.append(len(rep["skills"]) == 13 and len(rep["agents"]) == 0
+                  and len(rep["workflows"]) == 0)
+    checks.append(len(IP_LIBRARY) == 84 and len(SEATS) == 5 and len(STYLE_DIMS) == 8)
+    c = fairytale_council(brief="一个关于成长与勇气的原创童话")
+    checks.append(c["payload"]["seat_count"] == 5 and c["payload"]["verdict"] == "PASS")
+    checks.append(fairytale_digest()["payload"]["digest_sha256"]
+                  == fairytale_digest()["payload"]["digest_sha256"])
+    mr = fairytale_mirror()
+    checks.append(mr["payload"]["status"] in ("loaded", "unavailable")
+                  and mr["payload"]["read_only"] is True)
+    bad = [i for i, ok in enumerate(checks) if not ok]
+    return all(checks), (f"{sum(checks)}/{len(checks)} 童话之王创作联盟包"
+                         f"（13技能/0角色/84条IP库/双笔法8维/五人组/只读mirraeon）"
+                         + (f" 失败项序号={bad}" if bad else ""))
+
+
 GROUPS: List[Tuple[str, Callable[[], Tuple[bool, str]]]] = [
     ("G1 spec", g1_spec),
     ("G2 envelope", g2_envelope),
@@ -1310,6 +1342,7 @@ GROUPS: List[Tuple[str, Callable[[], Tuple[bool, str]]]] = [
     ("G23 nephron", g23_nephron),
     ("G24 uplift", g24_uplift),
     ("G25 persona_quartet", g25_persona_quartet),
+    ("G26 fairytale_king", g26_fairytale_king),
 ]
 
 
