@@ -1,0 +1,218 @@
+{
+  "ticket": "DAILY_GATE_20261204",
+  "task_id": "14761733914370",
+  "automation": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-12-04 09:10:45",
+  "timezone": "UTC+8",
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "repo_root": "F:/doubaowork/holoaeon",
+  "head": "957e340|2026-11-29 22:04|V104: 方剂速查手册1331x1331插件落地(fangji_speedlook_pack)+SUMS复归441+门禁全绿(v3 34/34, v44 13/13, 五地零漂移, claims PASS)",
+  "worktree": {
+    "dirty_lines": 52,
+    "counts": {
+      "M": 19,
+      "A": 8,
+      "??": 25,
+      "other": 0
+    },
+    "note": "工作树含在途批次变更；本轮只读跑闸，未 add、未 commit、未 push。"
+  },
+  "verdict": "RED",
+  "red_gates": [
+    "g1_v3_gate"
+  ],
+  "green_gates": [
+    "g2_unittest",
+    "g3_launch_selftest",
+    "g4_skill_matrix",
+    "g5_redline_scan",
+    "g6_fusion_upgrade",
+    "g7_ivsa"
+  ],
+  "timings_seconds": {
+    "g7": 1.1,
+    "g2": 75.24,
+    "g4": 0.27,
+    "g5": 0.54,
+    "g1": 0.78,
+    "g3": 0.26,
+    "g6": 0.21
+  },
+  "timings_total_seconds": 78.43,
+  "a1_detail": {
+    "agents": 25,
+    "skills": 47,
+    "packs": 9,
+    "source": "g6 快照现算 + check_dimension_lock PASS",
+    "live": true
+  },
+  "dimension_lock_check": {
+    "verdict": "PASS",
+    "diff0_hash": "2fc892cf9af6e755",
+    "tamper": "f42c8229ee5acd73",
+    "spec_version": "0.9.1",
+    "snapshot_notes": {
+      "spec_doc_version_now": "0.9.106",
+      "extra_packs_now": 21
+    }
+  },
+  "gates": [
+    {
+      "id": "g1_v3_gate",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "exit": 1,
+      "passed": null,
+      "total": null,
+      "declared_total": 34,
+      "verdict": "FAIL",
+      "seconds": 0.78,
+      "detail": "闸在 A12（SHA256SUMS 复算）抛 AssertionError 中断，未走到汇总行，故 passed/total 记 null（结构异常，沿 12-01 口径）；退 1 前 A13/A14 未执行。失败明细：reports/gate_fusion_v4.json 清单登记 a9ccd404c076，实际 c9172de52101。本轮该文件未被重写（中断发生在写盘之前），mtime 仍为 2026-12-02 09:11:32。",
+      "artifacts_written": []
+    },
+    {
+      "id": "g2_unittest",
+      "cmd": "python -m unittest discover -s tests",
+      "exit": 0,
+      "passed": 2471,
+      "total": 2471,
+      "verdict": "OK",
+      "seconds": 75.24,
+      "detail": "Ran 2471 tests in 73.546s / OK；噪音仅为 tautology_scan.py:473、test_v88_p2c_supply.py:53 等 ResourceWarning 未关闭文件，非失败",
+      "artifacts_written": []
+    },
+    {
+      "id": "g3_launch_selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "exit": 0,
+      "passed": 26,
+      "total": 26,
+      "verdict": "PASS",
+      "seconds": 0.26,
+      "detail": "G1 spec … G26 fairytale_king 逐包 PASS，尾行 ==> 26/26",
+      "artifacts_written": []
+    },
+    {
+      "id": "g4_skill_matrix",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "exit": 0,
+      "passed": 17,
+      "total": 17,
+      "verdict": "PASS",
+      "seconds": 0.27,
+      "detail": "matrix_id=SG-MATRIX-SKILL-HOLOAEON-V3.0，groups=17，passed=17，mount={mounted:12,core_skills_before:0,core_skills_after:12}",
+      "artifacts_written": []
+    },
+    {
+      "id": "g5_redline_scan",
+      "cmd": "python scripts/redline_scan.py",
+      "exit": 0,
+      "passed": null,
+      "total": null,
+      "verdict": "CLEAN",
+      "seconds": 0.54,
+      "detail": "扫描文件数=164，结果：干净（零违规）；本闸无 passed 键，以 violations=0 判绿",
+      "artifacts_written": []
+    },
+    {
+      "id": "g6_fusion_upgrade",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "exit": 0,
+      "passed": 17,
+      "total": 17,
+      "verdict": "PASS",
+      "seconds": 0.21,
+      "detail": "17 条 [OK]，尾行 结果：17/17 全绿；A1 快照现算 {agents:25,skills:47,packs:9}；回执封缄 c260b40d25b57ebb、契约正例 CT-ed892808863b、12→17 {'mapped':12,'pending':5}、总工时 15.0",
+      "artifacts_written": []
+    },
+    {
+      "id": "g7_ivsa",
+      "cmd": "python main.py（在 integrative-rehab-vsa 内）",
+      "exit": 0,
+      "passed": 21,
+      "total": 21,
+      "verdict": "PASS",
+      "seconds": 1.1,
+      "detail": "自检 21/21 组 PASS | 断言 21/21 通过；目录按 *20261026* 动态解析命中 F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa",
+      "artifacts_written": []
+    }
+  ],
+  "failures": [
+    {
+      "gate": "g1_v3_gate",
+      "check": "A12 SHA256SUMS 复算",
+      "assertion": "SHA256SUMS 复算不通过（改元文件后必须先跑批次重建 P38-A；闸只阻断不重建）",
+      "class": "sums_self_reference_stale",
+      "file": "reports/gate_fusion_v4.json",
+      "expected": "a9ccd404c0769f33297a73ae6ddf440c665b73337eeea5053092741558131098（SHA256SUMS 第179行登记值）",
+      "actual": "c9172de52101eb41（实测 7,868B）",
+      "root_cause": "SHA256SUMS 于 2026-12-01 17:43:13 重钉时登记的是 12-01 闸①重写后的值；12-02 09:11:32 闸①再次正常重写该 JSON，清单未同步重钉，清单早于被写文件→自指失效。属生成物自指滞后，与业务代码无关。",
+      "semantic_failure": false,
+      "blocking": true,
+      "fix_owner": "人工授权后按批次重建 P38-A 重钉 SHA256SUMS（本轮按纪律不重建、不改口径）"
+    }
+  ],
+  "acceptance_check": {
+    "criteria_drift": true,
+    "match_expected": false,
+    "expected_literal": {
+      "v3_gate": "32/32",
+      "unittest": "34 OK",
+      "launch_selftest": "25/25",
+      "skill_matrix": "passed=17",
+      "redline": "零违规",
+      "fusion": "17/17",
+      "ivsa": "21/21",
+      "a1_detail": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      }
+    },
+    "actual_readback": {
+      "v3_gate": "RED — A12 中断，汇总行未输出（声明闸项 34，passed/total 结构异常记 null）",
+      "unittest": "2471 tests OK（73.546s）",
+      "launch_selftest": "26/26 PASS",
+      "skill_matrix": "17/17 PASS",
+      "redline": "164 文件 零违规",
+      "fusion": "17/17 PASS",
+      "ivsa": "21/21 PASS",
+      "a1_detail": {
+        "agents": 25,
+        "skills": 47,
+        "packs": 9
+      }
+    },
+    "a1_match": true,
+    "other_gates_match": true,
+    "drift_items": [
+      "v3_gate：任务书 32/32 vs 仓库实况 34 闸项（本轮另有 A12 真红，口径漂移之外）",
+      "unittest：任务书 34 OK vs 实际 2471 条（测试规模扩张，非失败）",
+      "launch_selftest：任务书 25/25 vs 实际 26/26（新增 G26 fairytale_king 包）",
+      "redline：任务书零违规 — 实际一致（文件数 164）"
+    ]
+  },
+  "sha_at_ticket": {
+    "SHA256SUMS": {
+      "sha256_16": "3f8f86f426bbc9fc",
+      "bytes": 42499,
+      "mtime": "2026-12-01 17:43:13"
+    },
+    "reports/gate_fusion_v4.json": {
+      "sha256_16": "c9172de52101eb41",
+      "bytes": 7868,
+      "mtime": "2026-12-02 09:11:32"
+    },
+    "reports/asset_census.json": {
+      "sha256_16": "32ebeac6cfa94295",
+      "bytes": 73237,
+      "mtime": "2026-11-30 09:13:55"
+    }
+  },
+  "batch_stop": true,
+  "batch_stop_reason": "g1_v3_gate 红（A12 SHA256SUMS 自指滞后，blocking=true）；按纪律当日批次停工，待人工授权重钉清单并重跑日检。",
+  "signature": "桃花庵出品 · 中科国度 · 潮起开门，潮落闭嘴"
+}

@@ -1,0 +1,5911 @@
+{
+  "schema": "YUAN-MIRRAEON-LEGION-DOMAIN-ATLAS/1.0",
+  "generated_at": "2026-11-30T23:34:59",
+  "source_master": "F:\\doubaowork\\mirraeon\\data\\legion_master.csv",
+  "write_boundary": "read-only on legion_master.csv; atlas is a parallel sidecar",
+  "policy": {
+    "domain_column_untouched": true,
+    "why": "test_mr6 asserts legion.csv team counts and master axis/entity counts; rewriting `domain` would break MR-V10 and batch 202",
+    "evidence_grade": {
+      "A": "机构官网/权威出版社/诺奖与图灵奖官网/官方新闻",
+      "B": "百科/AI wiki 等二级来源，需回溯一级源复核"
+    },
+    "min_evidence_per_person": 1
+  },
+  "summary": {
+    "persons": 133,
+    "teams": 7,
+    "verified": 133,
+    "pending": 0,
+    "coverage_pct": 100.0,
+    "by_track_verified": {
+      "S1": 9,
+      "S2": 9,
+      "S3": 9,
+      "S4": 5,
+      "S5": 4,
+      "S6": 9,
+      "S7": 9,
+      "S8": 3,
+      "S4;E1;E-cross": 1,
+      "S4;E4;E-cross": 3,
+      "S5;E3;E-cross": 3,
+      "S5;E4;E-cross": 2,
+      "E1": 10,
+      "E2": 11,
+      "E3": 5,
+      "E4": 4,
+      "E5": 18,
+      "E6": 4,
+      "E7": 4,
+      "E8": 11
+    },
+    "by_track_pending": {},
+    "by_bucket_verified": {
+      "士": 25,
+      "工": 85,
+      "商": 12,
+      "科": 11
+    }
+  },
+  "entries": [
+    {
+      "person_id": "P-0001",
+      "name": "Richard Sutton",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "阿尔伯塔大学（University of Alberta）",
+      "position": "计算科学教授、AITF 强化学习与人工智能讲席；Google DeepMind 杰出研究科学家（2017–2023）",
+      "fields": [
+        "强化学习",
+        "时序差分学习（TD）",
+        "策略梯度",
+        "学习与规划结合"
+      ],
+      "representative_works": [
+        "《Reinforcement Learning: An Introduction》（1998/2018，与 Barto 合著）"
+      ],
+      "awards": [
+        "2024 ACM 图灵奖（与 Barto）"
+      ],
+      "domain_scope": "强化学习；时序差分学习（TD）；策略梯度；学习与规划结合",
+      "evidence": [
+        {
+          "url": "https://awards.acm.org/award-recipients/sutton_0160594",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0002",
+      "name": "Andrew Barto",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "马萨诸塞大学阿默斯特分校（UMass Amherst）",
+      "position": "计算机与信息科学学院荣休教授",
+      "fields": [
+        "强化学习",
+        "TD 学习",
+        "函数逼近",
+        "学习与规划"
+      ],
+      "representative_works": [
+        "《Reinforcement Learning: An Introduction》合著"
+      ],
+      "awards": [
+        "2024 ACM 图灵奖（与 Sutton）"
+      ],
+      "domain_scope": "强化学习；TD 学习；函数逼近；学习与规划",
+      "evidence": [
+        {
+          "url": "https://awards.acm.org/award-recipients/sutton_0160594",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0003",
+      "name": "Geoffrey Hinton",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "多伦多大学（University of Toronto）",
+      "position": "计算机科学荣休校级教授（University Professor Emeritus）",
+      "fields": [
+        "反向传播",
+        "玻尔兹曼机/RBM",
+        "深度信念网络",
+        "知识蒸馏",
+        "胶囊网络",
+        "t-SNE",
+        "Dropout"
+      ],
+      "representative_works": [
+        "AlexNet（2012，与 Krizhevsky、Sutskever）"
+      ],
+      "awards": [
+        "2024 诺贝尔物理学奖",
+        "2018 ACM 图灵奖"
+      ],
+      "domain_scope": "反向传播；玻尔兹曼机/RBM；深度信念网络；知识蒸馏；胶囊网络；t-SNE；Dropout",
+      "evidence": [
+        {
+          "url": "https://web.cs.toronto.edu/news-events/news/in-his-words-geoffrey-hinton-reflects-on-his-nobel-prize-win",
+          "grade": "A"
+        },
+        {
+          "url": "https://amturing.acm.org/award_winners/hinton_4791679.cfm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0004",
+      "name": "Yoshua Bengio",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "蒙特利尔大学（Université de Montréal）",
+      "position": "计算机与运筹学系正教授；Mila 创始人与科学主任；IVADO 科学主任",
+      "fields": [
+        "深度学习",
+        "表示学习",
+        "生成模型",
+        "注意力机制",
+        "因果推断",
+        "概率模型",
+        "RNN",
+        "GNN"
+      ],
+      "representative_works": [
+        "《蒙特利尔宣言》起草人之一",
+        "组合注意力（Compositional Attention）"
+      ],
+      "awards": [
+        "2018 ACM 图灵奖（与 Hinton/LeCun）"
+      ],
+      "domain_scope": "深度学习；表示学习；生成模型；注意力机制；因果推断；概率模型；RNN；GNN",
+      "evidence": [
+        {
+          "url": "https://mila.quebec/en/directory/yoshua-bengio",
+          "grade": "A"
+        },
+        {
+          "url": "https://awards.acm.org/about/2018-turing",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0005",
+      "name": "Yann LeCun",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "纽约大学（NYU）",
+      "position": "Silver Professor（数据科学/计算机/神经科学/电子工程）；Meta 首席 AI 科学家（2013–2025）",
+      "fields": [
+        "卷积神经网络（CNN）",
+        "LeNet",
+        "能量模型",
+        "图变换网络",
+        "图像压缩（DjVu）"
+      ],
+      "representative_works": [
+        "LeNet 卷积网络（Bell Labs，1988–1996）"
+      ],
+      "awards": [
+        "2018 ACM 图灵奖",
+        "美国国家工程院/科学院院士",
+        "伊丽莎白女王工程奖（2025）"
+      ],
+      "domain_scope": "卷积神经网络（CNN）；LeNet；能量模型；图变换网络；图像压缩（DjVu）",
+      "evidence": [
+        {
+          "url": "https://amturing.acm.org/award_winners/lecun_6017366.cfm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0006",
+      "name": "Michael I. Jordan",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "加州大学伯克利分校（UC Berkeley）",
+      "position": "Pehong Chen 讲席教授（EECS + Statistics），2024 起荣休",
+      "fields": [
+        "机器学习",
+        "贝叶斯网络",
+        "变分推断",
+        "非参数贝叶斯",
+        "不确定性推理"
+      ],
+      "representative_works": [
+        "变分近似推断与 EM 的普及推广",
+        "Chinese restaurant process / stick-breaking"
+      ],
+      "awards": [
+        "2020 IEEE John von Neumann 奖章",
+        "2021 AMS Ulf Grenander 奖",
+        "2022 WLA 奖"
+      ],
+      "domain_scope": "机器学习；贝叶斯网络；变分推断；非参数贝叶斯；不确定性推理",
+      "evidence": [
+        {
+          "url": "https://people.eecs.berkeley.edu/~jordan/research.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0007",
+      "name": "Stuart Russell",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "加州大学伯克利分校（UC Berkeley）",
+      "position": "计算机科学教授（荣休）、前系主任；CHAI 创始主任（2016）",
+      "fields": [
+        "人工智能",
+        "概率推理",
+        "知识表示",
+        "机器学习",
+        "规划",
+        "可证明有益 AI"
+      ],
+      "representative_works": [
+        "《Artificial Intelligence: A Modern Approach》（与 Norvig，1995/2021 第4版）",
+        "《Human Compatible》（2019）"
+      ],
+      "awards": [
+        "AAAI/ACM/AAAS Fellow",
+        "2021 BBC Reith Lectures",
+        "OBE（2021）"
+      ],
+      "domain_scope": "人工智能；概率推理；知识表示；机器学习；规划；可证明有益 AI",
+      "evidence": [
+        {
+          "url": "https://aima.cs.berkeley.edu/index.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0008",
+      "name": "Ilya Sutskever",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "Safe Superintelligence Inc.（SSI）",
+      "position": "联合创始人兼 CEO（2024-06 创立；2025-06 接任 CEO）",
+      "fields": [
+        "深度学习",
+        "大语言模型",
+        "GPT 系列",
+        "对齐"
+      ],
+      "representative_works": [
+        "AlexNet（2012）",
+        "GPT-1/2/3、DALL·E、CLIP、Codex、GPT-4 研究主导"
+      ],
+      "awards": [
+        "2022 英国皇家学会院士",
+        "TIME 100 AI（2023/2024）"
+      ],
+      "domain_scope": "深度学习；大语言模型；GPT 系列；对齐",
+      "evidence": [
+        {
+          "url": "https://aiwiki.ai/wiki/ilya_sutskever",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0009",
+      "name": "Jan Leike",
+      "axis": "sci",
+      "track": "S1",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "Anthropic",
+      "position": "Alignment Science 团队负责人（2024-05 加入）",
+      "fields": [
+        "RLHF",
+        "可扩展监督",
+        "对齐",
+        "reward modeling"
+      ],
+      "representative_works": [
+        "《Deep RL from Human Preferences》（2017，RLHF 原型）",
+        "InstructGPT 资深作者（2022）",
+        "Weak-to-Strong Generalization"
+      ],
+      "awards": [
+        "TIME 100 AI（2023/2024）"
+      ],
+      "domain_scope": "RLHF；可扩展监督；对齐；reward modeling",
+      "evidence": [
+        {
+          "url": "https://jan.leike.name/index.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0010",
+      "name": "Gilles Brassard",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "蒙特利尔大学（Université de Montréal）DIRO",
+      "position": "正教授（1988 起）；Canada Research Chair（2001 起）",
+      "fields": [
+        "量子密码学",
+        "量子计算",
+        "量子隐形传态",
+        "隐私保护",
+        "量子力学基础"
+      ],
+      "representative_works": [
+        "BB84 量子密钥分发协议（1984，与 Bennett）",
+        "BBM92（1992）"
+      ],
+      "awards": [
+        "2025 ACM 图灵奖（与 Bennett）"
+      ],
+      "domain_scope": "量子密码学；量子计算；量子隐形传态；隐私保护；量子力学基础",
+      "evidence": [
+        {
+          "url": "https://awards.acm.org/about/2025-turing",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0011",
+      "name": "姚期智",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "清华大学（Tsinghua University）",
+      "position": "交叉信息研究院院长；清华学堂计算机科学实验班（姚班）与人工智能班首席教授",
+      "fields": [
+        "计算理论",
+        "伪随机数生成复杂性",
+        "密码学",
+        "通信复杂性",
+        "量子通信复杂性",
+        "分布式量子计算"
+      ],
+      "representative_works": [
+        "量子通信复杂性模型（1993）",
+        "分布式量子计算模型（1995）"
+      ],
+      "awards": [
+        "2000 ACM 图灵奖（首位华裔）",
+        "中国科学院院士",
+        "美国科学院外籍院士"
+      ],
+      "domain_scope": "计算理论；伪随机数生成复杂性；密码学；通信复杂性；量子通信复杂性；分布式量子计算",
+      "evidence": [
+        {
+          "url": "https://iiis.tsinghua.edu.cn/yxgk/yxjj.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0012",
+      "name": "周志华",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "南京大学（Nanjing University）",
+      "position": "副校长；计算机学院/人工智能学院教授；LAMDA 创始人（2004）",
+      "fields": [
+        "机器学习",
+        "集成学习",
+        "类增量学习",
+        "多标记学习",
+        "数据挖掘"
+      ],
+      "representative_works": [
+        "《机器学习》（2016，西瓜书）",
+        "《Ensemble Methods》（2012/2025）",
+        "《机器学习理论导引》（2020）"
+      ],
+      "awards": [
+        "2025 中国科学院院士",
+        "2013/2020 国家自然科学二等奖",
+        "2019 IEEE CS McCluskey 奖"
+      ],
+      "domain_scope": "机器学习；集成学习；类增量学习；多标记学习；数据挖掘",
+      "evidence": [
+        {
+          "url": "https://cs.nju.edu.cn/zhouzh/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0013",
+      "name": "刘云浩",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "清华大学（Tsinghua University）",
+      "position": "自动化系教授、博导；全球创新学院（GIX）院长",
+      "fields": [
+        "物联网",
+        "无线传感网",
+        "室内定位",
+        "网络诊断",
+        "RFID",
+        "工业互联网"
+      ],
+      "representative_works": [
+        "LANDMARC（首个 RFID 非测距定位系统）",
+        "GreenOrbs 绿野千传",
+        "《物联网导论》"
+      ],
+      "awards": [
+        "2025 中国科学院院士",
+        "ACM Fellow",
+        "2011 国家杰青",
+        "ACM Presidential Award（2013）"
+      ],
+      "domain_scope": "物联网；无线传感网；室内定位；网络诊断；RFID；工业互联网",
+      "evidence": [
+        {
+          "url": "https://www.au.tsinghua.edu.cn/info/1076/3158.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0014",
+      "name": "胡德文",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "国防科技大学（NUDT）",
+      "position": "智能科学学院教授、博导；专业技术少将",
+      "fields": [
+        "脑信号时空分析",
+        "脑网络连接机理",
+        "脑机协同控制",
+        "模式识别"
+      ],
+      "representative_works": [
+        "脑控汽车驾驶关键技术",
+        "神经生物信息模式识别与时空分析"
+      ],
+      "awards": [
+        "2025 中国科学院院士",
+        "两项国家自然科学二等奖",
+        "吴文俊人工智能杰出贡献奖"
+      ],
+      "domain_scope": "脑信号时空分析；脑网络连接机理；脑机协同控制；模式识别",
+      "evidence": [
+        {
+          "url": "https://www.nudt.edu.cn/rwfc/4b7c934ef34046deb4a9520df59dd9ef.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0015",
+      "name": "邓中亮",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "北京邮电大学（BUPT）",
+      "position": "电子工程学院教授、博导；智能通信/导航与微纳系统实验室主任",
+      "fields": [
+        "无线网络定位与导航",
+        "北斗+5G 定位",
+        "低轨卫星定位",
+        "5G/6G 卫星移动通信",
+        "多源视觉融合定位",
+        "通导融合集成电路"
+      ],
+      "representative_works": [
+        "“羲和”室内外无缝高精度导航位置服务平台（863 首席专家）"
+      ],
+      "awards": [
+        "中国工程院院士",
+        "2017 国家技术发明二等奖（第一完成人）",
+        "2010/2014 国家科技进步二等奖"
+      ],
+      "domain_scope": "无线网络定位与导航；北斗+5G 定位；低轨卫星定位；5G/6G 卫星移动通信；多源视觉融合定位；通导融合集成电路",
+      "evidence": [
+        {
+          "url": "https://teacher.bupt.edu.cn/dengzhongliang/zh_CN/yjfx/30623/content/2301.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0016",
+      "name": "郑纬民",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "清华大学（Tsinghua University）",
+      "position": "计算机科学与技术系教授、博导",
+      "fields": [
+        "高性能计算机体系结构",
+        "并行算法与系统",
+        "存储系统",
+        "大数据与 AI 处理平台"
+      ],
+      "representative_works": [
+        "神威·太湖之光极大规模天气预报应用（ACM Gordon Bell 奖 2016）"
+      ],
+      "awards": [
+        "2019 中国工程院院士",
+        "2002 国家科技进步一等奖",
+        "2016 何梁何利奖",
+        "CCF 第十届理事长"
+      ],
+      "domain_scope": "高性能计算机体系结构；并行算法与系统；存储系统；大数据与 AI 处理平台",
+      "evidence": [
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/info/1107/3505.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0017",
+      "name": "钟义信",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "北京邮电大学（BUPT）",
+      "position": "教授、博导；智能科学技术中心",
+      "fields": [
+        "通信理论",
+        "信息论",
+        "全信息理论",
+        "语义信息论",
+        "信息-知识-智能转换",
+        "机制主义人工智能"
+      ],
+      "representative_works": [
+        "《信息科学原理》",
+        "《信息科学与信息革命》"
+      ],
+      "awards": [
+        "首届吴文俊人工智能科学技术成就奖",
+        "2025 全国最美教师",
+        "国际信息研究科学院院士"
+      ],
+      "domain_scope": "通信理论；信息论；全信息理论；语义信息论；信息-知识-智能转换；机制主义人工智能",
+      "evidence": [
+        {
+          "url": "https://www.bupt.edu.cn/info/1272/90237.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0018",
+      "name": "郑南宁",
+      "axis": "sci",
+      "track": "S2",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "西安交通大学（Xi'an Jiaotong University）",
+      "position": "人工智能与机器人研究所教授/所长；人工智能学院带头人",
+      "fields": [
+        "计算机视觉",
+        "模式识别",
+        "认知计算",
+        "自动驾驶",
+        "先进计算架构"
+      ],
+      "representative_works": [
+        "《计算机视觉与模式识别》（1998）",
+        "《Statistical Learning and Pattern Analysis for Image and Video Processing》（2009）"
+      ],
+      "awards": [
+        "中国工程院院士",
+        "IEEE Fellow",
+        "2016 国家自然科学二等奖",
+        "1995 国家杰青"
+      ],
+      "domain_scope": "计算机视觉；模式识别；认知计算；自动驾驶；先进计算架构",
+      "evidence": [
+        {
+          "url": "https://faculty.xjtu.edu.cn/nnzheng/zh_CN/index.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0019",
+      "name": "张钹",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "清华大学（Tsinghua University）",
+      "position": "计算机系教授；人工智能研究院创始院长、现名誉院长",
+      "fields": [
+        "人工智能",
+        "人工神经网络",
+        "机器学习理论",
+        "模式识别",
+        "知识工程",
+        "机器人"
+      ],
+      "representative_works": [
+        "问题分层求解的商空间理论"
+      ],
+      "awards": [
+        "中国科学院院士",
+        "2014 CCF 终身成就奖",
+        "2019 吴文俊人工智能最高成就奖"
+      ],
+      "domain_scope": "人工智能；人工神经网络；机器学习理论；模式识别；知识工程；机器人",
+      "evidence": [
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/info/1088/6780.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0020",
+      "name": "田丰",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "B",
+      "institution": "中国科学院软件研究所",
+      "position": "研究员",
+      "fields": [
+        "人机交互",
+        "虚拟现实",
+        "多模态自然交互",
+        "元宇宙交互"
+      ],
+      "representative_works": [
+        "HCI 国家标准起草",
+        "ACM SIGCHI 中国分会主席"
+      ],
+      "awards": [],
+      "domain_scope": "人机交互；虚拟现实；多模态自然交互；元宇宙交互",
+      "evidence": [
+        {
+          "url": "https://jos.org.cn/jos/article/abstract/5787",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0021",
+      "name": "王元卓",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "B",
+      "institution": "中国科学院计算技术研究所",
+      "position": "研究员、博导；大数据研究院院长；教育处处长",
+      "fields": [
+        "大数据分析",
+        "开放知识网络计算",
+        "社交网络演化",
+        "隐私泄漏分析"
+      ],
+      "representative_works": [
+        "论文 200+、专利 61"
+      ],
+      "awards": [
+        "国家科技进步二等奖",
+        "2019 十大科学传播人物",
+        "CCF 理事/科普工委主任"
+      ],
+      "domain_scope": "大数据分析；开放知识网络计算；社交网络演化；隐私泄漏分析",
+      "evidence": [
+        {
+          "url": "http://www.ict.ac.cn/sourcedb/cn/jssrck/201011/t20101122_3025790.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0022",
+      "name": "林宙辰",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "北京大学（Peking University）",
+      "position": "智能学院副院长、博雅特聘教授",
+      "fields": [
+        "机器学习",
+        "数值优化",
+        "模式识别",
+        "计算机视觉"
+      ],
+      "representative_works": [
+        "论文 200+、专著 2；TPAMI/IJCV 编委；ZERO Lab"
+      ],
+      "awards": [
+        "IEEE/IAPR/AAIA/CSIG Fellow",
+        "2016 国家杰青"
+      ],
+      "domain_scope": "机器学习；数值优化；模式识别；计算机视觉",
+      "evidence": [
+        {
+          "url": "http://www.ai.pku.edu.cn/info/1284/1641.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0023",
+      "name": "彭宇新",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "北京大学（Peking University）王选计算机研究所",
+      "position": "二级教授、博雅特聘教授",
+      "fields": [
+        "多媒体分析",
+        "跨媒体检索",
+        "计算机视觉"
+      ],
+      "representative_works": [
+        "约 300 篇论文、46 项发明专利；TRECVID 十次第一"
+      ],
+      "awards": [
+        "IEEE/CCF/CAAI/CIE/CSIG Fellow",
+        "2019 国家杰青",
+        "中国图象图形学学会副理事长"
+      ],
+      "domain_scope": "多媒体分析；跨媒体检索；计算机视觉",
+      "evidence": [
+        {
+          "url": "https://mipl.pku.edu.cn/pengyuxin/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0024",
+      "name": "赵东岩",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "北京大学（Peking University）王选计算机研究所",
+      "position": "研究员、博导；电子出版新技术国家工程中心主任；北大 AI 研究院 NLP 研究中心主任",
+      "fields": [
+        "自然语言处理",
+        "大规模语义数据管理",
+        "知识智能服务"
+      ],
+      "representative_works": [
+        "PKUBase / gStore / 问道"
+      ],
+      "awards": [
+        "2025 CCF 会士",
+        "2006 国家科技进步二等奖（第一完成人）"
+      ],
+      "domain_scope": "自然语言处理；大规模语义数据管理；知识智能服务",
+      "evidence": [
+        {
+          "url": "https://www.icst.pku.edu.cn/zhaodongyan/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0025",
+      "name": "熊辉",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "士",
+      "team": "思源队",
+      "master_confidence": "A",
+      "institution": "香港科技大学（广州）",
+      "position": "协理副校长（知识转移）、讲座教授、AI 学域创始主任",
+      "fields": [
+        "人工智能",
+        "数据挖掘",
+        "移动计算",
+        "多模态大模型",
+        "智能城市"
+      ],
+      "representative_works": [
+        "Informer"
+      ],
+      "awards": [
+        "AAAI/AAAS/IEEE/ACM/CAAI/CCF 会士",
+        "npj AI 创刊主编",
+        "2025 ACM Fellow"
+      ],
+      "domain_scope": "人工智能；数据挖掘；移动计算；多模态大模型；智能城市",
+      "evidence": [
+        {
+          "url": "https://www.hkust-gz.edu.cn/zh/people/hui-xiong/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0026",
+      "name": "Sam Altman",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "OpenAI",
+      "position": "联合创始人兼 CEO（2019-05 起；2023-11 短暂被罢免后回归）",
+      "fields": [
+        "AGI",
+        "大模型产品化",
+        "AI 治理与安全",
+        "算力扩张"
+      ],
+      "representative_works": [
+        "ChatGPT（2022）",
+        "OpenAI 营利化转型与 1220 亿美元融资（2026-03）"
+      ],
+      "awards": [
+        "TIME 100 AI",
+        "Forbes 净资产约 18–21 亿美元（2025-12）"
+      ],
+      "domain_scope": "AGI；大模型产品化；AI 治理与安全；算力扩张",
+      "evidence": [
+        {
+          "url": "https://www.aiwiki.ai/wiki/sam_altman",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0027",
+      "name": "Dario Amodei",
+      "axis": "sci",
+      "track": "S3",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Anthropic",
+      "position": "联合创始人兼 CEO（2021-02 创立）",
+      "fields": [
+        "大模型安全",
+        "RLHF",
+        "Constitutional AI",
+        "可解释性",
+        "scaling laws"
+      ],
+      "representative_works": [
+        "Constitutional AI（2022）",
+        "Scaling Laws for Neural Language Models（2020）",
+        "Machines of Loving Grace（2024）"
+      ],
+      "awards": [
+        "RLHF 共同发明人",
+        "TIME 100 AI（2026）"
+      ],
+      "domain_scope": "大模型安全；RLHF；Constitutional AI；可解释性；scaling laws",
+      "evidence": [
+        {
+          "url": "https://www.autumn.ai/resources/anthropic/people/dario-amodei",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0028",
+      "name": "Demis Hassabis",
+      "axis": "sci",
+      "track": "S4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Google DeepMind / Isomorphic Labs / Alphabet",
+      "position": "DeepMind 董事长 + Alphabet 首席科学家（2026-08 起，此前 CEO）；Isomorphic Labs 创始人兼 CEO",
+      "fields": [
+        "通用人工智能",
+        "深度强化学习（DQN）",
+        "AI for Science（AlphaFold/AlphaGo/AlphaZero）",
+        "AI 制药"
+      ],
+      "representative_works": [
+        "AlphaFold 蛋白质结构预测",
+        "AlphaGo / AlphaZero",
+        "DQN（Nature 2015）"
+      ],
+      "awards": [
+        "2024 诺贝尔化学奖（与 Jumper、Baker）",
+        "FRS / FREng",
+        "2024 爵士"
+      ],
+      "domain_scope": "通用人工智能；深度强化学习（DQN）；AI for Science（AlphaFold/AlphaGo/AlphaZero）；AI 制药",
+      "evidence": [
+        {
+          "url": "https://www.nobelprize.org/events/nobel-prize-dialogue/london-2026/panellists/demis-hassabis/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.pas.va/content/dam/casinapioiv/pas/pdf-vari/cv_accademici/Demis-Hassabis-CV-2023.pdf",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0030",
+      "name": "唐杰",
+      "axis": "sci",
+      "track": "S4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "清华大学（Tsinghua University）",
+      "position": "计算机系教授、微众讲席教授；清华 AI 研究院基础模型研究中心主任；智源副院长",
+      "fields": [
+        "知识图谱与认知图谱",
+        "数据挖掘",
+        "社交网络",
+        "大模型"
+      ],
+      "representative_works": [
+        "AMiner 创始人",
+        "GLM-130B / ChatGLM / CogView / CogVideo / CodeGeeX 核心"
+      ],
+      "awards": [
+        "国家杰青",
+        "IEEE/ACM/AAAI Fellow",
+        "KDD Test-of-Time 奖"
+      ],
+      "domain_scope": "知识图谱与认知图谱；数据挖掘；社交网络；大模型",
+      "evidence": [
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/info/1088/4695.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0034",
+      "name": "何恺明",
+      "axis": "sci",
+      "track": "S4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "麻省理工学院（MIT EECS）/ Google DeepMind",
+      "position": "MIT EECS 终身副教授（2024-02 入职，2025-07 晋升 tenure）；Google DeepMind 杰出科学家（2025-06 起兼任）",
+      "fields": [
+        "计算机视觉",
+        "深度学习",
+        "表示学习",
+        "目标检测与分割",
+        "自监督学习"
+      ],
+      "representative_works": [
+        "ResNet（CVPR 2016，21 世纪被引最高论文之一）",
+        "Faster R-CNN / Mask R-CNN",
+        "MoCo",
+        "MAE",
+        "Dark Channel Prior 去雾"
+      ],
+      "awards": [
+        "2023 未来科学大奖数学与计算机科学奖",
+        "CVPR/NeurIPS/ICCV 时间检验奖",
+        "2025 Helmholtz Prize",
+        "2018 PAMI 青年研究者奖"
+      ],
+      "domain_scope": "计算机视觉；深度学习；表示学习；目标检测与分割；自监督学习",
+      "evidence": [
+        {
+          "url": "https://people.csail.mit.edu/kaiming/index.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.eecs.mit.edu/department-of-eecs-announces-promotions/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0035",
+      "name": "任少卿",
+      "axis": "sci",
+      "track": "S4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "中国科学技术大学 / 蔚来汽车 / Momenta",
+      "position": "中国科大讲席教授、通用人工智能研究所所长（2025-09 起）；蔚来汽车副总裁、智能驾驶研发负责人（2020-08 起）；Momenta 联合创始人（2016–2020）",
+      "fields": [
+        "下一代基础模型",
+        "世界模型",
+        "具身智能",
+        "自动驾驶",
+        "AI for Science",
+        "计算机视觉"
+      ],
+      "representative_works": [
+        "Faster R-CNN",
+        "ResNet 核心作者",
+        "自动驾驶与物理 AI 基础模型方向"
+      ],
+      "awards": [
+        "2025 吴文俊人工智能科技进步一等奖",
+        "2023 未来科学大奖",
+        "2016 CVPR 最佳论文"
+      ],
+      "domain_scope": "下一代基础模型；世界模型；具身智能；自动驾驶；AI for Science；计算机视觉",
+      "evidence": [
+        {
+          "url": "https://faculty.ustc.edu.cn/sqren/zh_CN/index.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://shaoqingren.com/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0036",
+      "name": "孙剑",
+      "axis": "sci",
+      "track": "S4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "旷视科技（Megvii）/ 西安交通大学",
+      "position": "旷视科技首席科学家、旷视研究院院长（2016-07 起）；西安交大人工智能学院首任院长（2019-01 起）；此前微软亚洲研究院首席研究员（2003–2016）",
+      "fields": [
+        "计算机视觉",
+        "计算摄影学",
+        "人脸识别",
+        "深度学习图像理解"
+      ],
+      "representative_works": [
+        "ShuffleNet",
+        "MegEngine 天元",
+        "Brain++",
+        "ResNet / Faster R-CNN 核心作者",
+        "Dark Channel Prior 去雾（CVPR 2009/2016 双最佳论文）"
+      ],
+      "awards": [
+        "2010 MIT TR35",
+        "2020 AI2000 计算机视觉全球第二"
+      ],
+      "domain_scope": "计算机视觉；计算摄影学；人脸识别；深度学习图像理解",
+      "evidence": [
+        {
+          "url": "https://www.aiar.xjtu.edu.cn/info/1004/1551.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_18564191",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0037",
+      "name": "吴枫",
+      "axis": "sci",
+      "track": "S5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "中国科学技术大学（USTC）",
+      "position": "信息科学技术学院教授、博导；校党委常委、副校长；2025 当选中国工程院院士；IEEE Fellow（2013）",
+      "fields": [
+        "人工智能",
+        "视频编码与通信",
+        "多媒体内容分析",
+        "多媒体网络",
+        "计算机视觉"
+      ],
+      "representative_works": [
+        "15 项技术提案被 MPEG-4/H.264/H.265 采纳",
+        "曾任中国 AVS 视频编码组组长（2002–2004）",
+        "授权美国发明专利 77 项"
+      ],
+      "awards": [
+        "国家技术发明二等奖 2 项",
+        "国家自然科学二等奖 1 项",
+        "2020 何梁何利科技进步奖",
+        "IEEE CAS Mac Van Valkenburg 奖"
+      ],
+      "domain_scope": "人工智能；视频编码与通信；多媒体内容分析；多媒体网络；计算机视觉",
+      "evidence": [
+        {
+          "url": "https://faculty.ustc.edu.cn/wufeng1/zh_CN/index.htm",
+          "grade": "A"
+        },
+        {
+          "url": "http://news.ustc.edu.cn/info/1001/93281.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0038",
+      "name": "李树涛",
+      "axis": "sci",
+      "track": "S5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "湖南大学（Hunan University）",
+      "position": "人工智能与机器人学院教授、博导；校党委常委、副校长；机器人视觉感知与控制技术国家工程研究中心机器人感知技术平台首席科学家；2025 当选中国科学院院士；IEEE Fellow（2019）",
+      "fields": [
+        "图像信息融合",
+        "遥感图像处理",
+        "高分辨率高光谱成像",
+        "模式识别",
+        "智能融合感知",
+        "机器人视觉"
+      ],
+      "representative_works": [
+        "时间—空间—光谱耦合成像机理",
+        "机器人视觉感知与多源图像融合方向"
+      ],
+      "awards": [
+        "国家自然科学二等奖 2 项（均排第1）",
+        "国家科技进步二等奖 2 项",
+        "2023 IEEE GRSS 教育奖",
+        "吴文俊人工智能杰出贡献奖"
+      ],
+      "domain_scope": "图像信息融合；遥感图像处理；高分辨率高光谱成像；模式识别；智能融合感知；机器人视觉",
+      "evidence": [
+        {
+          "url": "https://robotics.hnu.edu.cn/info/1035/3212.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://eeit.hnu.edu.cn/info/2008/10843.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0041",
+      "name": "梁孟松",
+      "axis": "sci",
+      "track": "S5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "中芯国际（SMIC）/ IEEE",
+      "position": "中芯国际联合首席执行官兼执行董事（2017-10 起，与赵海军并列 Co-CEO）；IEEE Fellow",
+      "fields": [
+        "半导体",
+        "集成电路先进逻辑制程",
+        "存储工艺技术研发"
+      ],
+      "representative_works": [
+        "28nm→14nm 量产推进",
+        "主导 7nm 工艺开发完成，5nm/3nm 技术展开待 EUV",
+        "逾 450 项半导体专利、技术论文 350 余篇"
+      ],
+      "awards": [
+        "IEEE Fellow"
+      ],
+      "domain_scope": "半导体；集成电路先进逻辑制程；存储工艺技术研发",
+      "evidence": [
+        {
+          "url": "https://www.smics.com/tc/site/about_team",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.smics.com/site/news_read/2757",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0045",
+      "name": "周伯文",
+      "axis": "sci",
+      "track": "S5",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "清华大学 / 上海人工智能实验室 / 衔远科技",
+      "position": "清华电子工程系长聘教授、惠妍讲席教授；上海人工智能实验室主任、首席科学家；衔远科技创始人（2021-12）；IEEE/CAAI Fellow",
+      "fields": [
+        "通用人工智能",
+        "大语言模型",
+        "深度学习",
+        "自然语言处理",
+        "AI 安全",
+        "AI 对齐",
+        "AI for Science"
+      ],
+      "representative_works": [
+        "Structured Self-Attentive Sentence Embedding（ICLR 2017，Transformer 多头注意力思想源头之一）",
+        "SummaRuNNer / Seq2Seq 摘要模型",
+        "Intern-S 系列科学多模态模型",
+        "SAGE 通用专长协同架构"
+      ],
+      "awards": [
+        "2020 吴文俊人工智能杰出贡献奖",
+        "《时代》2026 全球 AI 百大人物（Thinkers 类）"
+      ],
+      "domain_scope": "通用人工智能；大语言模型；深度学习；自然语言处理；AI 安全；AI 对齐；AI for Science",
+      "evidence": [
+        {
+          "url": "https://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm",
+          "grade": "A"
+        },
+        {
+          "url": "http://aiig.tsinghua.edu.cn/info/1467/1591.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0046",
+      "name": "文继荣",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "中国人民大学（Renmin University of China）",
+      "position": "高瓴人工智能学院执行院长、长聘教授；“大模型与智慧治理”北京市重点实验室主任",
+      "fields": [
+        "信息检索",
+        "数据挖掘",
+        "机器学习",
+        "大规模神经网络",
+        "智慧治理"
+      ],
+      "representative_works": [
+        "玉兰系列大模型",
+        "《大语言模型》",
+        "WebThinker / DeepAgent",
+        "LLaDA"
+      ],
+      "awards": [
+        "2019 智源首席科学家",
+        "SIGIR 2026 Keynote"
+      ],
+      "domain_scope": "信息检索；数据挖掘；机器学习；大规模神经网络；智慧治理",
+      "evidence": [
+        {
+          "url": "http://ai.ruc.edu.cn/szdw/zrjs/wjr/index.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0047",
+      "name": "李彦宏",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "百度（Baidu）",
+      "position": "创始人、董事长兼 CEO",
+      "fields": [
+        "搜索引擎",
+        "超链分析",
+        "AI 平台与自动驾驶"
+      ],
+      "representative_works": [
+        "超链分析（1996，美国专利，早于 PageRank）"
+      ],
+      "awards": [
+        "TIME 亚洲封面（2018）",
+        "首届 TIME100 AI（2023）"
+      ],
+      "domain_scope": "搜索引擎；超链分析；AI 平台与自动驾驶",
+      "evidence": [
+        {
+          "url": "https://www.alibabagroup.com/zh-HK/about-alibaba-leadership-1637927598568767488",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0048",
+      "name": "吴泳铭",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "阿里巴巴集团（Alibaba Group）",
+      "position": "董事兼 CEO（2023-09 起）；合伙人、创始人之一",
+      "fields": [
+        "云计算",
+        "电商技术体系",
+        "搜索广告",
+        "AI 全栈（平头哥/千问/AI 云）"
+      ],
+      "representative_works": [
+        "支付宝 CTO → 阿里妈妈 → 淘宝 CTO → 元璟资本（2015）"
+      ],
+      "awards": [
+        "TIME100 AI（2026）"
+      ],
+      "domain_scope": "云计算；电商技术体系；搜索广告；AI 全栈（平头哥/千问/AI 云）",
+      "evidence": [
+        {
+          "url": "https://www.alibabagroup.com/zh-HK/about-alibaba-leadership-1637927598568767488",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0049",
+      "name": "梁汝波",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "字节跳动（ByteDance）",
+      "position": "联合创始人、董事长兼 CEO（2021-11 起）",
+      "fields": [
+        "产品研发",
+        "效率工程（飞书）",
+        "组织与人力资源"
+      ],
+      "representative_works": [
+        "九九房（2009）→ 字节跳动（2012）"
+      ],
+      "awards": [
+        "TIME AI 百人（2024-09）"
+      ],
+      "domain_scope": "产品研发；效率工程（飞书）；组织与人力资源",
+      "evidence": [
+        {
+          "url": "https://www.bytedance.com/about",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0050",
+      "name": "肖弘",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "蝴蝶效应（Butterfly Effect）",
+      "position": "创始人；Manus / Monica 创始人；Meta 收购后任副总裁",
+      "fields": [
+        "通用 AI Agent 产品化",
+        "智能体工作流",
+        "消费级 AI 产品"
+      ],
+      "representative_works": [
+        "Manus",
+        "Monica"
+      ],
+      "awards": [
+        "TIME AI100（2026）"
+      ],
+      "domain_scope": "通用 AI Agent 产品化；智能体工作流；消费级 AI 产品",
+      "evidence": [
+        {
+          "url": "https://sse.hust.edu.cn/info/1096/4487.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0051",
+      "name": "张鹏",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "B",
+      "institution": "智谱（北京智谱华章 / Z.ai）",
+      "position": "CEO、联合创始人（2019）",
+      "fields": [
+        "知识图谱",
+        "大规模预训练模型",
+        "智能问答",
+        "辅助决策"
+      ],
+      "representative_works": [
+        "GLM 系列",
+        "AMiner",
+        "XLORE"
+      ],
+      "awards": [
+        "北京市政协委员",
+        "2026-08 TIME 全球 AI 百人"
+      ],
+      "domain_scope": "知识图谱；大规模预训练模型；智能问答；辅助决策",
+      "evidence": [
+        {
+          "url": "https://www.zhipuai.cn/zh/about",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0052",
+      "name": "李柯",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "比亚迪集团（BYD）",
+      "position": "执行副总裁；美洲/欧洲/中东非洲总裁（主管国际业务）；比亚迪电子执行董事兼行政总裁（2007-06 起）",
+      "fields": [
+        "国际业务",
+        "汽车电子",
+        "海外市场运营"
+      ],
+      "representative_works": [
+        "2025 海外销量破 100 万辆（+145%）；英国 5.1 万辆"
+      ],
+      "awards": [
+        "2026 财富中国最具影响力商界女性"
+      ],
+      "domain_scope": "国际业务；汽车电子；海外市场运营",
+      "evidence": [
+        {
+          "url": "https://www.fortunechina.com/detail/people/mpw/2026/8/like.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0053",
+      "name": "姜大昕",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "B",
+      "institution": "阶跃星辰（StepFun）",
+      "position": "创始人兼 CEO（2023-04-06 创立）；原微软全球副总裁、STCA 副院长兼首席科学家",
+      "fields": [
+        "自然语言处理",
+        "数据挖掘",
+        "机器学习",
+        "多模态",
+        "世界模型"
+      ],
+      "representative_works": [
+        "Step-1 / Step-1V / Step-2"
+      ],
+      "awards": [
+        "2025 IEEE Fellow",
+        "B+ 轮 50 亿+"
+      ],
+      "domain_scope": "自然语言处理；数据挖掘；机器学习；多模态；世界模型",
+      "evidence": [
+        {
+          "url": "https://m.huxiu.com/article/4908693.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0054",
+      "name": "Kevin Kelly",
+      "axis": "sci",
+      "track": "S6",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "B",
+      "institution": "《连线》Wired",
+      "position": "联合创始人、首任执行主编（1992-09 起），现任 Senior Maverick",
+      "fields": [
+        "科技文化",
+        "网络生态学",
+        "去中心化系统",
+        "技术演化"
+      ],
+      "representative_works": [
+        "《Out of Control》（1994）",
+        "《新经济新规则》",
+        "《技术元素》",
+        "《必然》",
+        "《Excellent Advice for Living》"
+      ],
+      "awards": [
+        "Wired 两获国家杂志综合优秀奖（1994/1997）"
+      ],
+      "domain_scope": "科技文化；网络生态学；去中心化系统；技术演化",
+      "evidence": [
+        {
+          "url": "https://kk.org/biography",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0055",
+      "name": "邓泰华",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "智元机器人（AgiBot）",
+      "position": "董事长兼 CEO、法人（2023 与彭志辉联合创立）；原华为 20 余年副总裁（无线/计算产品线总裁）",
+      "fields": [
+        "具身智能产业经营",
+        "无线通信",
+        "计算产品线（鲲鹏+昇腾生态）",
+        "上市操盘"
+      ],
+      "representative_works": [
+        "鲲鹏 + 昇腾生态建设",
+        "智元机器人商业化与量产"
+      ],
+      "awards": [],
+      "domain_scope": "具身智能产业经营；无线通信；计算产品线（鲲鹏+昇腾生态）；上市操盘",
+      "evidence": [
+        {
+          "url": "http://www.cnstock.com/commonDetail/754600",
+          "grade": "A"
+        },
+        {
+          "url": "https://alumni.uestc.edu.cn/xyzh/info/1011/3618.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0056",
+      "name": "李飞飞",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "斯坦福大学（Stanford University）",
+      "position": "计算机系首任 Sequoia 教授；Stanford HAI 联席主任；原 SAIL 主任（2013–2018）；原 Google 副总裁（2017–2018）",
+      "fields": [
+        "计算机视觉",
+        "ImageNet",
+        "空间智能",
+        "具身智能"
+      ],
+      "representative_works": [
+        "ImageNet 与 ImageNet Challenge（约 1500 万图/2.2 万类）",
+        "World Labs：Marble / Atlas"
+      ],
+      "awards": [
+        "美国国家工程院/医学院院士",
+        "美国艺术与科学院院士"
+      ],
+      "domain_scope": "计算机视觉；ImageNet；空间智能；具身智能",
+      "evidence": [
+        {
+          "url": "https://vision.stanford.edu/feifeili/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0057",
+      "name": "王兴兴",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "宇树科技（Unitree）",
+      "position": "创始人兼 CEO",
+      "fields": [
+        "四足机器人",
+        "人形机器人",
+        "电机/减速器/控制器自研",
+        "低成本机器人"
+      ],
+      "representative_works": [
+        "Laikago / Aliengo / A1 / Go1 / B2 / H1 / H2 / G1",
+        "2026-08 科创板 688836 上市"
+      ],
+      "awards": [
+        "全球四足市占率超 60%",
+        "专利 100+"
+      ],
+      "domain_scope": "四足机器人；人形机器人；电机/减速器/控制器自研；低成本机器人",
+      "evidence": [
+        {
+          "url": "https://www.unitree.com/cn/about/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0058",
+      "name": "彭志辉",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "智元机器人（AgiBot）",
+      "position": "联合创始人、总裁兼 CTO；董事",
+      "fields": [
+        "具身智能",
+        "机器人整机与量产",
+        "通用具身基座模型"
+      ],
+      "representative_works": [
+        "GO-1 通用具身基座模型",
+        "AgiBot World（100 万条轨迹/217 任务）",
+        "远征 A1"
+      ],
+      "awards": [
+        "华为“天才少年”（2020）",
+        "2025-04 向习近平总书记汇报具身智能"
+      ],
+      "domain_scope": "具身智能；机器人整机与量产；通用具身基座模型",
+      "evidence": [
+        {
+          "url": "https://www.agibot.com.cn/article/315/detail/216.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0059",
+      "name": "苏昊",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "B",
+      "institution": "复旦大学（Fudan University）",
+      "position": "浩清特聘教授；通用物理智能研究院院长；原 UCSD 终身副教授",
+      "fields": [
+        "具身智能",
+        "3D 视觉",
+        "世界模型",
+        "机器人操作"
+      ],
+      "representative_works": [
+        "ImageNet / ShapeNet / PointNet / SAPIEN / ManiSkill / TD-MPC 核心作者"
+      ],
+      "awards": [],
+      "domain_scope": "具身智能；3D 视觉；世界模型；机器人操作",
+      "evidence": [
+        {
+          "url": "https://www.haosu.ai/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0060",
+      "name": "王仲远",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "北京智源人工智能研究院（BAAI）",
+      "position": "院长（2024-02 起）",
+      "fields": [
+        "自然语言处理",
+        "知识图谱",
+        "多模态",
+        "世界模型",
+        "具身智能"
+      ],
+      "representative_works": [
+        "悟界系列（Emu3 / 见微 Brainμ / RoboOS 2.0 / RoboBrain 2.0 / OpenComplex2）"
+      ],
+      "awards": [
+        "2018 MIT TR35 远见者",
+        "ICDE 2015 最佳论文"
+      ],
+      "domain_scope": "自然语言处理；知识图谱；多模态；世界模型；具身智能",
+      "evidence": [
+        {
+          "url": "https://hub.baai.ac.cn/view/55237",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0061",
+      "name": "鄂维南",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "北京大学（Peking University）",
+      "position": "数学科学学院讲席教授；国际机器学习研究中心主任；北京科学智能研究院（AI for Science Institute）院长",
+      "fields": [
+        "机器学习",
+        "计算数学",
+        "应用数学",
+        "AI for Science"
+      ],
+      "representative_works": [
+        "国际上最早提出并系统推进 AI for Science"
+      ],
+      "awards": [
+        "2011 中国科学院院士",
+        "2020 ACM Gordon Bell 奖",
+        "2025 何梁何利科学与技术进步奖"
+      ],
+      "domain_scope": "机器学习；计算数学；应用数学；AI for Science",
+      "evidence": [
+        {
+          "url": "https://bda.pku.edu.cn/info/1003/3514.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0062",
+      "name": "汤超",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "北京大学（Peking University）",
+      "position": "讲席教授；前沿交叉学科研究院院长；定量生物学中心主任；国家自然科学基金委交叉科学部首任主任",
+      "fields": [
+        "统计物理",
+        "复杂系统",
+        "物理生物学",
+        "系统生物学"
+      ],
+      "representative_works": [
+        "自组织临界性",
+        "蛋白质折叠可设计性原理",
+        "生物网络普适性原理"
+      ],
+      "awards": [
+        "2019 中国科学院院士",
+        "1997 APS Fellow"
+      ],
+      "domain_scope": "统计物理；复杂系统；物理生物学；系统生物学",
+      "evidence": [
+        {
+          "url": "https://faculty.pku.edu.cn/tangchao/zh_CN/index.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0063",
+      "name": "Arieh Warshel",
+      "axis": "sci",
+      "track": "S7",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "南加州大学（USC）",
+      "position": "Dornsife 化学与生物化学杰出教授（Dana and David Dornsife 讲席）",
+      "fields": [
+        "计算酶学",
+        "QM/MM",
+        "分子动力学",
+        "分子马达仿真",
+        "离子通道仿真"
+      ],
+      "representative_works": [
+        "《Computer Modeling of Chemical Reactions in Enzymes and Solutions》（1991）"
+      ],
+      "awards": [
+        "2013 诺贝尔化学奖",
+        "美国科学院院士"
+      ],
+      "domain_scope": "计算酶学；QM/MM；分子动力学；分子马达仿真；离子通道仿真",
+      "evidence": [
+        {
+          "url": "https://dornsife.usc.edu/news/stories/arieh-warshel-wins-nobel-prize/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0064",
+      "name": "Omar M. Yaghi",
+      "axis": "sci",
+      "track": "S8",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "加州大学伯克利分校（UC Berkeley）/ LBNL",
+      "position": "化学系 James and Neeltje Tretter 讲席教授；Berkeley Global Science Institute 创始主任",
+      "fields": [
+        "网架化学（Reticular Chemistry）",
+        "MOF",
+        "COF",
+        "ZIF",
+        "多孔材料"
+      ],
+      "representative_works": [
+        "MOF（1995 起）、COF、ZIF 三大材料族",
+        "MOF 比表面积最高约 4000 m²/g"
+      ],
+      "awards": [
+        "2025 诺贝尔化学奖",
+        "1998 ACS 固态化学奖"
+      ],
+      "domain_scope": "网架化学（Reticular Chemistry）；MOF；COF；ZIF；多孔材料",
+      "evidence": [
+        {
+          "url": "https://yaghi.berkeley.edu/bio.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0065",
+      "name": "Giorgio Parisi",
+      "axis": "sci",
+      "track": "S8",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "罗马 Sapienza 大学",
+      "position": "物理学教授",
+      "fields": [
+        "统计物理",
+        "复杂系统",
+        "自旋玻璃",
+        "副本对称破缺（RSB）",
+        "随机共振"
+      ],
+      "representative_works": [
+        "副本对称破缺（1979–1983）",
+        "Altarelli-Parisi 方程",
+        "APE 超算"
+      ],
+      "awards": [
+        "2021 诺贝尔物理学奖"
+      ],
+      "domain_scope": "统计物理；复杂系统；自旋玻璃；副本对称破缺（RSB）；随机共振",
+      "evidence": [
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/2021/popular-information/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0066",
+      "name": "Thomas Sargent",
+      "axis": "sci",
+      "track": "S8",
+      "bucket": "科",
+      "team": "格物队",
+      "master_confidence": "A",
+      "institution": "纽约大学（NYU）",
+      "position": "文理学院与 Stern 商学院 William R. Berkley 经济学与商业讲席教授；斯坦福 Hoover 高级研究员",
+      "fields": [
+        "理性预期宏观经济学",
+        "货币经济学",
+        "时间序列经济学",
+        "结构性宏观计量"
+      ],
+      "representative_works": [
+        "结构性宏观计量分析永久性政策变化"
+      ],
+      "awards": [
+        "2011 诺贝尔经济学奖（与 Sims）"
+      ],
+      "domain_scope": "理性预期宏观经济学；货币经济学；时间序列经济学；结构性宏观计量",
+      "evidence": [
+        {
+          "url": "https://www.nyu.edu/about/news-publications/news/2011/october/nyus-sargent-wins-2011-nobel-prize-in-economics.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0029",
+      "name": "Jeff Dean",
+      "axis": "sci+eng",
+      "track": "S4;E1;E-cross",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Discovery Loop（2026-08 共创；Alphabet 为创始投资人）",
+      "position": "Google Senior Fellow 兼 SVP of Google Research（1999 加入，2026-08 离任）→ Discovery Loop 联合创始人",
+      "fields": [
+        "大规模机器学习",
+        "深度学习系统",
+        "分布式系统",
+        "语音识别/计算机视觉/语言理解"
+      ],
+      "representative_works": [
+        "MapReduce",
+        "BigTable",
+        "Spanner",
+        "protocol buffers",
+        "TensorFlow"
+      ],
+      "awards": [
+        "美国工程院院士",
+        "美国艺术与科学院院士",
+        "ACM Fellow",
+        "AAAS Fellow",
+        "ACM Prize in Computing"
+      ],
+      "domain_scope": "大规模机器学习；深度学习系统；分布式系统；语音识别/计算机视觉/语言理解",
+      "evidence": [
+        {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3308558.3313785",
+          "grade": "A"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/decade-deep-learning-and-whats-next/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0031",
+      "name": "杨植麟",
+      "axis": "sci+eng",
+      "track": "S4;E4;E-cross",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "月之暗面（Moonshot AI）",
+      "position": "创始人兼 CEO（2023-04 创办）",
+      "fields": [
+        "大规模预训练",
+        "自然语言处理",
+        "少样本/零样本学习",
+        "生成模型",
+        "序列模型",
+        "多模态学习"
+      ],
+      "representative_works": [
+        "Transformer-XL（第一作者）",
+        "XLNet（第一作者，置换语言建模超越 BERT）",
+        "Kimi K3（2026 主导发布）"
+      ],
+      "awards": [
+        "2019 ACL 最年轻领域主席之一",
+        "2026 全球 AI 最具影响力 100 人",
+        "《财富》中国 40 位 40 岁以下商界精英"
+      ],
+      "domain_scope": "大规模预训练；自然语言处理；少样本/零样本学习；生成模型；序列模型；多模态学习",
+      "evidence": [
+        {
+          "url": "https://www.artofthestart.com/bio/yang-zhilin/",
+          "grade": "B"
+        },
+        {
+          "url": "https://m.baike.com/wiki/%E6%9D%A8%E6%A4%8D%E9%BA%9F/23491630",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0032",
+      "name": "梁文锋",
+      "axis": "sci+eng",
+      "track": "S4;E4;E-cross",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "深度求索（DeepSeek）/ 幻方量化（High-Flyer）",
+      "position": "DeepSeek 创始人（2023-07，由幻方孵化）；幻方量化联合创始人（2015）",
+      "fields": [
+        "深度学习",
+        "大语言模型",
+        "高性能计算",
+        "全自动量化交易",
+        "高效低成本大模型"
+      ],
+      "representative_works": [
+        "DeepSeek V2 / V3 / R1（极低成本全面开源，R1 训练成本约 29.4 万美元）"
+      ],
+      "awards": [],
+      "domain_scope": "深度学习；大语言模型；高性能计算；全自动量化交易；高效低成本大模型",
+      "evidence": [
+        {
+          "url": "https://www.aminer.cn/profile/wenfeng-liang/666283a4b0e5ce1ea651ed97",
+          "grade": "B"
+        },
+        {
+          "url": "http://www.chinanews.com.cn/cj/2025/01-28/10361089.shtml",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0033",
+      "name": "姚顺雨",
+      "axis": "sci+eng",
+      "track": "S4;E4;E-cross",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "OpenAI / 腾讯",
+      "position": "OpenAI 研究员（2024-08 起）；腾讯 CEO/总裁办公室首席 AI 科学家 + AI Infra/大语言模型负责人（2025-12 起）",
+      "fields": [
+        "语言智能体/Agent",
+        "数字自动化",
+        "自然语言处理",
+        "强化学习"
+      ],
+      "representative_works": [
+        "ReAct（ICLR 2023 Oral，推理—行动协同范式）",
+        "Tree of Thoughts（NeurIPS 2023 Oral）",
+        "Reflexion",
+        "SWE-agent",
+        "CoALA",
+        "WebShop",
+        "InterCode",
+        "CUA",
+        "Deep Research"
+      ],
+      "awards": [
+        "ReAct / ToT 合计引用 >4000",
+        "个人总引 >15000"
+      ],
+      "domain_scope": "语言智能体/Agent；数字自动化；自然语言处理；强化学习",
+      "evidence": [
+        {
+          "url": "https://ysymyth.github.io/",
+          "grade": "A"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2305.10601",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0039",
+      "name": "黄仁勋",
+      "axis": "sci+eng",
+      "track": "S5;E3;E-cross",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "英伟达（NVIDIA）",
+      "position": "创始人、总裁兼 CEO（1993 创办），董事会成员",
+      "fields": [
+        "加速计算",
+        "GPU 体系与 CUDA 生态",
+        "计算机图形学",
+        "人工智能算力平台"
+      ],
+      "representative_works": [
+        "1999 全球首款 GPU",
+        "CUDA 并行计算平台与编程模型（2006）"
+      ],
+      "awards": [
+        "美国国家工程院院士",
+        "2026 总统科技顾问委员会（PCAST）成员",
+        "SIA Robert N. Noyce 奖",
+        "IEEE Founder's Medal",
+        "伊丽莎白女王工程奖"
+      ],
+      "domain_scope": "加速计算；GPU 体系与 CUDA 生态；计算机图形学；人工智能算力平台",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/bios/jensen-huang",
+          "grade": "A"
+        },
+        {
+          "url": "https://database.caixin.com/2026-11-10/102502939.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0040",
+      "name": "何庭波",
+      "axis": "sci+eng",
+      "track": "S5;E3;E-cross",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "华为（Huawei）",
+      "position": "董事、华为科学家委员会主任、ITMT 主任、半导体业务部总裁；历任海思总裁、2012 实验室总裁",
+      "fields": [
+        "半导体物理与器件",
+        "通信工程",
+        "芯片架构与研发",
+        "芯片供应链"
+      ],
+      "representative_works": [
+        "海思麒麟系列芯片体系",
+        "2026 提出半导体“韬（τ）定律”演进路径"
+      ],
+      "awards": [
+        "入选《时代》2026 全球 AI 领域最具影响力 100 人",
+        "福布斯中国科技女性榜（2019）",
+        "2020 中国最杰出商界女性第 6 位"
+      ],
+      "domain_scope": "半导体物理与器件；通信工程；芯片架构与研发；芯片供应链",
+      "evidence": [
+        {
+          "url": "https://www.huawei.com/cn/executives/board-of-directors/he-tingbo/",
+          "grade": "A"
+        },
+        {
+          "url": "https://36kr.com/p/3825779103290243",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0042",
+      "name": "陈天石",
+      "axis": "sci+eng",
+      "track": "S5;E3;E-cross",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "中科寒武纪科技股份有限公司 / 中科院计算技术研究所",
+      "position": "寒武纪董事长、总经理（CEO，2016-03 创立）；中科院计算所研究员、博导",
+      "fields": [
+        "计算机体系结构",
+        "计算智能",
+        "人工智能芯片",
+        "深度学习处理器架构"
+      ],
+      "representative_works": [
+        "国际首个深度学习处理器架构 DianNao（ASPLOS 2014 最佳论文）",
+        "DaDianNao（MICRO 2014 最佳论文）",
+        "世界首款深度学习专用处理器原型芯片（2015 流片）",
+        "寒武纪云边端系列智能芯片"
+      ],
+      "awards": [
+        "2014 ASPLOS / MICRO 最佳论文奖",
+        "国家自然科学二等奖（2020 年度）",
+        "中国科学院杰出科技成就奖",
+        "2019 中国科学年度新闻人物"
+      ],
+      "domain_scope": "计算机体系结构；计算智能；人工智能芯片；深度学习处理器架构",
+      "evidence": [
+        {
+          "url": "http://www.chinanews.com/m/cj/2025/09-01/10474869.shtml",
+          "grade": "B"
+        },
+        {
+          "url": "https://m.baike.com/wiki/%E9%99%88%E5%A4%A9%E7%9F%B3/19601506",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0043",
+      "name": "周靖人",
+      "axis": "sci+eng",
+      "track": "S5;E4;E-cross",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "阿里巴巴集团 / 阿里云 / 达摩院",
+      "position": "集团首席科学家（2026-06 起，筹建 AI 未来研究院）；阿里云 CTO、通义实验室负责人；达摩院副院长；阿里巴巴合伙人（2025-12）",
+      "fields": [
+        "分布式系统",
+        "大数据计算平台",
+        "搜索推荐广告",
+        "云计算",
+        "大语言模型（通义千问 Qwen）",
+        "多模态建模"
+      ],
+      "representative_works": [
+        "SCOPE 并行数据处理（微软）",
+        "Apollo 云规模调度（微软）",
+        "Qwen 系列大模型（Qwen2-VL / Qwen3）",
+        "Wan 视频生成"
+      ],
+      "awards": [
+        "2025 央广总台“年度 AI 人物”",
+        "IEEE Fellow",
+        "ACM Fellow",
+        "2025 中国十大 AI 风云人物"
+      ],
+      "domain_scope": "分布式系统；大数据计算平台；搜索推荐广告；云计算；大语言模型（通义千问 Qwen）；多模态建模",
+      "evidence": [
+        {
+          "url": "http://tech.cnr.cn/mxhrdt/20250728/t20250728_527287176.shtml",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.alphaxiv.org/zh/@jingren-zhou",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0044",
+      "name": "闫俊杰",
+      "axis": "sci+eng",
+      "track": "S5;E4;E-cross",
+      "bucket": "商",
+      "team": "通衢队",
+      "master_confidence": "A",
+      "institution": "MiniMax（稀宇科技）",
+      "position": "创始人、董事会主席、CEO 兼 CTO（2022 初创立，2026-01 港交所上市）；此前商汤副总裁、研究院副院长",
+      "fields": [
+        "模式识别",
+        "计算机视觉",
+        "自然语言处理",
+        "多模态大模型",
+        "通用人工智能"
+      ],
+      "representative_works": [
+        "MiniMax 系列多模态大模型（文本/语音/视频）",
+        "星野等 C 端产品"
+      ],
+      "awards": [
+        "2020 广东省技术发明奖一等奖",
+        "2019 吴文俊人工智能自然科学奖",
+        "2019 吴文俊人工智能科技进步奖",
+        "2025 上海市正高级职称"
+      ],
+      "domain_scope": "模式识别；计算机视觉；自然语言处理；多模态大模型；通用人工智能",
+      "evidence": [
+        {
+          "url": "https://ir.minimaxi.com/corporate-information/management",
+          "grade": "A"
+        },
+        {
+          "url": "https://paper.people.com.cn/zgjjzk/pc/content/202607/01/content_30170357.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0067",
+      "name": "Sanjay Ghemawat",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Google（2026-08 共创 Discovery Loop）",
+      "position": "Google Senior Fellow，Systems Infrastructure Group（1999 年末加入；2026-08 离职共创 Discovery Loop，Alphabet 为创始投资人）",
+      "fields": [
+        "分布式系统",
+        "存储系统",
+        "大规模数据处理",
+        "系统基础设施"
+      ],
+      "representative_works": [
+        "GFS（2003）",
+        "MapReduce（2004）",
+        "Bigtable（2006）",
+        "Spanner（2012）"
+      ],
+      "awards": [
+        "美国工程院院士（2009）",
+        "ACM Fellow（2020）",
+        "2012 ACM Prize in Computing（与 Jeff Dean 共同）"
+      ],
+      "domain_scope": "分布式系统；存储系统；大规模数据处理；系统基础设施",
+      "evidence": [
+        {
+          "url": "https://awards.acm.org/award_winners/ghemawat_1482280",
+          "grade": "A"
+        },
+        {
+          "url": "https://officechai.com/ai/jeff-dean-sanjay-ghemawat-oriol-vinyals-quoc-le-leave-google-for-new-startup-here-are-their-contributions-to-google/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0068",
+      "name": "Oriol Vinyals",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Google DeepMind（2026-08 共创 Discovery Loop）",
+      "position": "Google DeepMind 研究副总裁（VP of Research）、Gemini 技术共同负责人（与 Jeff Dean、Noam Shazeer 并列）；2026-08 离职共创 Discovery Loop",
+      "fields": [
+        "深度学习",
+        "强化学习",
+        "序列建模",
+        "大语言模型"
+      ],
+      "representative_works": [
+        "seq2seq（2014，与 Sutskever、Le 共同）",
+        "Pointer Networks",
+        "知识蒸馏",
+        "AlphaStar（Nature 2019 封面）",
+        "AlphaCode",
+        "AlphaFold 贡献者",
+        "早期 TensorFlow"
+      ],
+      "awards": [
+        "AlphaStar/AlphaGo 系列核心成果",
+        "Nature 封面论文（2019）"
+      ],
+      "domain_scope": "深度学习；强化学习；序列建模；大语言模型",
+      "evidence": [
+        {
+          "url": "https://officechai.com/ai/jeff-dean-sanjay-ghemawat-oriol-vinyals-quoc-le-leave-google-for-new-startup-here-are-their-contributions-to-google/",
+          "grade": "A"
+        },
+        {
+          "url": "https://36kr.com/p/3927467903105417",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0069",
+      "name": "Quoc Le",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Google DeepMind / Google Brain（2026-08 共创 Discovery Loop）",
+      "position": "Google Fellow @ Google DeepMind；Google Brain 创始成员（2011，与 Andrew Ng、Jeff Dean、Greg Corrado）；2026-08 离职共创 Discovery Loop",
+      "fields": [
+        "机器学习",
+        "大规模无监督学习",
+        "seq2seq",
+        "AutoML/神经架构搜索",
+        "机器翻译"
+      ],
+      "representative_works": [
+        "seq2seq（2014）",
+        "doc2vec（2014，与 Mikolov）",
+        "Google Neural Machine Translation 关键贡献",
+        "AutoML 项目（2017 发起并领导）"
+      ],
+      "awards": [
+        "Google Brain 创始成员",
+        "AutoML 项目发起人",
+        "16,000 CPU 核深度学习突破"
+      ],
+      "domain_scope": "机器学习；大规模无监督学习；seq2seq；AutoML/神经架构搜索；机器翻译",
+      "evidence": [
+        {
+          "url": "https://36kr.com/p/3927467903105417",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0070",
+      "name": "Martin Abadi",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Google（2014-11 起）；UC Santa Cruz",
+      "position": "Google 研究员；UC Santa Cruz 荣休教授（Emeritus）",
+      "fields": [
+        "算法与理论",
+        "机器智能",
+        "反滥用（Anti-abuse）",
+        "系统安全"
+      ],
+      "representative_works": [
+        "TensorFlow 论文（OSDI 16）第一作者",
+        "Naiad / timely dataflow",
+        "对抗神经密码学（Adversarial Neural Cryptography）"
+      ],
+      "awards": [
+        "TensorFlow 核心作者",
+        "UC Santa Cruz 荣休教授"
+      ],
+      "domain_scope": "算法与理论；机器智能；反滥用（Anti-abuse）；系统安全",
+      "evidence": [
+        {
+          "url": "https://shturl.cc/a637ed240e0d96b18cb13f5c76515181",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0071",
+      "name": "Matei Zaharia",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "UC Berkeley / Databricks",
+      "position": "UC Berkeley EECS 副教授（Sky Lab）；Databricks 联合创始人兼 CTO；2013 UC Berkeley CS 博士",
+      "fields": [
+        "大规模计算机系统",
+        "数据库",
+        "AI 系统",
+        "信息检索"
+      ],
+      "representative_works": [
+        "Apache Spark（2009 发起）",
+        "Apache Mesos",
+        "Spark Streaming",
+        "MLflow",
+        "Delta Lake",
+        "Dolly",
+        "ColBERT",
+        "DSPy",
+        "DBRX"
+      ],
+      "awards": [
+        "2025 ACM Prize in Computing",
+        "2023 ACM SIGOPS Mark Weiser Award",
+        "2022 ACM SIGMOD Systems Award",
+        "2019/2017 PECASE",
+        "2014 ACM Doctoral Dissertation Award"
+      ],
+      "domain_scope": "大规模计算机系统；数据库；AI 系统；信息检索",
+      "evidence": [
+        {
+          "url": "https://people.eecs.berkeley.edu/~matei/",
+          "grade": "A"
+        },
+        {
+          "url": "https://awards.acm.org/about/2025-acm-prize",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0072",
+      "name": "Ion Stoica",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "UC Berkeley / Databricks",
+      "position": "UC Berkeley 教授（2000 起任教 25 年）；Databricks 联合创始人兼董事长（2025 融资后估值破 1000 亿美元）",
+      "fields": [
+        "大数据",
+        "云计算",
+        "AI 系统",
+        "分布式系统"
+      ],
+      "representative_works": [
+        "Spark 生态",
+        "Ray（分布式执行框架）",
+        "vLLM（大模型推理框架）",
+        "Apache Mesos"
+      ],
+      "awards": [
+        "参与创办管理 UC Berkeley 三所实验室（贡献 118 个科研项目）",
+        "孵化 ≥7 家创企（Databricks/Anyscale/LMArena/Conviva）"
+      ],
+      "domain_scope": "大数据；云计算；AI 系统；分布式系统",
+      "evidence": [
+        {
+          "url": "https://36kr.com/p/3449060403943045",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0073",
+      "name": "Yangqing Jia",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Intent Lab（创始人兼 CEO）",
+      "position": "Intent Lab 创始人兼 CEO；前 Lepton AI 创始人兼 CEO（2025-04 被英伟达收购后任 NVIDIA 副总裁，2026-06 离职）；前阿里巴巴集团副总裁、阿里云智能计算平台事业部总裁（2019-03—2023-03）",
+      "fields": [
+        "深度学习框架",
+        "AI 基础设施",
+        "大规模 AI 平台",
+        "开源工具"
+      ],
+      "representative_works": [
+        "Caffe",
+        "Caffe2",
+        "ONNX",
+        "PyTorch 1.0",
+        "GoogLeNet/Inception",
+        "早期 TensorFlow"
+      ],
+      "awards": [
+        "Caffe 作者（读博期间创立）",
+        "ONNX 共同创建者",
+        "PyTorch 1.0 共同负责人"
+      ],
+      "domain_scope": "深度学习框架；AI 基础设施；大规模 AI 平台；开源工具",
+      "evidence": [
+        {
+          "url": "https://hysta.org/people/yangqing-jia",
+          "grade": "A"
+        },
+        {
+          "url": "https://m.toutiao.com/group/7656808075717902898/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0074",
+      "name": "Satish Chandra",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Meta",
+      "position": "Meta 研究科学家；此前 Google 软件工程师（企业级 LLM 适配 G4G/Passerine）、Facebook（2016 起）、Samsung Research America（2013—2016）、IBM Research（2002—2013）、Bell Labs（1997—2002）",
+      "fields": [
+        "程序分析",
+        "类型系统",
+        "软件合成",
+        "缺陷查找与修复",
+        "软件测试与自动化",
+        "ML for developer tools",
+        "编码智能体"
+      ],
+      "representative_works": [
+        "SemFix（ICSE 2023 Most Influential Paper Award）",
+        "Angelic Debugging",
+        "Getafix",
+        "SapFix",
+        "Aroma",
+        "Predictive Test Selection",
+        "TypeWriter",
+        "G4G",
+        "Passerine",
+        "RubberDuckBench"
+      ],
+      "awards": [
+        "ACM Fellow（2025）",
+        "ACM Distinguished Scientist",
+        "WG 2.4 当选成员"
+      ],
+      "domain_scope": "程序分析；类型系统；软件合成；缺陷查找与修复；软件测试与自动化；ML for developer tools；编码智能体",
+      "evidence": [
+        {
+          "url": "https://2026.msrconf.org/profile/satishchandra",
+          "grade": "A"
+        },
+        {
+          "url": "https://shturl.cc/055672a16b065477fcfc786aca9aa2fb",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0075",
+      "name": "刘譞哲",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "北京大学",
+      "position": "北京大学博雅特聘教授、计算机学院长聘教授、人工智能研究院双聘教授；国家杰出青年科学基金获得者、ACM 杰出科学家",
+      "fields": [
+        "系统软件",
+        "大规模分布式智能计算系统",
+        "大模型系统",
+        "泛在智能体系统",
+        "云计算系统"
+      ],
+      "representative_works": [
+        "DistServe（预填充-解码分离 Prefill-Decode Disaggregation）",
+        "dLoRA",
+        "BustCBS",
+        "Halfmoon",
+        "dRAID",
+        "XRON",
+        "Muri",
+        "Mandheling",
+        "ElasticFlow",
+        "Rummy"
+      ],
+      "awards": [
+        "WWW 最佳论文奖（中国首个）",
+        "国家技术发明一等奖",
+        "教育部青年科学奖",
+        "CCF-IEEE CS 青年科学家奖",
+        "2025 中国电子学会科学技术奖技术发明一等奖"
+      ],
+      "domain_scope": "系统软件；大规模分布式智能计算系统；大模型系统；泛在智能体系统；云计算系统",
+      "evidence": [
+        {
+          "url": "https://ai.pku.edu.cn/info/1158/1240.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.pku.edu.cn/info/1263/5500.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0076",
+      "name": "武永卫",
+      "axis": "eng",
+      "track": "E1",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "清华大学",
+      "position": "清华大学计算机系教授、副系主任；IEEE Fellow（2023）、AAIA Fellow（2023）；中科院系统所应用数学博士（2002）",
+      "fields": [
+        "并行与分布式处理",
+        "云计算",
+        "存储系统",
+        "运行时环境与资源调度",
+        "可靠性与容错",
+        "机器学习与数据挖掘"
+      ],
+      "representative_works": [
+        "AtlasGraph 大规模图数据分析平台",
+        "飞天云操作系统",
+        "高可靠自维护存储系统",
+        "面向社区共享的高可用云存储系统",
+        "中国教育科研网格"
+      ],
+      "awards": [
+        "2021 华为奥林帕斯奖",
+        "2020 中国电子学会科技进步一等奖",
+        "2017 中国电子学会科技进步特等奖",
+        "2015 国家技术发明二等奖",
+        "2008 国家科技进步二等奖",
+        "2011 中创软件人才奖"
+      ],
+      "domain_scope": "并行与分布式处理；云计算；存储系统；运行时环境与资源调度；可靠性与容错；机器学习与数据挖掘",
+      "evidence": [
+        {
+          "url": "https://cs.tsinghua.edu.cn/info/1107/3508.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://madsys.cs.tsinghua.edu.cn/~yongweiwu/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0077",
+      "name": "Tri Dao",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "普林斯顿大学（Princeton University）/ Together AI",
+      "position": "计算机科学系助理教授、Dao AI Lab 负责人；Together AI 联合创始人兼首席科学家；斯坦福大学计算机科学博士",
+      "fields": [
+        "机器学习与系统交叉",
+        "硬件感知算法",
+        "长程记忆序列模型",
+        "高效注意力",
+        "SSM/状态空间模型"
+      ],
+      "representative_works": [
+        "FlashAttention（NeurIPS 2022）",
+        "FlashAttention-2（2023）",
+        "FlashAttention-3（2024）",
+        "FlashAttention-4（MLSys 2026 最佳论文荣誉提名）",
+        "Mamba（与 Albert Gu 合作）",
+        "ReplaySSM",
+        "Rigel"
+      ],
+      "awards": [
+        "Schmidt Sciences AI2050 Fellowship（2025）",
+        "Google ML and Systems Junior Faculty Awards（2025）",
+        "Google Research Scholar（2025）",
+        "COLM 2024 Outstanding Paper",
+        "Inaugural Stanford Open Source Software Prize（2024）",
+        "ICML 2022 Outstanding Paper runner-up"
+      ],
+      "domain_scope": "机器学习与系统交叉；硬件感知算法；长程记忆序列模型；高效注意力；SSM/状态空间模型",
+      "evidence": [
+        {
+          "url": "https://tridao.me/",
+          "grade": "A"
+        },
+        {
+          "url": "https://tridao.me/awards/",
+          "grade": "A"
+        },
+        {
+          "url": "https://dao-lab.ai/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.csail.mit.edu/event/eecs-special-seminar-tri-dao-hardware-aware-algorithms-and-architectures-modern-ai",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0078",
+      "name": "Horace He",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "Thinking Machines Lab（2025-03 加入）",
+      "position": "Thinking Machines Lab 成员（2025-03 自 Meta 离职后加入）；前 Meta PyTorch 核心维护者（约 4 年）；PyTorch Core Maintainer（TorchInductor / PT2 Dispatcher 现标 emeritus）",
+      "fields": [
+        "机器学习系统",
+        "ML 编译器",
+        "PyTorch 编译器栈",
+        "推理加速",
+        "GPU 性能优化"
+      ],
+      "representative_works": [
+        "torch.compile / TorchInductor 早期核心开发",
+        "GPT-Fast（推理加速实现）",
+        "《Making Deep Learning Go Brrrr From First Principles》"
+      ],
+      "awards": [
+        "康奈尔大学本科（ICPC World Finals 参赛、KACTL 贡献）",
+        "PyTorch Core Maintainer（docs.pytorch.org 2026-11-13 版仍在列）"
+      ],
+      "domain_scope": "机器学习系统；ML 编译器；PyTorch 编译器栈；推理加速；GPU 性能优化",
+      "evidence": [
+        {
+          "url": "https://horace.io/",
+          "grade": "A"
+        },
+        {
+          "url": "https://horace.io/files/horace.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/main/community/persons_of_interest.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.36kr.com/p/3193292697788802",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0079",
+      "name": "Soumith Chintala",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Thinking Machines Lab / Meta（前）",
+      "position": "Thinking Machines Lab 首席技术官（2026-01-14 由 Mira Murati 宣布；2025-11 离开 Meta）；前 Meta 副总裁/Fellow 级、FAIR 与 Meta AI 任职 11 年、主导 PyTorch 近 8 年；PyTorch Foundation TAC 成员",
+      "fields": [
+        "深度学习框架",
+        "计算机视觉",
+        "生成模型",
+        "分布式训练",
+        "开源工程治理"
+      ],
+      "representative_works": [
+        "PyTorch 联合创始人（Torch-7 之后重构）",
+        "DCGAN / LAPGAN / Wasserstein GAN 合著",
+        "convnet-benchmarks"
+      ],
+      "awards": [
+        "PyTorch 生态奠基性贡献",
+        "PyTorch Foundation Technical Advisory Council 成员"
+      ],
+      "domain_scope": "深度学习框架；计算机视觉；生成模型；分布式训练；开源工程治理",
+      "evidence": [
+        {
+          "url": "https://aiwiki.ai/wiki/soumith_chintala",
+          "grade": "A"
+        },
+        {
+          "url": "https://latent.space/wiki/soumith-chintala-855ca079/",
+          "grade": "A"
+        },
+        {
+          "url": "https://prometheusroot.com/people/soumith-chintala/",
+          "grade": "A"
+        },
+        {
+          "url": "https://pytorch.org/tac",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0080",
+      "name": "Alban Desmaison",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "Meta / PyTorch",
+      "position": "Meta 研究工程师（在 Meta 近 7 年）；PyTorch Lead Core Maintainer（docs.pytorch.org 2026-11-13 版列入 Lead Core Maintainer），模块级覆盖 NN APIs / Optimizers / Autograd / Multiprocessing / Build+CI（Apple M1/MPS/Metal 标 emeritus）；自牛津大学博士期间起参与 PyTorch",
+      "fields": [
+        "PyTorch 框架核心维护",
+        "自动微分（autograd）",
+        "优化器",
+        "分布式训练与集合通信",
+        "构建与持续集成",
+        "容错与弹性训练"
+      ],
+      "representative_works": [
+        "PyTorch autograd / optim / 分布式组件长期维护",
+        "Helion 编译器栈",
+        "Monarch 分布式运行时",
+        "Torchcomms",
+        "PyTorch 2.12 发布"
+      ],
+      "awards": [
+        "PyTorch Conference North America 2026 keynote（2026-10-20）",
+        "NVIDIA GTC 2026 专场讲者（From Kernels to Clusters: How PyTorch Powers High-Performance AI）"
+      ],
+      "domain_scope": "PyTorch 框架核心维护；自动微分（autograd）；优化器；分布式训练与集合通信；构建与持续集成；容错与弹性训练",
+      "evidence": [
+        {
+          "url": "https://pytorch.org/docs/main/community/persons_of_interest.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://pytorch.org/blog/pytorch-at-nvidia-gtc-2026/",
+          "grade": "A"
+        },
+        {
+          "url": "https://pytorch.org/event/pytorch-2-12-release-live-qa/",
+          "grade": "A"
+        },
+        {
+          "url": "https://events.linuxfoundation.org/pytorch-conference-north-america/program/keynote-speakers/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0081",
+      "name": "Tianqi Chen",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "卡内基梅隆大学（CMU）/ NVIDIA",
+      "position": "机器学习系与计算机科学系副教授（2020 起）；NVIDIA 杰出工程师（2024 起）；OctoAI 首席技术官（2019–2024，公司被 NVIDIA 收购）",
+      "fields": [
+        "机器学习系统",
+        "机器学习编译",
+        "深度学习框架",
+        "异构硬件部署",
+        "知识迁移"
+      ],
+      "representative_works": [
+        "XGBoost（2014 起，共同作者）",
+        "TVM（深度学习编译器）",
+        "MXNet（共同创建）",
+        "MLC-LLM"
+      ],
+      "awards": [
+        "Google PhD Fellowship",
+        "华盛顿大学计算机科学博士（导师 Carlos Guestrin）"
+      ],
+      "domain_scope": "机器学习系统；机器学习编译；深度学习框架；异构硬件部署；知识迁移",
+      "evidence": [
+        {
+          "url": "https://tqchen.com/",
+          "grade": "A"
+        },
+        {
+          "url": "https://openreview.net/profile?id=~Tianqi_Chen1",
+          "grade": "A"
+        },
+        {
+          "url": "https://aiwiki.ai/wiki/octoai",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0082",
+      "name": "Keren Zhou",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "乔治梅森大学（George Mason University）/ OpenAI",
+      "position": "计算机科学系助理教授（2023-08 至今，CAT Lab 负责人）；OpenAI 兼职 Member of Technical Staff（Triton 编译器方向；2022-06—2023-08 为全职 MTS）；莱斯大学计算机科学博士（2022，导师 John Mellor-Crummey）",
+      "fields": [
+        "计算机体系结构",
+        "编译器",
+        "机器学习系统",
+        "GPU 性能分析",
+        "并行算法",
+        "程序分析",
+        "高性能计算"
+      ],
+      "representative_works": [
+        "PyTorch 2 / TorchInductor 合著",
+        "GPA（GPU Performance Advisor，基于指令采样的性能顾问）",
+        "Proton 与 Proton MLIR Dialect（Triton kernel 多层插桩剖析）",
+        "Triton-Viz",
+        "KPerfIR",
+        "LLMPROF",
+        "TileBench（AACL 2026）",
+        "HPC-Bench（NeurIPS 2026）",
+        "AutoMEM（AACL 2026）"
+      ],
+      "awards": [
+        "2020 ACM-IEEE HPC Fellowship",
+        "NVIDIA / Google / Facebook（PyTorch 团队）实习经历（2018–2021）"
+      ],
+      "domain_scope": "计算机体系结构；编译器；机器学习系统；GPU 性能分析；并行算法；程序分析；高性能计算",
+      "evidence": [
+        {
+          "url": "https://www.jokeren.tech/uploads/resume.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.jokeren.tech/tag/gpu/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.alphaxiv.org/zh/@keren-zhou",
+          "grade": "A"
+        },
+        {
+          "url": "https://deep-learning-profiling-tools.github.io/CAT-Lab/author/keren-zhou/",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.rice.edu/news/keren-zhou-awarded-acm-ieee-fellowship-high-performance-computing",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0083",
+      "name": "谭章熹",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "睿思芯科（RiVAI，深圳）/ 清华-伯克利深圳研究院",
+      "position": "睿思芯科创始人、董事会主席兼 CEO（2018-08 深圳创立；2017-02 于硅谷创立 OURS Technology）；清华-伯克利深圳研究院兼职助理教授（2018-12 起）、RISC-V 国际开源实验室（RIOS）联席主任、RISC-V 国际基金会董事",
+      "fields": [
+        "RISC-V 架构",
+        "高性能微处理器设计",
+        "数据中心 CPU",
+        "硬件加速器",
+        "闪存与存储系统"
+      ],
+      "representative_works": [
+        "伯克利原创 RISC-V 团队唯一中国大陆学生",
+        "RAMP Gold 开源 SPARC 处理器发明人",
+        "国内首款全自研高性能 RISC-V 服务器处理器“灵羽”（2018-03）",
+        "Pure Storage FlashBlade 主要设计者（首位芯片设计师，2013-09—2017-02）"
+      ],
+      "awards": [
+        "2017 AIconics 硬件最佳发明奖（FlashBlade）",
+        "国家级专精特新“小巨人”（睿思芯科）",
+        "深圳行业领袖企业 100 强",
+        "几十项专利"
+      ],
+      "domain_scope": "RISC-V 架构；高性能微处理器设计；数据中心 CPU；硬件加速器；闪存与存储系统",
+      "evidence": [
+        {
+          "url": "https://rivai-ic.com.cn/about",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.sigs.tsinghua.edu.cn/tzx/main.psp",
+          "grade": "A"
+        },
+        {
+          "url": "https://m.qixin.com/company/a52fcaea-dc22-4a0f-bffa-d0888c8bcc95",
+          "grade": "A"
+        },
+        {
+          "url": "http://m.toutiao.com/group/7699701104644309567/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0084",
+      "name": "冯晓兵",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "中国科学院计算技术研究所 / 中国科学院大学",
+      "position": "中科院计算所研究员、博士生导师（处理器芯片全国重点实验室、编译与编程团队）；中国科学院大学教授",
+      "fields": [
+        "编译系统",
+        "并行优化编译",
+        "二进制翻译",
+        "面向微体系结构的编译优化",
+        "多核/众核编译基础设施",
+        "程序正确性分析与调试工具"
+      ],
+      "representative_works": [
+        "Autopar 并行优化编译器主要研发者之一（曙光系列）",
+        "ParaVT",
+        "早期 X86/Linux→龙芯/Linux 二进制翻译系统（2001–2004 主持）",
+        "龙芯 2E 高性能编译系统（2003–，性能优于 GCC）",
+        "与 Intel 合作开发 ORC"
+      ],
+      "awards": [
+        "CGO 2021 十年最具时间价值奖（亚洲迄今唯一）",
+        "OSDI 2022 最佳论文",
+        "ASE 2019 最佳论文",
+        "中国大陆首篇 ASPLOS 论文",
+        "技术应用于龙芯、寒武纪、申威、睿芯、华为昇腾、华为数通"
+      ],
+      "domain_scope": "编译系统；并行优化编译；二进制翻译；面向微体系结构的编译优化；多核/众核编译基础设施；程序正确性分析与调试工具",
+      "evidence": [
+        {
+          "url": "http://www.ict.ac.cn/sourcedb/cn/jssrck/200909/t20090917_2496613.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://people.ucas.ac.cn/~fengxiaobing",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.aminer.cn/academic/scholar/xb-feng/54299680dabfaec7081972c7",
+          "grade": "A"
+        },
+        {
+          "url": "http://www.ict.cas.cn/jssgk/zzjg/kyxt/clqxpzdsys/ds/",
+          "grade": "A"
+        },
+        {
+          "url": "https://sklp.ict.ac.cn/xwzx/202307/t20230717_170862.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0085",
+      "name": "Xavier Leroy",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "法兰西学院（Collège de France）/ Inria（前）",
+      "position": "法兰西学院软件科学教授（2018 起，教席“Semantics of programming languages”）；此前 Inria 高级研究员（directeur de recherche）",
+      "fields": [
+        "形式化方法",
+        "程序语义",
+        "形式证明",
+        "经过验证的编译",
+        "函数式编程语言"
+      ],
+      "representative_works": [
+        "OCaml 系统主要开发者",
+        "CompCert 项目负责人（Rocq/Coq 形式化验证的 C 优化编译器，手册 v3.16，2025-09-01）",
+        "《Control Structures for Programming Languages》（Cambridge UP，2026）"
+      ],
+      "awards": [
+        "ENS Paris 1987 入学；巴黎第七大学计算机博士（1992，导师 Gérard Huet）",
+        "2026-11 法兰西学院 Bisimulation 系列讲座（11-05/11-12/11-19/11-26）",
+        "POPL 2026 两篇论文（one-shot undelimited continuations separation logic；lazy concurrent convertibility checker）"
+      ],
+      "domain_scope": "形式化方法；程序语义；形式证明；经过验证的编译；函数式编程语言",
+      "evidence": [
+        {
+          "url": "https://xavierleroy.org/publi-by-year.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://inria.hal.science/hal-01091802v14/file/manual.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "http://www.shturl.cc/d7618a3c27574d1be60c729d0a634f44",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0086",
+      "name": "Andrew Appel",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "普林斯顿大学（Princeton University）",
+      "position": "计算机科学系 Eugene Higgins Professor of Computer Science（2011 起；1995 起 Professor，1992–95 Associate Professor，1986–92 Assistant Professor）；2009–2015 任系主任、1997–2007 任副系主任；康奈尔访问教授（2021–2022）、MIT 访问教授（2013）、INRIA 访问教授（2004 夏、2005–06）",
+      "fields": [
+        "软件验证",
+        "计算机安全",
+        "程序语言",
+        "编译器",
+        "技术政策（选举投票机安全）"
+      ],
+      "representative_works": [
+        "Verified Software Toolchain（2010–，含 Verifiable C，Software Foundations 第 5 卷，与 Lennart Beringer、Qinxiang Cao 合著，v1.2.1 2023）",
+        "Foundational Proof-Carrying Code（2000s）",
+        "Standard ML of New Jersey（1990s）",
+        "快速 N-body 算法（1980s）",
+        "DeepSpec 项目负责人（2016 起，与 Benjamin Pierce、Stephanie Weirich 等）"
+      ],
+      "awards": [
+        "ACM Fellow（1998）",
+        "SIGPLAN Distinguished Service Award（2002）",
+        "曾任 ACM TOPLAS 主编",
+        "普林斯顿物理系 A.B. summa cum laude（1981）、CMU 计算机博士（1985）"
+      ],
+      "domain_scope": "软件验证；计算机安全；程序语言；编译器；技术政策（选举投票机安全）",
+      "evidence": [
+        {
+          "url": "http://www.cs.princeton.edu/~appel/vita.html",
+          "grade": "A"
+        },
+        {
+          "url": "http://www.cs.princeton.edu/people/profile/appel",
+          "grade": "A"
+        },
+        {
+          "url": "http://www.cs.princeton.edu/techreports/2020/006.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "https://engineering.princeton.edu/news/2016/01/07/computer-scientists-launch-campaign-guarantee-bug-free-software",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0087",
+      "name": "Frank Hutter",
+      "axis": "eng",
+      "track": "E2",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "弗莱堡大学（University of Freiburg）/ ELLIS Institute Tübingen / Prior Labs",
+      "position": "弗莱堡大学计算机学院机器学习教授；ELLIS Institute Tübingen 首席研究员（2024-05 起领导 AutoML 组）、ELLIS Freiburg unit 主任、ELLIS 与 EurAI Fellow；Prior Labs 联合创始人兼 CEO（2024 年末自弗莱堡实验室分拆，2026 年被 SAP 收购）",
+      "fields": [
+        "AutoML",
+        "超参数优化（HPO）",
+        "神经网络架构搜索（NAS）",
+        "元学习",
+        "贝叶斯优化",
+        "表格基础模型"
+      ],
+      "representative_works": [
+        "Auto-WEKA",
+        "auto-sklearn",
+        "Auto-PyTorch",
+        "HPO benchmark / NAS benchmark 系列",
+        "TabPFN（表格基础模型）",
+        "合写首本 AutoML 书与首个 AutoML MOOC；联合创办 ICML AutoML workshop 系列、2022 创办 AutoML conference 并任头两届 general chair"
+      ],
+      "awards": [
+        "2026-10-14 WELT 德国 AI 创新奖（Deutscher KI-Innovationspreis，表彰 AutoML 与 TabPFN）",
+        "三次 ERC 资助（Starting / POC / Consolidator）",
+        "ChaLearn 前两届国际 AutoML 挑战赛夺冠"
+      ],
+      "domain_scope": "AutoML；超参数优化（HPO）；神经网络架构搜索（NAS）；元学习；贝叶斯优化；表格基础模型",
+      "evidence": [
+        {
+          "url": "https://ml.informatik.uni-freiburg.de/profile/hutter/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.automl.org/",
+          "grade": "A"
+        },
+        {
+          "url": "https://uni-freiburg.de/frank-hutter-erhaelt-ki-innovationspreis-2026/",
+          "grade": "A"
+        },
+        {
+          "url": "https://tue.ellis.eu/en/news/frank-hutter-honoured-with-the-2026-german-ai-innovation-award-for-tabpfn",
+          "grade": "A"
+        },
+        {
+          "url": "https://ml.informatik.uni-freiburg.de/projects/erc-grant/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0088",
+      "name": "陈云霁",
+      "axis": "eng",
+      "track": "E3",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "中国科学院计算技术研究所（ICT, CAS）",
+      "position": "计算所副所长、研究员、博士生导师；处理器芯片全国重点实验室主任；曾任龙芯 3 号通用处理器主架构师；创建并领导寒武纪团队",
+      "fields": [
+        "计算机体系结构",
+        "深度学习处理器（AI 芯片）",
+        "智能处理器指令集",
+        "处理器芯片设计",
+        "高通量计算"
+      ],
+      "representative_works": [
+        "国际首个深度学习处理器芯片“寒武纪”（DianNao 2014 / DaDianNao 2014 / 寒武纪 1 号）",
+        "Cambricon 指令集架构（ISCA 2016）",
+        "龙芯 3 号 8 核处理器（主要架构师）"
+      ],
+      "awards": [
+        "ASPLOS 2014 最佳论文（DianNao）",
+        "MICRO 2014 最佳论文（DaDianNao）——亚洲迄今仅有的两次体系结构顶会最佳论文",
+        "国家自然科学二等奖（我国处理器芯片领域首个，第 1 完成人）",
+        "国家杰出青年科学基金",
+        "中国青年五四奖章",
+        "中国青年科技奖",
+        "全国创新争先奖状",
+        "中国科学院杰出科技成就奖",
+        "MIT Technology Review 全球 35 位杰出青年创新者（2015）"
+      ],
+      "domain_scope": "计算机体系结构；深度学习处理器（AI 芯片）；智能处理器指令集；处理器芯片设计；高通量计算",
+      "evidence": [
+        {
+          "url": "https://sklp.ict.ac.cn/gysys/zzjg/sysld/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.ict.ac.cn/sourcedb/cn/jssrck/201007/t20100705_2892775.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://ict.cas.cn/xwgg/mtwz/202502/t20250207_7525329.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.ict.ac.cn/xwgg/mtwz/202502/t20250207_7525328.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0089",
+      "name": "包云岗",
+      "axis": "eng",
+      "track": "E3",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "中国科学院计算技术研究所（ICT, CAS）/ 北京开源芯片研究院（开芯院）",
+      "position": "计算所副所长、研究员、博士生导师；先进计算机系统研究中心主任（曾任所长助理）；北京开源芯片研究院（开芯院）首席科学家；中国科学院大学岗位教授；中国开放指令生态（RISC-V）联盟秘书长",
+      "fields": [
+        "计算机系统结构",
+        "数据中心体系结构",
+        "处理器芯片敏捷设计",
+        "开源芯片生态（RISC-V）",
+        "访存系统与性能分析"
+      ],
+      "representative_works": [
+        "“香山”（XiangShan）开源高性能 RISC-V 处理器核/系统（2020-06 启动，昆明湖核性能达全球最强水平）",
+        "“一生一芯”计划",
+        "开源 EDA 工具链",
+        "访存监控系统 HMTT",
+        "标签化体系结构 Labeled RISC-V 原型芯片",
+        "面向芯片敏捷设计的 RISC-V 系统级原型验证服务 SERVE 平台"
+      ],
+      "awards": [
+        "2021 北京“最美科技工作者”",
+        "9 次受邀担任 ASPLOS/ISCA/MICRO/SC 程序委员会委员（体系结构方向担任次数最多的国内学者）",
+        "华为 2015 年全球合作五个代表成果写入其年报",
+        "阿里巴巴最佳合作项目奖",
+        "南京大学本科（2003）、中科院计算所博士（2008）、普林斯顿大学博士后（2010–2012）"
+      ],
+      "domain_scope": "计算机系统结构；数据中心体系结构；处理器芯片敏捷设计；开源芯片生态（RISC-V）；访存系统与性能分析",
+      "evidence": [
+        {
+          "url": "https://people.ucas.ac.cn/~baoyg",
+          "grade": "A"
+        },
+        {
+          "url": "https://ict.cas.cn/xwgg/mtwz/202502/t20250207_7525323.html",
+          "grade": "A"
+        },
+        {
+          "url": "http://www.cas.cn/cm/202603/t20260330_5105393.shtml",
+          "grade": "A"
+        },
+        {
+          "url": "https://docs.xiangshan.cc/zh-cn/latest/blog/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0090",
+      "name": "Azalia Mirhoseini",
+      "axis": "eng",
+      "track": "E3",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "斯坦福大学（Stanford University）/ Ricursive Intelligence",
+      "position": "计算机科学系助理教授，主持 Scaling Intelligence 实验室；Ricursive Intelligence 联合创始人兼首席技术官（CTO）；曾任 Google Brain / Google Research / Google DeepMind 研究科学家与经理（ML for Systems 团队联合创始人/负责人），其间亦在 Anthropic 任职",
+      "fields": [
+        "机器学习与系统交叉",
+        "AI for 芯片设计（布局优化）",
+        "混合专家（MoE）架构",
+        "模型并行",
+        "LLM 测试时扩展（Test-Time Scaling）"
+      ],
+      "representative_works": [
+        "AlphaChip（深度强化学习芯片布局，Nature 2021 封面/2024 增补，用于三代以上 Google TPU 与 Axion 数据中心 CPU）",
+        "稀疏门控 MoE（2017，与 Noam Shazeer、Jeff Dean 等合著）",
+        "模型并行 DRL 算法（ICML 2017 / ICLR 2018 / NeurIPS 2020）"
+      ],
+      "awards": [
+        "MIT Technology Review 35 Under 35",
+        "Okawa Research Grant",
+        "Google ML and Systems Junior Faculty Award",
+        "Rice University 最佳博士论文奖（Best ECE Thesis Award）",
+        "伊朗国家数学奥林匹克金牌"
+      ],
+      "domain_scope": "机器学习与系统交叉；AI for 芯片设计（布局优化）；混合专家（MoE）架构；模型并行；LLM 测试时扩展（Test-Time Scaling）",
+      "evidence": [
+        {
+          "url": "http://azaliamirhoseini.com/cv.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.cs.stanford.edu/people/azalia-mirhoseini",
+          "grade": "A"
+        },
+        {
+          "url": "https://profiles.stanford.edu/azalia-mirhoseini",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.azaliamirhoseini.com/",
+          "grade": "A"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2411.10053",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0091",
+      "name": "Anna Goldie",
+      "axis": "eng",
+      "track": "E3",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "Google DeepMind / Ricursive Intelligence",
+      "position": "Google DeepMind 研究科学家；Ricursive Intelligence 联合创始人兼首席执行官（CEO）；斯坦福大学计算机科学博士（导师 Christopher D. Manning）；曾在 Google Brain、Google Research、Anthropic 任职",
+      "fields": [
+        "强化学习",
+        "芯片布局与物理设计（AI for chip design）",
+        "LLM 多步推理与工具使用",
+        "序列决策"
+      ],
+      "representative_works": [
+        "AlphaChip 共同第一作者（Nature 2021 / 2024 增补；四代 Google TPU 布局）",
+        "Step-Wise Reinforcement Learning（SWiRL）",
+        "AlphaChip 开源与预训练 checkpoint 发布"
+      ],
+      "awards": [
+        "Nature 论文（封面级成果）",
+        "斯坦福博士论文《Reinforcement learning for sequential decision-making: from chip design to language modeling》"
+      ],
+      "domain_scope": "强化学习；芯片布局与物理设计（AI for chip design）；LLM 多步推理与工具使用；序列决策",
+      "evidence": [
+        {
+          "url": "https://deepmind.google/blog/how-alphachip-transformed-computer-chip-design/",
+          "grade": "A"
+        },
+        {
+          "url": "https://purl.stanford.edu/kc333cx8703",
+          "grade": "A"
+        },
+        {
+          "url": "https://aiwiki.ai/wiki/ricursive_intelligence",
+          "grade": "A"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2411.10053",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0092",
+      "name": "钱学海",
+      "axis": "eng",
+      "track": "E3",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "清华大学计算机科学与技术系",
+      "position": "教授（2024 年起任教清华，此前在南加州大学、普渡大学任教）；博士生导师（高性能计算 / 分布式计算 / 多核体系结构 / 存储系统方向招生）",
+      "fields": [
+        "并行计算机体系结构",
+        "领域定制加速体系结构（图计算 / 机器学习）",
+        "缓存一致性协议与内存模型",
+        "存内计算（PIM / ReRAM）",
+        "硬件安全",
+        "量子计算机体系结构"
+      ],
+      "representative_works": [
+        "基于原子块的缓存一致性协议",
+        "任意弱存储模型的确定性重放（解决体系结构公认开放问题）",
+        "基于存内计算的 DNN 训练体系结构（2017，引用近 800 次）",
+        "分布式图计算数据移动与通信优化",
+        "结构化矩阵的模型压缩与高效硬件执行",
+        "去中心化训练的同步/异步协议"
+      ],
+      "awards": [
+        "2026 科学探索奖",
+        "2019 首届北美华人计算机新星奖（ACSIC Rising Star Award）",
+        "2018 美国 NSF CAREER Award（另获 NSF CRII）",
+        "进入 ISCA/ASPLOS/MICRO/HPCA 四个顶会“名人堂”（Hall of Fame）",
+        "UIUC 博士（2013，W.J Poppelbaum Memorial Award）；北航本科（2004）、中科院计算所硕士（2007）"
+      ],
+      "domain_scope": "并行计算机体系结构；领域定制加速体系结构（图计算 / 机器学习）；缓存一致性协议与内存模型；存内计算（PIM / ReRAM）；硬件安全；量子计算机体系结构",
+      "evidence": [
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/info/1107/6209.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/csen/info/1300/4508.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/info/1088/7253.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://ccf.org.cn/hpcchina2025/schedule_d_2011",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0093",
+      "name": "Barret Zoph",
+      "axis": "eng",
+      "track": "E4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Google DeepMind / OpenAI / Thinking Machines Lab",
+      "position": "Google DeepMind 研究副总裁（Vice President of Research，2026-08 宣布加入）；此前 OpenAI 副总裁兼 B2B 总经理（2026-01 回归，负责企业业务）；Thinking Machines Lab 联合创始人兼首席技术官（2025-02 成立至 2026-01）；早年在 Google Brain 任 Staff Research Scientist；OpenAI 研究副总裁（ChatGPT 后训练团队共同负责人）",
+      "fields": [
+        "神经架构搜索（NAS）",
+        "AutoML 与自动数据增强",
+        "大规模稀疏混合专家（MoE）语言模型",
+        "LLM 后训练与对齐",
+        "计算机视觉"
+      ],
+      "representative_works": [
+        "Neural Architecture Search with Reinforcement Learning（ICLR 2017，第一作者）",
+        "Learning Transferable Architectures for Scalable Image Recognition / NASNet（CVPR 2018，第一作者）",
+        "Switch Transformer（2021，与 William Fedus、Noam Shazeer 合著）",
+        "ST-MoE",
+        "RandAugment",
+        "PaLM（合著）",
+        "ChatGPT 后训练体系"
+      ],
+      "awards": [
+        "Google Scholar 引用逾 1.3 万次",
+        "南加州大学（USC）学士学位（非博士），早年在美国信息科学研究院（ISI）从事研究"
+      ],
+      "domain_scope": "神经架构搜索（NAS）；AutoML 与自动数据增强；大规模稀疏混合专家（MoE）语言模型；LLM 后训练与对齐；计算机视觉",
+      "evidence": [
+        {
+          "url": "https://www.aiwiki.ai/wiki/barret_zoph",
+          "grade": "A"
+        },
+        {
+          "url": "https://nextomoro.com/barret-zoph/",
+          "grade": "A"
+        },
+        {
+          "url": "https://36kr.com/p/3957546033822849",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.alphaxiv.org/organizations/openai/alumni",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0094",
+      "name": "Koray Kavukcuoglu",
+      "axis": "eng",
+      "track": "E4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Google DeepMind / Google",
+      "position": "Google DeepMind 高级副总裁（SVP）兼 Google 首席 AI 架构师，全面接管 Google DeepMind 日常运营、AI 研究与 Gemini 团队（2026-08 起，直接向 Sundar Pichai 汇报）；此前任 Google DeepMind 首席技术官（CTO）与研究副总裁（研究副总裁任内创立深度学习团队）",
+      "fields": [
+        "深度学习",
+        "深度强化学习",
+        "生成式音频模型",
+        "生成式 AI 大模型（Gemini）",
+        "分布式强化学习系统"
+      ],
+      "representative_works": [
+        "DQN（Human-level control through deep reinforcement learning，Nature 2015，核心作者）",
+        "AlphaGo（Nature 2016 合著）",
+        "WaveNet（2016，资深作者/团队负责人，用于 Google Assistant 语音）",
+        "IMPALA 分布式强化学习架构",
+        "Gemini 系列模型与产品整合"
+      ],
+      "awards": [
+        "Google Scholar 引用总量逾 34 万次",
+        "DQN 论文引用逾 2.6 万次",
+        "土耳其中东技术大学（METU）航空航天工程本科，后转计算机科学；纽约大学（NYU）硕士与博士，师从 Yann LeCun"
+      ],
+      "domain_scope": "深度学习；深度强化学习；生成式音频模型；生成式 AI 大模型（Gemini）；分布式强化学习系统",
+      "evidence": [
+        {
+          "url": "https://blog.google/authors/koray-kavukcuoglu/",
+          "grade": "A"
+        },
+        {
+          "url": "https://aiwiki.ai/wiki/koray_kavukcuoglu",
+          "grade": "A"
+        },
+        {
+          "url": "https://36kr.com/p/3927078590560386",
+          "grade": "A"
+        },
+        {
+          "url": "https://36kr.com/p/3927696984963201",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0095",
+      "name": "汪玉",
+      "axis": "eng",
+      "track": "E4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "清华大学电子工程系 / 无问芯穹（Infinigence AI）",
+      "position": "清华大学电子工程系长聘教授、系主任，兼任清华大学信息科学技术学院副院长；异质互联可持续智能算力芯片与系统北京市重点实验室主任；IEEE Fellow；国家杰青；中国电子学会第十一届理事会常务理事、青年工作委员会主任委员、电子信息学科建设（推进）委员会主任；深鉴科技创始人（2016 知识产权入股，2018 被赛灵思/AMD 收购）；无问芯穹发起人（2023）",
+      "fields": [
+        "智能芯片与高能效电路系统",
+        "高能效领域定制加速器与计算系统",
+        "高效深度学习算法（剪枝-量化-定制）",
+        "存算一体（模拟域）",
+        "多机协同计算系统",
+        "多智能体强化学习算法",
+        "稀疏计算加速"
+      ],
+      "representative_works": [
+        "“剪枝-量化-定制”深度学习加速器设计范式与 FPGA 端到端部署工具链",
+        "层次化存算一体架构建模方法与容错策略",
+        "超稀疏数据访存规则化与密度感知递归划分",
+        "深鉴科技深度学习计算平台（Aristotle/笛卡尔架构）",
+        "无问芯穹大模型软硬件联合优化平台（国内外十余种芯片业界领先推理性能）",
+        "《数字逻辑与处理器基础》《高效深度学习：模型压缩与设计》教材"
+      ],
+      "awards": [
+        "中国电子学会科学技术奖自然科学一等奖",
+        "CCF 科学技术奖技术发明一等奖（2017）",
+        "DAC 40 岁以下创新者奖（Under 40 Innovator Award，2018）",
+        "CCF 青年精英大会青竹奖（2019）",
+        "国家自然科学基金优秀青年基金（2016）",
+        "德国洪堡学者奖学金（2019）",
+        "5 次国际会议最佳论文奖及 13 次最佳论文提名（含 ASP-DAC 2019、FPGA 2017、NVMSA 2017、ISVLSI 2012）",
+        "IEEE/ACM 期刊论文 60 余篇、会议论文 270 余篇，谷歌学术引用逾 3 万次"
+      ],
+      "domain_scope": "智能芯片与高能效电路系统；高能效领域定制加速器与计算系统；高效深度学习算法（剪枝-量化-定制）；存算一体（模拟域）；多机协同计算系统；多智能体强化学习算法；稀疏计算加速",
+      "evidence": [
+        {
+          "url": "https://web.ee.tsinghua.edu.cn/wangyu/zh_CN/index/2129/list/index.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.ee.tsinghua.edu.cn/info/1076/4688.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.tsinghua.edu.cn/info/1002/82462.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0096",
+      "name": "Song Han",
+      "axis": "eng",
+      "track": "E4",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "麻省理工学院（MIT EECS）/ MIT HAN Lab",
+      "position": "MIT 电子工程与计算机科学系（EECS）终身副教授（associate professor with tenure），主持 HAN Lab（Hardware-Aware Efficient Neural Network Lab）",
+      "fields": [
+        "高效深度学习（Efficient AI）",
+        "模型压缩（剪枝 / 量化）",
+        "深度学习加速器与推理引擎",
+        "TinyML 与端侧部署",
+        "硬件感知神经架构搜索（NAS）",
+        "LLM 量化与加速",
+        "稀疏化与结构化压缩"
+      ],
+      "representative_works": [
+        "Deep Compression（ICLR 2016 最佳论文，剪枝+量化+编码）",
+        "Efficient Inference Engine（EIE，首次将权重稀疏引入现代 AI 芯片；ISCA 50 年历史引用前五）",
+        "TinyML",
+        "Once-for-All Network（硬件感知 NAS）",
+        "SmoothQuant、AWQ、StreamingLLM（被 NVIDIA TensorRT-LLM 采用）",
+        "EfficientML.ai 公开课系列"
+      ],
+      "awards": [
+        "ICLR 2016 最佳论文",
+        "FPGA 2017 最佳论文",
+        "MLSys 2024 最佳论文",
+        "美国 NSF CAREER Award",
+        "MIT Technology Review 35 Innovators Under 35",
+        "IEEE “AI's 10 to Watch”",
+        "Sloan Research Fellowship",
+        "斯坦福大学电子工程博士（导师 Bill Dally）"
+      ],
+      "domain_scope": "高效深度学习（Efficient AI）；模型压缩（剪枝 / 量化）；深度学习加速器与推理引擎；TinyML 与端侧部署；硬件感知神经架构搜索（NAS）；LLM 量化与加速；稀疏化与结构化压缩",
+      "evidence": [
+        {
+          "url": "https://hanlab.mit.edu/songhan",
+          "grade": "A"
+        },
+        {
+          "url": "https://songhan.mit.edu/publications",
+          "grade": "A"
+        },
+        {
+          "url": "https://mitibmwatsonailab.mit.edu/people/song-han/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0097",
+      "name": "Armando Solar-Lezama",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "麻省理工学院（MIT）",
+      "position": "施瓦茨曼计算学院（Schwarzman College of Computing）Distinguished Professor of Computing；MIT CSAIL 副主任（Associate Director）兼 COO（2020 起）",
+      "fields": [
+        "程序合成（Program Synthesis）",
+        "Sketch 语言与 CEGIS 归纳合成",
+        "神经符号编程",
+        "可解释策略学习",
+        "CAD/语言学/高性能计算跨域合成"
+      ],
+      "representative_works": [
+        "Sketch（2006 起；博士论文《Program Synthesis by Sketching》，UC Berkeley EECS-2008-177）",
+        "DreamCoder",
+        "EnCompass（NeurIPS 2025）"
+      ],
+      "awards": [
+        "ACM SIGPLAN Robin Milner Young Researcher Award 2024"
+      ],
+      "domain_scope": "程序合成（Program Synthesis）；Sketch 语言与 CEGIS 归纳合成；神经符号编程；可解释策略学习；CAD/语言学/高性能计算跨域合成",
+      "evidence": [
+        {
+          "url": "http://people.csail.mit.edu/asolar/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.csail.mit.edu/person/armando-solar-lezama",
+          "grade": "A"
+        },
+        {
+          "url": "https://people.csail.mit.edu/asolar/papers/Solar-Lezama09.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/Archive/EECS-2008-177.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "https://sigplan-pages.sigplan.hosting.acm.org/Awards/Milner/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0098",
+      "name": "Sumit Gulwani",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "微软研究院（Microsoft Research）",
+      "position": "Distinguished Scientist 兼副总裁（Vice President）；PROSE 系统创建者",
+      "fields": [
+        "程序合成（PBE，Programming By Examples）",
+        "Agentic AI 与 AI 辅助编程",
+        "神经符号 AI",
+        "用户意图形式化（Intent Formalization）"
+      ],
+      "representative_works": [
+        "Excel Flash Fill（Excel 2013 上线，发明人；落地 VS / Power Query / Power Apps / Power Automate / SQL / PowerShell）",
+        "近期主导 Excel Copilot 与 VS Copilot 的 agentic AI 能力"
+      ],
+      "awards": [
+        "ACM Fellow",
+        "AAIA Fellow",
+        "Max Planck-Humboldt Medal 2021",
+        "ACM SIGPLAN Robin Milner Award 2014"
+      ],
+      "domain_scope": "程序合成（PBE，Programming By Examples）；Agentic AI 与 AI 辅助编程；神经符号 AI；用户意图形式化（Intent Formalization）",
+      "evidence": [
+        {
+          "url": "https://www.microsoft.com/en-us/research/people/sumitg/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/research/podcast/program-synthesis-and-the-art-of-programming-by-intent-with-dr-sumit-gulwani/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.turing.ac.uk/events/summit-machine-learning-meets-formal-methods/abstracts-and-biographies",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0099",
+      "name": "Emina Torlak",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "华盛顿大学（University of Washington）",
+      "position": "Paul G. Allen School 计算机科学与工程教授",
+      "fields": [
+        "Solver-aided Programming",
+        "程序合成与形式化验证",
+        "SMT 求解",
+        "内存一致性模型（MemSynth）",
+        "JIT 验证（Jitterbug）",
+        "GPU kernel 合成（SwizzleInventor）",
+        "超优化（Greenthumb）",
+        "文件系统崩溃一致性（Ferrite）",
+        "密码协议（Quivela）",
+        "BGP 路由（Bagpipe）"
+      ],
+      "representative_works": [
+        "Rosette（solver-aided programming 语言，Onward! 2013 / PLDI 2014，与 Bodík）",
+        "Kodkod（Alloy 求解器）"
+      ],
+      "awards": [
+        "ACM SIGPLAN Robin Milner Young Researcher Award 2021"
+      ],
+      "domain_scope": "Solver-aided Programming；程序合成与形式化验证；SMT 求解；内存一致性模型（MemSynth）；JIT 验证（Jitterbug）；GPU kernel 合成（SwizzleInventor）；超优化（Greenthumb）；文件系统崩溃一致性（Ferrite）；密码协议（Quivela）；BGP 路由（Bagpipe）",
+      "evidence": [
+        {
+          "url": "https://emina.github.io/rosette/apps.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://courses.cs.washington.edu/courses/cse507/21au/doc/L02.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "https://sigplan-pages.sigplan.hosting.acm.org/Awards/Milner/",
+          "grade": "A"
+        },
+        {
+          "url": "https://homes.cs.washington.edu/~bodik/ucb/Files/2013/onward13.pdf",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0100",
+      "name": "Shuvendu Lahiri",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "微软研究院（Microsoft Research，Redmond）",
+      "position": "Senior Principal Researcher；Trusted AI-assisted Programming 项目负责人",
+      "fields": [
+        "符号与神经符号测试/验证",
+        "SMT 决策过程",
+        "模块化验证（Havoc）",
+        "差分分析（SymDiff）",
+        "智能合约验证（VeriSol）",
+        "测试生成（Randoop）",
+        "意图形式化",
+        "Rust 验证（AutoVerus / VeriStruct）",
+        "Dafny / F*"
+      ],
+      "representative_works": [
+        "Randoop（ICSE 2007；ICSE 2017 十年最具影响力论文）",
+        "Havoc（Windows 内核 30 万行 / 1500 过程查 45 个严重缺陷）",
+        "SymDiff",
+        "VeriSol",
+        "TOGA（ICSE 2022 杰出论文）",
+        "AutoVerus（OOPSLA 2025 杰出制品）"
+      ],
+      "awards": [
+        "ACM Distinguished Member 2025",
+        "2021 CAV Award",
+        "ACM SIGDA 2005 杰出博士论文",
+        "FMCAD 2020 最佳论文"
+      ],
+      "domain_scope": "符号与神经符号测试/验证；SMT 决策过程；模块化验证（Havoc）；差分分析（SymDiff）；智能合约验证（VeriSol）；测试生成（Randoop）；意图形式化；Rust 验证（AutoVerus / VeriStruct）；Dafny / F*",
+      "evidence": [
+        {
+          "url": "https://www.microsoft.com/en-us/research/people/shuvendu/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/research/people/shuvendu/publications/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/research/project/trusted-ai-assisted-programming/publications/",
+          "grade": "A"
+        },
+        {
+          "url": "https://arxiv.org/html/2603.17150",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.alphaxiv.org/abs/2608.21516v3",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0101",
+      "name": "Denny Zhou",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Meta Superintelligence（2026-03 起）",
+      "position": "研究科学家；此前 Google Research / Google Brain（2017-09 起）→ Google DeepMind 首席科学家兼研究总监，创立 Reasoning Team",
+      "fields": [
+        "大模型推理",
+        "思维链（CoT）",
+        "自一致性（Self-Consistency）",
+        "PaLM 与涌现能力",
+        "指令微调",
+        "上下文学习（ICL）理论"
+      ],
+      "representative_works": [
+        "Chain-of-Thought Prompting（NeurIPS 2022）",
+        "Self-Consistency（ICLR 2023）",
+        "PaLM",
+        "Emergent Abilities of LLMs",
+        "Least-to-Most Prompting",
+        "Scaling Instruction-Finetuned Language Models"
+      ],
+      "awards": [
+        "Google Research Tech Impact Award 2022",
+        "WSDM Test of Time Award 2022",
+        "CoLM 2024 大会总主席",
+        "KDD 2023 LLM Day 主旨演讲"
+      ],
+      "domain_scope": "大模型推理；思维链（CoT）；自一致性（Self-Consistency）；PaLM 与涌现能力；指令微调；上下文学习（ICL）理论",
+      "evidence": [
+        {
+          "url": "https://dennyzhou.github.io/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.turingtree.com/people/denny-zhou",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.alphaxiv.org/@denny-zhou",
+          "grade": "A"
+        },
+        {
+          "url": "https://dennyzhou.github.io/LLMs-Reason-2023-Harvard-Yale.pdf",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0102",
+      "name": "Shunyu Yao",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "OpenAI / 腾讯（alias of P-0033 姚顺雨）",
+      "position": "别名记录：与 P-0033 姚顺雨为同一自然人，此处按 E5 轴单列、不重复计实证；OpenAI 研究员（2024-08 起）/ 腾讯 CEO 与总裁办公室首席 AI 科学家兼大语言模型与 AI Infra 负责人（2025-12 起）",
+      "fields": [
+        "语言智能体（Language Agent）",
+        "推理与行动协同",
+        "数字自动化",
+        "自然语言处理",
+        "强化学习"
+      ],
+      "representative_works": [
+        "ReAct（第一作者，ICLR 2023 Oral）",
+        "Tree of Thoughts（第一作者，NeurIPS 2023 Oral）",
+        "Reflexion",
+        "SWE-agent",
+        "CoALA",
+        "WebShop",
+        "InterCode"
+      ],
+      "awards": [
+        "ReAct / ToT 合计引用 >4000（与 P-0033 为同一实证，本条不另计）"
+      ],
+      "domain_scope": "语言智能体（Language Agent）；推理与行动协同；数字自动化；自然语言处理；强化学习",
+      "evidence": [
+        {
+          "url": "https://ysymyth.github.io/",
+          "grade": "A"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2305.10601",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0103",
+      "name": "Ofir Press",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "Meta FAIR（纽约）",
+      "position": "研究科学家（2025– ）；此前 Princeton 博士后（2023–2025）、UW 博士（2018–2023）",
+      "fields": [
+        "位置编码（ALiBi 共同作者）",
+        "软件工程 Agent 与基准（SWE-bench / SWE-agent / SWE-smith / ProgramBench / VideoGameBench）",
+        "self-ask 与组合泛化",
+        "weight tying"
+      ],
+      "representative_works": [
+        "ALiBi（Attention with Linear Biases）",
+        "SWE-bench",
+        "SWE-agent",
+        "SWE-smith",
+        "ProgramBench",
+        "VideoGameBench"
+      ],
+      "awards": [
+        "SWE-bench 系列成为软件工程 Agent 事实基准（社区广泛采用）"
+      ],
+      "domain_scope": "位置编码（ALiBi 共同作者）；软件工程 Agent 与基准（SWE-bench / SWE-agent / SWE-smith / ProgramBench / VideoGameBench）；self-ask 与组合泛化；weight tying",
+      "evidence": [
+        {
+          "url": "https://datascience.stanford.edu/people/ofir-press",
+          "grade": "A"
+        },
+        {
+          "url": "https://openreview.net/profile?id=%7EOfir_Press1",
+          "grade": "A"
+        },
+        {
+          "url": "https://latent.space/wiki/ofir-press/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.swebench.com/citations.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.alphaxiv.org/ko/@ofir-press",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0104",
+      "name": "Noah Shinn",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Instinct（Spear Street Technology）",
+      "position": "创始人兼 CEO（2025-09 起）；此前 Sierra 早期研究科学家（2023 起）；Northeastern 化学与计算机双专业，2023 辍学",
+      "fields": [
+        "Agent 自反思（Reflexion）",
+        "Agent 评测基准（τ-bench）",
+        "代码编辑能力评测（Can It Edit?）",
+        "个人 Agent 产品化"
+      ],
+      "representative_works": [
+        "Reflexion（第一作者，NeurIPS 2023）",
+        "τ-bench（共同作者，ICLR 2025）",
+        "Can It Edit?"
+      ],
+      "awards": [
+        "Instinct 2026-08 Series B（$250M，$2.5B 估值）",
+        "2026-09 Series C（$1B，$10B 估值；Sequoia / Benchmark / Coatue）"
+      ],
+      "domain_scope": "Agent 自反思（Reflexion）；Agent 评测基准（τ-bench）；代码编辑能力评测（Can It Edit?）；个人 Agent 产品化",
+      "evidence": [
+        {
+          "url": "https://noahshinn.com/",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.layer3labs.io/guides/who-is-noah-shinn",
+          "grade": "A"
+        },
+        {
+          "url": "https://eu.36kr.com/en/p/4015533152309124",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.asiaict.com/cloud/20751.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0105",
+      "name": "金芝",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "北京大学",
+      "position": "计算机学院教授（2009-04 起，软件研究所）；高可信软件技术教育部重点实验室副主任；此前中科院数学与系统科学研究院研究员（2001–2009）",
+      "fields": [
+        "需求工程",
+        "基于知识的软件工程",
+        "知识工程",
+        "人工智能"
+      ],
+      "representative_works": [
+        "需求工程与知识驱动软件方法体系（长期主线）",
+        "软件知识图谱与领域建模研究"
+      ],
+      "awards": [
+        "国家杰出青年科学基金",
+        "国防科工委科技进步二等奖",
+        "中创软件人才奖",
+        "中国科学院盈科优秀青年人才奖",
+        "中国十大 IT 科研女性奖"
+      ],
+      "domain_scope": "需求工程；基于知识的软件工程；知识工程；人工智能",
+      "evidence": [
+        {
+          "url": "http://group.pku.edu.cn/zhijin/zh_CN/index/10902/list/index.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://faculty.pku.edu.cn/zhijin/zh_CN/index.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.pku.edu.cn/info/1087/1667.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.ccf.org.cn/Media_list/cncc/2022-12-06/780349.shtml",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0106",
+      "name": "李戈",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "北京大学",
+      "position": "计算机学院长聘教授（软件研究所）、博雅特聘教授；软件与微电子学院软件工程与数据技术系主任；教育部长江学者",
+      "fields": [
+        "程序生成",
+        "程序理解",
+        "深度学习",
+        "代码大模型与智能编程"
+      ],
+      "representative_works": [
+        "aiXcoder 智能编程系统（航天重大工程、金融与 IT 大型企业、数十万开发者）",
+        "基于深度学习的程序理解与生成系列代表作（ACL 2025 CodeDPO、ICSE 2025 ROCODE、TOSEM 2023 CodeEditor、ICSE 2023 SkCoder、ISSTA 2023 CODEP）"
+      ],
+      "awards": [
+        "教育部科技进步一等奖",
+        "CCF 科技发明一等奖",
+        "北京市科技发明二等奖",
+        "中创软件人才奖",
+        "2023-2024 年度高校计算机专业优秀教师奖励计划（CECC）"
+      ],
+      "domain_scope": "程序生成；程序理解；深度学习；代码大模型与智能编程",
+      "evidence": [
+        {
+          "url": "https://www.ai.pku.edu.cn/info/1139/2924.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.pku.edu.cn/info/1071/1679.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://ligechina.github.io/index.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.pku.edu.cn/info/1263/3474.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0107",
+      "name": "彭鑫",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "复旦大学",
+      "position": "计算与智能创新学院副院长、教授、博士生导师；国家级高层次人才计划入选者",
+      "fields": [
+        "LLM 与 Agent 驱动的软件智能化开发/维护/缺陷检测",
+        "Agentic AI 与复杂知识工程",
+        "云原生与 AI 原生系统（微服务 + 大模型 Agent 智能运维）",
+        "人机物融合泛在计算（云边融合 / 边缘云原生）",
+        "智能汽车与工业软件系统"
+      ],
+      "representative_works": [
+        "CodeWisdom 团队（CSRankings 软件工程 2020-2024 全球第 4 / 中国第 3）",
+        "《现代软件工程基础》（教指委推荐教材，2022 教育部-华为“智能基座”优秀教材/课件奖）",
+        "《软件开发大数据分析研究与实践》（工信部“十四五”规划专著）"
+      ],
+      "awards": [
+        "2016 NASAC 青年软件创新奖",
+        "2023 上海市东方英才拔尖人才",
+        "2024 中创软件人才奖",
+        "TSE 年度最佳论文等 10+ 最佳论文奖"
+      ],
+      "domain_scope": "LLM 与 Agent 驱动的软件智能化开发/维护/缺陷检测；Agentic AI 与复杂知识工程；云原生与 AI 原生系统（微服务 + 大模型 Agent 智能运维）；人机物融合泛在计算（云边融合 / 边缘云原生）；智能汽车与工业软件系统",
+      "evidence": [
+        {
+          "url": "https://faculty.fudan.edu.cn/pengxin/",
+          "grade": "A"
+        },
+        {
+          "url": "https://faculty.fudan.edu.cn/pengxin/zh_CN/index.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://ai.fudan.edu.cn/c5/41/c30604a443713/page.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.fudan.edu.cn/px/list.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0108",
+      "name": "车万翔",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "哈尔滨工业大学",
+      "position": "计算学部长聘教授、博士生导师；人工智能研究院副院长；社会计算与交互机器人研究中心（SCIR）副主任；国家级青年人才",
+      "fields": [
+        "自然语言处理",
+        "大语言模型",
+        "语言智能体（Language Agent）",
+        "句法语义分析与信息抽取"
+      ],
+      "representative_works": [
+        "LTP（语言技术平台，600+ 单位共享，授权百度/腾讯/华为）",
+        "《自然语言处理：基于预训练模型的方法》（CNKI 高被引图书 TOP 1%，2019-2023）",
+        "SCIR 自研大模型群：活字 / 本草 / 巧板 / 风筝 / 珠算"
+      ],
+      "awards": [
+        "2024 吴文俊人工智能科技进步一等奖（第 1 完成人）",
+        "2025 IEEE SPS 最佳论文奖",
+        "AAAI 2013 最佳论文提名",
+        "2020 黑龙江省青年科技奖",
+        "2016 黑龙江省科技进步一等奖（第 2）"
+      ],
+      "domain_scope": "自然语言处理；大语言模型；语言智能体（Language Agent）；句法语义分析与信息抽取",
+      "evidence": [
+        {
+          "url": "https://homepage.hit.edu.cn/wanxiang",
+          "grade": "A"
+        },
+        {
+          "url": "https://chewanxiang.com/zh/",
+          "grade": "A"
+        },
+        {
+          "url": "http://ir.hit.edu.cn/~car/",
+          "grade": "A"
+        },
+        {
+          "url": "http://ir.hit.edu.cn/2026/0702/c19589a395732/page.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0109",
+      "name": "东昱晓",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "清华大学",
+      "position": "计算机系副教授（准聘副教授）；人工智能学院兼聘 PI；知识工程实验室（KEG）成员",
+      "fields": [
+        "数据挖掘",
+        "图机器学习与图神经网络预训练",
+        "异构图表示学习（HGT）",
+        "网络嵌入理论与快速算法（NetMF / NetSMF / ProNE / SketchNE）",
+        "大模型预训练与强化训练"
+      ],
+      "representative_works": [
+        "metapath2vec",
+        "HGT（Heterogeneous Graph Transformer）",
+        "GraphMAE / GraphMAE2 / kgTransformer / GPT-GNN / GCC",
+        "GLM-130B / WebGLM / CodeGeeX / ChatGLM / GLM-5"
+      ],
+      "awards": [
+        "2022 ACM SIGKDD Rising Star Award",
+        "2017 ACM SIGKDD 博士论文奖提名（第三名）",
+        "2026 钱伟长中文信息处理科学技术奖青年创新奖一等奖",
+        "2025 北京市科学技术进步奖一等奖（第 2 完成人）",
+        "2023 中国电子学会科技进步一等奖"
+      ],
+      "domain_scope": "数据挖掘；图机器学习与图神经网络预训练；异构图表示学习（HGT）；网络嵌入理论与快速算法（NetMF / NetSMF / ProNE / SketchNE）；大模型预训练与强化训练",
+      "evidence": [
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/info/1112/5837.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/info/1034/7398.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.ccf.org.cn/Media_list/YEF/2026-05-12/891697.shtml",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.aminer.cn/profile/xiaodong-yu/53f471e2dabfaee02adc1c13",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0110",
+      "name": "杨健",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "北京航空航天大学",
+      "position": "计算机学院副教授；智能信息处理研究所；北航—微软亚洲研究院联合培养博士（导师李舟军、周明）",
+      "fields": [
+        "自然语言处理",
+        "代码大模型与代码生成",
+        "程序理解",
+        "预训练语料与数据工程"
+      ],
+      "representative_works": [
+        "WMT 2021 三项赛道冠军（团队核心成员）",
+        "通义千问 Qwen / QwenCoder 系列核心贡献（CodeQwen1.5、Qwen2.5-Coder、Qwen3-Coder）",
+        "M-A-P 开源社区联合创始人"
+      ],
+      "awards": [
+        "WMT 2021 三项赛道冠军",
+        "阿里星（人才计划）",
+        "NeurIPS / ARR / AAAI 领域主席",
+        "论文百余篇、引用万余"
+      ],
+      "domain_scope": "自然语言处理；代码大模型与代码生成；程序理解；预训练语料与数据工程",
+      "evidence": [
+        {
+          "url": "https://ccf.org.cn/cncc2025/schedule_d_4299",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0111",
+      "name": "夏鑫",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "浙江大学",
+      "position": "求是特聘教授（2025-05 起）；此前华为软件工程应用技术实验室首席专家兼主任（2019-2025）；Monash University 讲师与 ARC DECRA、UBC 博士后（Gail Murphy / Reid Holmes）、浙江大学博士后",
+      "fields": [
+        "AI4SE（AI for Software Engineering）",
+        "软件仓库挖掘（MSR）",
+        "缺陷预测与软件质量",
+        "代码大模型与智能化开发",
+        "实证软件工程"
+      ],
+      "representative_works": [
+        "软件缺陷预测与开发者行为分析系列（TOSEM / TSE / ICSE / FSE 论文 300+ 篇，其中 CCF A 类 130+ 篇）",
+        "华为软件工程应用技术实验室体系化建设（2019-2025）"
+      ],
+      "awards": [
+        "2022 ACM SIGSOFT Early Career Award（亚太首位）",
+        "18 项最佳/杰出论文奖",
+        "引用 1.3 万+、h-index 64",
+        "TOSEM / EMSE / ASEJ / JSEP 编委"
+      ],
+      "domain_scope": "AI4SE（AI for Software Engineering）；软件仓库挖掘（MSR）；缺陷预测与软件质量；代码大模型与智能化开发；实证软件工程",
+      "evidence": [
+        {
+          "url": "https://xin-xia.github.io/cv/",
+          "grade": "A"
+        },
+        {
+          "url": "https://chinasoft.ccf.org.cn/2023/schedule/industrial/7.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.huaweicloud.com/cloudplus/nineteenthphase/detail10.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://dbsi.hdu.edu.cn/sysxw/170959.jhtml",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0112",
+      "name": "詹乃军",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "北京大学",
+      "position": "计算机学院博雅特聘教授（2024-04 起）、软件研究所；国家杰出青年科学基金（2016）；CCF 形式化方法专业委员会主任；此前中国科学院软件研究所研究员（2008-10 起）、中科院特聘研究员（2015 起）、计算机科学国家重点实验室执行主任、国科大岗位教授",
+      "fields": [
+        "形式化方法",
+        "实时/嵌入式/混成系统",
+        "程序验证与定理证明",
+        "模态与时序逻辑",
+        "列车控制等安全攸关系统建模与验证"
+      ],
+      "representative_works": [
+        "HCSP（混成通信顺序进程，CSP + 微分方程 + 中断扩展）",
+        "HHL 混成霍尔逻辑与 HUTP 高阶程序统一理论",
+        "MARS 工具链（AADL/S/S 到 HCSP 自动转换 + 定理证明器）",
+        "高速铁路列控系统形式化建模与验证案例"
+      ],
+      "awards": [
+        "国家杰出青年科学基金（2016）",
+        "TACAS 2027 程序委员会共同主席",
+        "FM 2021 程序委员会共同主席",
+        "国家重点研发计划项目负责人（1490 万，2022.11-2027.10）",
+        "论文 150+、专著 2 部、编著 4 部"
+      ],
+      "domain_scope": "形式化方法；实时/嵌入式/混成系统；程序验证与定理证明；模态与时序逻辑；列车控制等安全攸关系统建模与验证",
+      "evidence": [
+        {
+          "url": "https://cs.pku.edu.cn/info/1087/2962.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://njzhan.github.io/",
+          "grade": "A"
+        },
+        {
+          "url": "https://ccf.org.cn/cncc2025/news_d_4237",
+          "grade": "A"
+        },
+        {
+          "url": "https://imai.whu.edu.cn/info/1141/10511.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://ccf.org.cn/web/html6/JBdetail.html?channelId=edc91b56e6434deaaa93216286847b60&CmsId=e21d551fffb740a294e375e037cf35b3&globalId=m1327239349280051200173648011978",
+          "grade": "A"
+        },
+        {
+          "url": "https://seisummerschool.github.io/2024/lectures.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0113",
+      "name": "胡瑞珍",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "深圳大学",
+      "position": "计算机与软件学院特聘教授、博士生导师；可视计算研究中心（VCC）",
+      "fields": [
+        "计算机图形学",
+        "三维环境建模与交互",
+        "智能几何建模",
+        "具身智能与机器人操作",
+        "三维视觉"
+      ],
+      "representative_works": [
+        "SIGGRAPH / ACM TOG 论文 20-30 余篇、累计论文 100+ 篇",
+        "三维几何建模与交互式设计系列工作"
+      ],
+      "awards": [
+        "国家优秀青年科学基金",
+        "广东省杰出青年基金",
+        "亚洲图形学学会（Asiagraphics）青年学者奖 2020（首位中国学者）",
+        "吴文俊人工智能优秀青年奖",
+        "ICRA 2026 最佳论文奖",
+        "CCF 技术发明一等奖"
+      ],
+      "domain_scope": "计算机图形学；三维环境建模与交互；智能几何建模；具身智能与机器人操作；三维视觉",
+      "evidence": [
+        {
+          "url": "https://csse.szu.edu.cn/pages/user/index?id=531",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0114",
+      "name": "徐凯",
+      "axis": "eng",
+      "track": "E5",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "中国科学院工业人工智能研究所",
+      "position": "研究员（2026-10 起）；曾任国防科技大学教授、普林斯顿大学访问学者、西蒙弗雷泽大学（SFU）客座教授",
+      "fields": [
+        "计算机图形学",
+        "三维视觉",
+        "具身智能",
+        "数字孪生",
+        "世界模型与仿真"
+      ],
+      "representative_works": [
+        "基座世界模型 PAIWorld（WorldArena 榜单登顶）",
+        "A 类论文 100+ 篇（SIGGRAPH 系列 27-29 篇）",
+        "三维感知与生成系列工作"
+      ],
+      "awards": [
+        "国家杰出青年科学基金",
+        "国家优秀青年科学基金",
+        "湖南省自然科学一等奖 2 项",
+        "CCF 自然科学一等奖 2 项",
+        "中国电子学会青年科学家奖",
+        "ICRA 2026 最佳论文奖"
+      ],
+      "domain_scope": "计算机图形学；三维视觉；具身智能；数字孪生；世界模型与仿真",
+      "evidence": [
+        {
+          "url": "https://www.ccf.org.cn/Media_list/adl/2026-10-28/944036.shtml",
+          "grade": "A"
+        },
+        {
+          "url": "https://kevinkaixu.net/group.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://cadcg2025.sdtbu.edu.cn/info/1013/1261.htm?_t=1773397809929",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0115",
+      "name": "谢吉宝",
+      "axis": "eng",
+      "track": "E6",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "阿里巴巴（Alibaba）",
+      "position": "Qoder 产品线技术副总裁、Qoder 资深技术专家；QoderWork & QoderCLI 负责人",
+      "fields": [
+        "AI Coding",
+        "代码智能体",
+        "通用工作智能体",
+        "Agent Runtime（Skill/连接器/MCP）",
+        "多层级记忆"
+      ],
+      "representative_works": [
+        "QoderWork",
+        "QoderCLI"
+      ],
+      "awards": [],
+      "domain_scope": "AI Coding；代码智能体；通用工作智能体；Agent Runtime（Skill/连接器/MCP）；多层级记忆",
+      "evidence": [
+        {
+          "url": "https://36kr.com/p/3909383997199489",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0116",
+      "name": "张克驰",
+      "axis": "eng",
+      "track": "E6",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "腾讯混元（Tencent Hunyuan）",
+      "position": "Agent 算法研究员；北京大学计算机学院博士（导师金芝、李戈）",
+      "fields": [
+        "代码智能体",
+        "代码大模型",
+        "智能化软件工程"
+      ],
+      "representative_works": [
+        "CodeAgent（ACL 2024）",
+        "SEAlign（ICSE 2026）",
+        "ToolCoder"
+      ],
+      "awards": [
+        "ICPC 2023 与 ICSE 2026 双 ACM SIGSOFT 杰出论文"
+      ],
+      "domain_scope": "代码智能体；代码大模型；智能化软件工程",
+      "evidence": [
+        {
+          "url": "https://dl.ccf.org.cn/albumList/8097524302596096",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0117",
+      "name": "梁广泰",
+      "axis": "eng",
+      "track": "E6",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "华为云（Huawei Cloud）",
+      "position": "CodeArts 工具技术创新 Lab 主任；北京大学计算机系博士（2014）",
+      "fields": [
+        "缺陷检测与修复",
+        "开源成分治理",
+        "代码智能生成/重构/移植",
+        "项目级研发智能体"
+      ],
+      "representative_works": [
+        "CodeArts Snap",
+        "PanGu-Coder"
+      ],
+      "awards": [
+        "CCF 杰出会员/软工专委常委",
+        "FSE 2021、ISTA 2023 杰出论文",
+        "专利 50+、论文 35+"
+      ],
+      "domain_scope": "缺陷检测与修复；开源成分治理；代码智能生成/重构/移植；项目级研发智能体",
+      "evidence": [
+        {
+          "url": "https://www.huaweicloud.com/lab/paas/home.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0118",
+      "name": "刘广",
+      "axis": "eng",
+      "track": "E6",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "北京智源人工智能研究院（BAAI）",
+      "position": "系统智能研究组负责人",
+      "fields": [
+        "AI for System",
+        "KernelGen 多芯片算子自动生成",
+        "大模型语料与指令数据"
+      ],
+      "representative_works": [
+        "悟道·天鹰 Aquila 系列",
+        "Infinity Instruct",
+        "CCI 语料库",
+        "Infinity-MM"
+      ],
+      "awards": [],
+      "domain_scope": "AI for System；KernelGen 多芯片算子自动生成；大模型语料与指令数据",
+      "evidence": [
+        {
+          "url": "https://www.ccf.org.cn/Focus/2026-06-10/902347.shtml",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0125",
+      "name": "David Silver",
+      "axis": "eng",
+      "track": "E7",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Google DeepMind（2013-2026）/ 伦敦大学学院（UCL）/ Ineffable Intelligence",
+      "position": "Principal Research Scientist，深度强化学习研究组负责人（DeepMind）；UCL 计算机科学教授；2026-01 离开 DeepMind，转任 Ineffable Intelligence（2025-11 创立于伦敦）董事/CEO",
+      "fields": [
+        "深度强化学习",
+        "基于仿真的搜索",
+        "计算机博弈（围棋 / 国际象棋 / 将棋 / 星际争霸 II）",
+        "规划与决策"
+      ],
+      "representative_works": [
+        "DQN（Nature 2015《Human-level control through deep reinforcement learning》）",
+        "AlphaGo（Nature 2016，4:1 胜李世石）",
+        "AlphaGo Zero（Nature 2017）",
+        "AlphaZero（Science 2017/2018）",
+        "AlphaStar（Nature 2019）",
+        "MuZero（Nature 2020）",
+        "Reward is Enough（AIJ 2021，与 Singh / Precup / Sutton）"
+      ],
+      "awards": [
+        "2019 ACM Prize in Computing",
+        "Royal Society Fellow（FRS，2021）",
+        "AAAI Fellow（2022）",
+        "2017 英国皇家工程院银质奖章",
+        "2018 IJCAI Marvin Minsky Medal",
+        "2017 Mensa Foundation Prize",
+        "Google Scholar 引用 30 万+、h-index 104"
+      ],
+      "domain_scope": "深度强化学习；基于仿真的搜索；计算机博弈（围棋 / 国际象棋 / 将棋 / 星际争霸 II）；规划与决策",
+      "evidence": [
+        {
+          "url": "https://awards.acm.org/acm-prize?33021b4f_page=3",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.aiwiki.ai/wiki/david_silver",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0126",
+      "name": "David Ha",
+      "axis": "eng",
+      "track": "E7",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Sakana AI（东京）",
+      "position": "联合创始人兼 CEO（2023-07 联合创立）；此前 Google Brain 东京研究团队负责人（Research Scientist，2016 起）、Stability AI 研究负责人（2022-10 起短暂任职）；更早高盛日本利率交易董事总经理（约 8 年）",
+      "fields": [
+        "复杂自组织系统",
+        "AI 自我演化",
+        "生成模型与 world models",
+        "进化计算",
+        "nature-inspired foundation models",
+        "多智能体编排"
+      ],
+      "representative_works": [
+        "Sketch-RNN（2017，与 Douglas Eck）",
+        "World Models（2018，与 Jürgen Schmidhuber；NeurIPS 2018《Recurrent World Models Facilitate Policy Evolution》）",
+        "Neuroevolution of Self-Interpretable Agents（2020）",
+        "The Sensory Neuron as a Transformer",
+        "Sakana 侧：The AI Scientist、Darwin Gödel Machine、ShinkaEvolve、AB-MCTS、Namazu LLM、Sakana Fugu（2026-06）"
+      ],
+      "awards": [
+        "TIME100 AI（2025）",
+        "Sakana AI 2025 年末 Series B 约 1.35 亿美元、估值 26.5 亿美元（日本最有价值初创之一之一）"
+      ],
+      "domain_scope": "复杂自组织系统；AI 自我演化；生成模型与 world models；进化计算；nature-inspired foundation models；多智能体编排",
+      "evidence": [
+        {
+          "url": "https://sakana.ai/company-info/",
+          "grade": "A"
+        },
+        {
+          "url": "https://sakana.ai/applied-team-intro/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0127",
+      "name": "钟钊",
+      "axis": "eng",
+      "track": "E7",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "华为技术有限公司",
+      "position": "AutoML 研究组 leader（2019 入职，华为天才少年最高档年薪 182-201 万元；公开报道未披露总监职级，故只记研究组 leader / 天才少年口径）",
+      "fields": [
+        "AutoML（自动化机器学习）",
+        "神经网络结构搜索（NAS）",
+        "自动数据增强",
+        "端到端像素级 AutoML 流水线",
+        "模式识别"
+      ],
+      "representative_works": [
+        "AutoML 大规模商用（2019-2021 支撑数千万台华为 Mate / P 系列机型）",
+        "端到端像素级 AutoML 流水线（建模复杂度下降约百倍）",
+        "对抗性自动数据增强（ICLR 2020）",
+        "CVPR 2018 口头报告",
+        "博士论文《深度神经网络结构：从人工设计到自动学习》"
+      ],
+      "awards": [
+        "华为天才少年最高档（2019 届，名单列第一）",
+        "CVPR 2018 口头报告",
+        "ICLR 2020 论文"
+      ],
+      "domain_scope": "AutoML（自动化机器学习）；神经网络结构搜索（NAS）；自动数据增强；端到端像素级 AutoML 流水线；模式识别",
+      "evidence": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_15602472",
+          "grade": "B"
+        },
+        {
+          "url": "https://m.thepaper.cn/newsDetail_forward_15565589",
+          "grade": "B"
+        },
+        {
+          "url": "http://m.toutiao.com/group/7034846970028294664/",
+          "grade": "B"
+        },
+        {
+          "url": "http://m.toutiao.com/group/6718138330631897612/",
+          "grade": "B"
+        },
+        {
+          "url": "https://m.thepaper.cn/newsDetail_forward_31901906",
+          "grade": "B"
+        }
+      ],
+      "evidence_grade": "B",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0128",
+      "name": "Carlos Guestrin",
+      "axis": "eng",
+      "track": "E7",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "斯坦福大学（Stanford University）",
+      "position": "计算机科学系 Fortinet Founders Professor；Stanford HAI Senior Fellow；此前华盛顿大学（UW）亚马逊机器学习讲席教授（2012-2021）、苹果公司机器学习与 AI 高级总监（2016-2021）、卡内基梅隆大学（CMU）Finmeccanica 副教授（2004-2012）；Turi（原 GraphLab / Dato）联合创始人；OctoML.ai 技术顾问",
+      "fields": [
+        "机器学习",
+        "机器学习系统与分布式计算",
+        "可解释性（LIME）",
+        "关系型基础模型",
+        "大模型对齐与可验证性",
+        "图模型与概率推理"
+      ],
+      "representative_works": [
+        "XGBoost",
+        "LIME",
+        "Apache TVM",
+        "MXNet",
+        "Turi Create",
+        "GraphLab / PowerGraph",
+        "SFrame",
+        "GraphChi"
+      ],
+      "awards": [
+        "IJCAI Computers and Thought Award",
+        "PECASE（美国总统青年科学家与工程师奖）",
+        "ONR Young Investigator Award",
+        "NSF CAREER Award",
+        "Sloan Fellowship",
+        "IBM Faculty Fellowship",
+        "2008 Popular Science Brilliant 10"
+      ],
+      "domain_scope": "机器学习；机器学习系统与分布式计算；可解释性（LIME）；关系型基础模型；大模型对齐与可验证性；图模型与概率推理",
+      "evidence": [
+        {
+          "url": "https://profiles.stanford.edu/carlos-guestrin?releaseVersion=10.2.0",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.cs.stanford.edu/people/carlos-guestrin",
+          "grade": "A"
+        },
+        {
+          "url": "https://openreview.net/profile?id=%7ECarlos_Guestrin1",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0130",
+      "name": "梅宏",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "北京大学",
+      "position": "中国科学院院士（2011）、发展中国家科学院院士、欧洲科学院外籍院士、ACM / CCF / IEEE Fellow；高可信软件技术教育部重点实验室（北京大学）主任；北京大学信息科学与技术学部主任；军事科学院副院长（2019 后）；CCF 第十二届理事长（2019-10-20 当选）、中国科技伦理学会首任理事长",
+      "fields": [
+        "软件工程",
+        "系统软件",
+        "构件化中间件",
+        "网构软件（Internetware）",
+        "软件体系结构（SA / ABC）与运行时体系结构（RSA）",
+        "云-端融合资源反射与互操作"
+      ],
+      "representative_works": [
+        "网构软件 Internetware 理论体系",
+        "构件化中间件与软件体系结构 ABC（基于构件的软件构建方法）",
+        "云-端融合系统的资源反射机制与互操作",
+        "高可信软件技术教育部重点实验室建设"
+      ],
+      "awards": [
+        "2018 年度国家技术发明一等奖（第一完成人）",
+        "国家自然科学二等奖",
+        "何梁何利科学与技术进步奖",
+        "2022 陈嘉庚信息技术科学奖",
+        "IEEE CS Technical Achievement Award",
+        "2026-07-14 入选首届 ACM SIGSOFT 软件工程名人堂"
+      ],
+      "domain_scope": "软件工程；系统软件；构件化中间件；网构软件（Internetware）；软件体系结构（SA / ABC）与运行时体系结构（RSA）；云-端融合资源反射与互操作",
+      "evidence": [
+        {
+          "url": "https://www.pku.edu.cn/detail/453.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.pku.edu.cn/info/1263/6200.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.pku.edu.cn/xkjs/yjjg/rgs.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.sjtu.edu.cn/zmxy-xsj/661.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0131",
+      "name": "何积丰",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "华东师范大学",
+      "position": "中国科学院院士（2005）、华东师范大学终身教授、软件学院创院院长；国家可信嵌入式软件工程技术研究中心首席科学家、上海市高可信计算重点实验室主任；联合国大学澳门国际软件技术研究所（UNU/IIST）高级研究员（1998-2005）；牛津大学客座教授/高级研究员（1984-1998）",
+      "fields": [
+        "程序统一理论（UTP）",
+        "数据精化理论",
+        "形式化方法与可信软件",
+        "嵌入式与混成系统",
+        "程序设计方法学"
+      ],
+      "representative_works": [
+        "Unifying Theories of Programming（UTP，与 Tony Hoare 共同开创的学派）",
+        "数据精化完备理论（程序分解算子 + 上下仿真映照对，被 B 方法 / Z 方法采用并成为 Atelier B 核心技术）",
+        "英文专著 2 部、论文 160+ 篇"
+      ],
+      "awards": [
+        "中国科学院院士（2005）",
+        "2019 年度上海市科技进步特等奖（第一完成人，2020-05-19 颁）",
+        "2013 上海市科技功臣",
+        "国家自然科学基金委可信软件基础研究重大研究计划首席科学家（2008-01 起）"
+      ],
+      "domain_scope": "程序统一理论（UTP）；数据精化理论；形式化方法与可信软件；嵌入式与混成系统；程序设计方法学",
+      "evidence": [
+        {
+          "url": "https://www.ecnu.edu.cn/info/1194/53304.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://tclab.ecnu.edu.cn/kydw/list.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.sei.ecnu.edu.cn/8a/36/c33170a363062/page.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://xxgk.ecnu.edu.cn/b4/cc/c11719a373964/page.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.ecnu.edu.cn/info/1095/7986.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0132",
+      "name": "赵建华",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "南京大学",
+      "position": "计算机科学与技术系教授、博士生导师（1971 年生）；教育部新世纪优秀人才（2005）；南京大学软件工程组（SEG）成员；UNU/IIST 澳门（1997-09 至 1998-10）、加拿大 Calgary 大学访问学者",
+      "fields": [
+        "形式化方法",
+        "模型检验",
+        "数据精化",
+        "程序设计语言",
+        "代码验证与分析",
+        "实时与混成系统模型检验"
+      ],
+      "representative_works": [
+        "循环摘要自动生成方法与验证工具 Accumulator（《遍历常用数据结构的循环摘要的自动生成方法及其应用》）",
+        "并发实时系统自动验证系列（论文 40+ 篇载 Formal Aspects of Computing / JLAP / The Computer Journal / IPL / JCST / LNCS / ICSE / ISSTA）"
+      ],
+      "awards": [
+        "1998 教育部科技进步二等奖",
+        "2003 教育部科技进步二等奖",
+        "2005 教育部新世纪优秀人才",
+        "江苏省青蓝工程学术骨干"
+      ],
+      "domain_scope": "形式化方法；模型检验；数据精化；程序设计语言；代码验证与分析；实时与混成系统模型检验",
+      "evidence": [
+        {
+          "url": "https://keysoftlab.nju.edu.cn/1599/list.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://seg.nju.edu.cn/uploadPublication/copyright/116-1973877199.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "https://seg.nju.edu.cn/news.action?newsid=109",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.jos.org.cn/jos/article/abstract/5219",
+          "grade": "A"
+        },
+        {
+          "url": "https://m.baike.com/wiki/%E8%B5%B5%E5%BB%BA%E5%8D%8E/3286115",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0133",
+      "name": "谢涛",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "北京大学",
+      "position": "讲席教授（2019 起）、计算机学院软件科学与工程系主任、高可信软件技术教育部重点实验室（北京大学）副主任、北京大学信息技术高等研究院数据驱动软件开发实验室主任；复旦大学先进计算系统研究院院长；欧洲科学院外籍院士（2022）；ACM / IEEE / AAAS / CCF 会士",
+      "fields": [
+        "软件工程",
+        "操作系统与系统软件",
+        "软件安全",
+        "可信智能与 AI 安全",
+        "RISC-V 与算力生态",
+        "软件解析学（Software Analytics）",
+        "智能化软件工程"
+      ],
+      "representative_works": [
+        "灵玑 OS / TileLang / 星绽 等开源系统",
+        "Pex 及其在 Visual Studio 企业版中的 IntelliTest 落地",
+        "TSE 2018 年度最佳论文、ASE 2021 最有影响力论文"
+      ],
+      "awards": [
+        "包揽 ACM SIGSOFT 三大奖（杰出研究奖 + 有影响力教育工作者奖 + 杰出服务奖）——全球第三位、北美之外首位大满贯",
+        "2026-07-14 入选首届 ACM SIGSOFT 软件工程名人堂",
+        "科学探索奖",
+        "国家海外杰出青年科学基金",
+        "美国 NSF CAREER Award"
+      ],
+      "domain_scope": "软件工程；操作系统与系统软件；软件安全；可信智能与 AI 安全；RISC-V 与算力生态；软件解析学（Software Analytics）；智能化软件工程",
+      "evidence": [
+        {
+          "url": "https://cs.pku.edu.cn/info/1084/1713.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.pku.edu.cn/sse/info/1005/1012.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://taoxiease.github.io/biocn.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://cs.pku.edu.cn/info/1264/5440.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://hcst.pku.edu.cn/info/1029/1633.htm",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0134",
+      "name": "王戟",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "国防科技大学",
+      "position": "计算机学院研究员、博士生导师（1969-11 生，上海人，中共党员）；软件工程一级学科学术带头人；国家杰出青年科学基金（2007）、长江学者特聘教授；非院士（公开材料中的中国科学院院士为王怀民，系其同事）",
+      "fields": [
+        "高可信软件技术",
+        "软件工程",
+        "程序分析与验证",
+        "形式化方法",
+        "军用软件与国防 973 技术"
+      ],
+      "representative_works": [
+        "2000 年提出高可信软件技术概念；2003 年论文《高可信软件工程技术》（我国该领域最早系统性论文）",
+        "国内首开《高可信软件技术》研究生课程",
+        "论文 100+ 篇，培养硕博 120 余人"
+      ],
+      "awards": [
+        "2026-07-30 中央宣传部授予时代楷模称号",
+        "2025 全国自强模范",
+        "国家科技进步二等奖",
+        "军事科学技术一等奖",
+        "国家杰出青年科学基金（2007）",
+        "长江学者特聘教授",
+        "家庭获全国文明家庭"
+      ],
+      "domain_scope": "高可信软件技术；软件工程；程序分析与验证；形式化方法；军用软件与国防 973 技术",
+      "evidence": [
+        {
+          "url": "https://www.nudt.edu.cn/rwfc/4b8433c9fc6a4df58e30433b5243499b.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.nudt.edu.cn/xwgg/kdyw/6262763f518747d59364c9997ff7779b.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.nudt.edu.cn/xwgg/kydt/f499cb76a2ee48c1958ec280eb1d932b.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.nudt.edu.cn/xwgg/kdyw/288173ad01254211a3f14e363dc409ea.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.nudt.edu.cn/press/gywm/xydt/a0e4faa4926447fb820744b0ffa108b3.htm",
+          "grade": "A"
+        },
+        {
+          "url": "http://cnews.chinadaily.com.cn/a/202607/30/WS6a6c54ada310d709c2fc0dba.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0135",
+      "name": "张亚勤",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "清华大学智能产业研究院（AIR）",
+      "position": "清华大学智能科学讲席教授、AIR 创始院长/院长（2020 起）；中国工程院外籍院士、美国艺术与科学院院士、澳大利亚国家工程院外籍院士、欧亚科学院院士、美国国家发明院（NAI）院士、CAAI 会士；IEEE Fellow（1997，31 岁，史上最年轻）；历任微软全球资深副总裁 / 微软中国董事长 / 微软亚洲研究院首任院长（1999-2014）、百度总裁（2014-09 至 2019-10）",
+      "fields": [
+        "数字视频与多媒体",
+        "人工智能与机器学习",
+        "云计算与移动/嵌入式系统",
+        "互联网服务",
+        "智能交通与自动驾驶"
+      ],
+      "representative_works": [
+        "Apollo 自动驾驶开放平台（百度时期发起，任全球理事长）",
+        "智慧交通 / 智慧物联 / 智慧医疗 / 大数据智能系列产业化",
+        "论文 500+ / 588 篇（两处官网口径）、美国专利 60+ / 62 项、专著 11 / 13 本（含合著）"
+      ],
+      "awards": [
+        "IEEE 技术先锋奖（2004）",
+        "IEEE 最佳论文奖 4 次",
+        "全球高被引学者、全球顶尖 100 计算机科学家",
+        "达沃斯 WEF 人工智能委员会委员、未来交通指导委员会唯一中国委员",
+        "九种 IEEE 期刊主编/编委"
+      ],
+      "domain_scope": "数字视频与多媒体；人工智能与机器学习；云计算与移动/嵌入式系统；互联网服务；智能交通与自动驾驶",
+      "evidence": [
+        {
+          "url": "https://air.tsinghua.edu.cn/gyair/csyz.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.tsinghua.edu.cn/info/1166/93898.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.cs.tsinghua.edu.cn/info/1138/3904.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://air.tsinghua.edu.cn/en/info/1044/1172.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://air.tsinghua.edu.cn/airtd/yjtd/js_yjy.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://air.tsinghua.edu.cn/en/fj/2022-AIRxuanchuan.pdf",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0136",
+      "name": "沈向洋",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "清华大学高等研究院 / 香港科技大学 / 粤港澳大湾区数字经济研究院（IDEA）",
+      "position": "清华大学高等研究院双聘教授（2005 首聘、2020-03-05 续聘）；香港科技大学校董会主席（2023-03 起）；IDEA 研究院（深圳）创始理事长；News Break 董事长；美国国家工程院外籍院士（2017）、英国皇家工程院外籍院士（2018）、IEEE Fellow、ACM Fellow；微软全球执行副总裁（2013-2019，主管技术与研究；2016 起兼 AI & Research 执行副总裁），微软亚洲研究院第三任院长兼首席科学家（2004）",
+      "fields": [
+        "计算机视觉",
+        "计算机图形学",
+        "人机交互",
+        "统计学习与模式识别",
+        "机器人",
+        "自然语言理解与对话式 AI",
+        "负责任 AI"
+      ],
+      "representative_works": [
+        "微软亚洲研究院（MSRA）体系创建与领导（1998/1999 参与创立）",
+        "Bing 与微软 AI & Research 全球研发体系（2007-2019）",
+        "论文 100+ 篇、美国专利 50+ 项",
+        "2005 起为清华培养 18 位计算机博士"
+      ],
+      "awards": [
+        "美国国家工程院外籍院士（2017）",
+        "英国皇家工程院外籍院士（2018）",
+        "2011 全美亚裔年度杰出工程师奖",
+        "2014 微软年度技术领袖奖",
+        "IEEE Fellow、ACM Fellow"
+      ],
+      "domain_scope": "计算机视觉；计算机图形学；人机交互；统计学习与模式识别；机器人；自然语言理解与对话式 AI；负责任 AI",
+      "evidence": [
+        {
+          "url": "https://www.tsinghua.edu.cn/info/1177/25284.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.tsinghua.edu.cn/info/1002/82247.htm",
+          "grade": "A"
+        },
+        {
+          "url": "http://people.ias.tsinghua.edu.cn/__local/C/64/74/46BD2857F12ED5902A5A20A3B05_50B1CCC9_1CE7A9.pdf",
+          "grade": "A"
+        },
+        {
+          "url": "http://m.toutiao.com/group/6800654809230737927/",
+          "grade": "A"
+        },
+        {
+          "url": "http://www.shturl.cc/b70bf1449cbf3f43bb06e8f4b63c5e32",
+          "grade": "A"
+        },
+        {
+          "url": "https://m.baike.com/wiki/%E6%B2%88%E5%90%91%E6%B4%8B/262780",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0137",
+      "name": "刘铁岩",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "清华大学智能产业研究院（AIR）",
+      "position": "清华 AIR 教授/副院长（另有微软亚洲研究院副院长口径并存，2021 前后转入 AIR）；IEEE Fellow、ACM Distinguished Member；卡内基梅隆大学客座教授、诺丁汉大学荣誉教授、中国科大 / 中山大学 / 南开大学博士生导师；2003 年加入微软亚洲研究院（多媒体信号处理到互联网搜索与挖掘）",
+      "fields": [
+        "机器学习",
+        "信息检索",
+        "数据挖掘",
+        "排序学习（Learning to Rank）",
+        "计算广告学",
+        "算法博弈论",
+        "深度学习与强化学习",
+        "分布式学习",
+        "神经机器翻译",
+        "AI for Science"
+      ],
+      "representative_works": [
+        "Springer 首部排序学习英文专著（华人作者十大畅销书）",
+        "LightGBM / LightLDA / Multiverso / DMTK / Graph Engine 开源（累计数万星）",
+        "中英新闻翻译达人类专家水平；WMT 2019 摘 8 项冠军",
+        "与清华电子系张旭东共同开设《高等机器学习》（48 学时、15 位老师）",
+        "论文百余篇、被引万余次，多次最佳/最高引用论文奖"
+      ],
+      "awards": [
+        "IEEE Fellow",
+        "ACM Distinguished Member",
+        "CCF 杰出演讲者",
+        "WWW / SIGIR / KDD / NeurIPS / ICML / AAAI / ACL 会议主席或领域主席",
+        "ACM TOIS / TWEB 副主编"
+      ],
+      "domain_scope": "机器学习；信息检索；数据挖掘；排序学习（Learning to Rank）；计算广告学；算法博弈论；深度学习与强化学习；分布式学习；神经机器翻译；AI for Science",
+      "evidence": [
+        {
+          "url": "https://air.tsinghua.edu.cn/info/1007/1360.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.tsinghua.edu.cn/info/1660/32805.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.ee.tsinghua.edu.cn/info/1076/2734.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://qzc.tsinghua.edu.cn/info/1192/2535.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.chinaooc.com.cn/course/630fe43e325d39c27c417d59",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0138",
+      "name": "胡瀚",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "Winverse（创始人兼 CEO）",
+      "position": "2026 年夏创立 Winverse（DeepSeek/梁文锋领投数千万美元，估值 27 亿元）并任 CEO；此前腾讯混元杰出科学家（2023-12 入职，另有 2025 年年初加入口径并存；负责视觉-语言模型 VLM 与具身智能基础模型团队，曾兼混元语言大模型技术负责人、组建混元语音团队，向姚顺雨汇报）；微软亚洲研究院视觉计算组首席研究员/研究经理（2016-12 起）；百度深度学习研究院（IDL）",
+      "fields": [
+        "基本视觉建模",
+        "视觉自监督学习",
+        "视觉-语言联合表征",
+        "VLM 与具身智能基础模型",
+        "世界模型"
+      ],
+      "representative_works": [
+        "Swin Transformer（共同第一作者兼唯一通讯作者，ICCV 2021 马尔奖）",
+        "Swin V2",
+        "SimMIM",
+        "PixPro",
+        "关系网络（Relation Networks）系列",
+        "可变形卷积（Deformable ConvNets，核心贡献者）"
+      ],
+      "awards": [
+        "ICCV 2021 马尔奖（Best Paper，Swin Transformer）",
+        "2022 MIT TR35 中国区",
+        "2016 CAAI 优秀博士学位论文",
+        "CVPR 2021 / 2022 领域主席"
+      ],
+      "domain_scope": "基本视觉建模；视觉自监督学习；视觉-语言联合表征；VLM 与具身智能基础模型；世界模型",
+      "evidence": [
+        {
+          "url": "https://36kr.com/p/4024226478903430",
+          "grade": "A"
+        },
+        {
+          "url": "https://36kr.com/p/4024117944242055",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.techbeat.net/grzytrkj?id=191",
+          "grade": "A"
+        },
+        {
+          "url": "https://cg.cs.tsinghua.edu.cn/jittor/news/2021-12-30-13-45-00-00-6rd-forum/",
+          "grade": "A"
+        },
+        {
+          "url": "http://m.toutiao.com/group/7216733653911814711/",
+          "grade": "A"
+        },
+        {
+          "url": "http://m.toutiao.com/group/7696749555961889280/",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0139",
+      "name": "万劲波",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "B",
+      "institution": "中国科学院科技战略咨询研究院",
+      "position": "研究员、博士生导师；中国科学院大学公共政策与管理学院教授；中国科学院学部咨询研究支撑中心执行主任",
+      "fields": [
+        "创新发展战略与预见",
+        "科技创新治理与政策",
+        "科技智库研究",
+        "中长期科技发展规划"
+      ],
+      "representative_works": [
+        "《创新发展的战略与政策》",
+        "《创新发展的战略预见》",
+        "主持国家软科学研究计划重大项目、国家十三五/十四五及 2021-2035 中长期科技发展规划研究重大课题、发改委重大问题软科学研究等 10 余项"
+      ],
+      "awards": [
+        "中国科学院科技战略咨询研究院研究员（智库序列）",
+        "中国科学学与科技政策研究会理事",
+        "中国科学技术法学会理事",
+        "中国软科学研究会常务理事"
+      ],
+      "domain_scope": "创新发展战略与预见；科技创新治理与政策；科技智库研究；中长期科技发展规划",
+      "evidence": [
+        {
+          "url": "http://www.casisd.cn/zkcg/zjsd/202604/t20260414_8185316.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://casisd.cas.cn/zkcg/zjsd/202611/t20261112_8308696.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://news.qq.com/rain/a/20220128A05Y4300",
+          "grade": "A"
+        },
+        {
+          "url": "http://theory.people.com.cn/n1/2026/0226/c40531-40670263.html",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    },
+    {
+      "person_id": "P-0140",
+      "name": "王怀民",
+      "axis": "eng",
+      "track": "E8",
+      "bucket": "工",
+      "team": "铸骨队",
+      "master_confidence": "A",
+      "institution": "国防科技大学",
+      "position": "计算机学院教授（原副院长；2017-07 起任副校长兼教育长）；中国科学院院士（2019 年当选）、CCF 会士；CCF 开源发展委员会主任委员、中国软件行业协会理事长、第十四届全国政协委员",
+      "fields": [
+        "面向网络的分布计算",
+        "虚拟计算环境",
+        "软件资源共享与协同生产",
+        "开源创新服务与群体化软件开发"
+      ],
+      "representative_works": [
+        "分布计算软件平台",
+        "面向互联网的虚拟计算环境",
+        "可信的国家软件资源共享与协同生产环境",
+        "开源创新服务平台 Trustie"
+      ],
+      "awards": [
+        "中国科学院院士（2019）",
+        "国家科技进步特等奖 1 项",
+        "国家科技进步二等奖 2 项（第一完成人，含 2012 面向互联网计算的虚拟计算环境）",
+        "国家技术发明二等奖 1 项（第一完成人，2015 基于网络的软件开发群体化方法及核心技术）",
+        "国家教学成果二等奖 2 项",
+        "2006 国家杰出青年科学基金、长江学者",
+        "科技创新 2030 新一代人工智能重大项目负责人"
+      ],
+      "domain_scope": "面向网络的分布计算；虚拟计算环境；软件资源共享与协同生产；开源创新服务与群体化软件开发",
+      "evidence": [
+        {
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201911/t20191121_4724699.html",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.ccf.org.cn/Media_list/cncc/2026-10-09/940624.shtml",
+          "grade": "A"
+        },
+        {
+          "url": "https://www.nju.edu.cn/ysl/info/1002/7401.htm",
+          "grade": "A"
+        },
+        {
+          "url": "https://conf.ccf.org.cn/web/html7/JBdetail.html?channelId=fd8a5c6ded4b457da55a8fc7b4ea3068&CmsId=0d717ad625c1434e826294cb72b825b0&globalId=m9415735160866119681644530219825",
+          "grade": "A"
+        }
+      ],
+      "evidence_grade": "A",
+      "verified_at": "2026-11-30",
+      "status": "verified"
+    }
+  ],
+  "pending": []
+}

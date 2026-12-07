@@ -1,0 +1,165 @@
+{
+  "ticket": "DAILY_GATE_20261130",
+  "task_id": "14761733914370",
+  "task_name": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-11-30 09:14:12",
+  "workdir": "F:\\doubaowork\\holoaeon",
+  "environment": {
+    "device_name": "WIN-PIB9JHIKQ43",
+    "env_id": "client:1044603:1976275916818668",
+    "os": "windows",
+    "shell": "PowerShell (pwsh)",
+    "python": "3.13.16"
+  },
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "git_head_short": "957e340",
+  "git_head_subject": "V104: 方剂速查手册1331x1331插件落地(fangji_speedlook_pack)+SUMS复归441+门禁全绿(v3 34/34, v44 13/13, 五地零漂移, claims PASS)",
+  "git_dirty_lines_after": 12,
+  "git_dirty_note": "9 项为 V104 跑测残留未跟踪日志（reports/_*.log）；另 3 项 M 为闸①/预检探针重写产物 reports/gate_fusion_v4.json、reports/asset_census.json、reports/ci_preflight.json（生成物，非源码改动）",
+  "spec_doc_version": "0.9.104",
+  "gate_json_doc_version": "0.9.3",
+  "gate_json_note": "doc_version 字段长期为固定常量 0.9.3，与 spec.py DOC_VERSION=0.9.104 不一致（历史延续，非本轮新增）",
+  "verdict": "GREEN",
+  "verdict_note": "七闸全绿；写入口径（32/32、单测 34 OK）与实测口径（34/34、2444 tests OK）不一致，按 criteria_drift 如实记录，未降级判定",
+  "gates": [
+    {
+      "id": "g1",
+      "name": "v3_gate 融合维表闸",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 34,
+      "total": 34,
+      "exit_code": 0,
+      "seconds": 4.0,
+      "verdict": "GREEN",
+      "note": "A1 维度锁 25/47/9 ok=true；failed=[]；verdict=PASS"
+    },
+    {
+      "id": "g2",
+      "name": "全量单测",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 2444,
+      "total": 2444,
+      "exit_code": 0,
+      "seconds": 77.36,
+      "verdict": "GREEN",
+      "note": "Ran 2444 tests in 75.944s -> OK（0 失败；11-29 的 PHC-2025 pin 漂移已由 V104 修好）"
+    },
+    {
+      "id": "g3",
+      "name": "launch_local selftest",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 25,
+      "total": 25,
+      "exit_code": 0,
+      "seconds": 0.34,
+      "verdict": "GREEN",
+      "note": "G1..G25 全 PASS，末行 ==> 25/25"
+    },
+    {
+      "id": "g4",
+      "name": "技能矩阵自检",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "exit_code": 0,
+      "seconds": 0.37,
+      "verdict": "GREEN",
+      "note": "selftest groups=17 passed=17 ok=true；matrix_id=SG-MATRIX-SKILL-HOLOAEON-V3.0；runtime.mount mounted=12"
+    },
+    {
+      "id": "g5",
+      "name": "红线扫描",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": null,
+      "total": null,
+      "exit_code": 0,
+      "seconds": 0.54,
+      "verdict": "GREEN",
+      "note": "扫描文件数 162 / 结果：干净（零违规）；（该闸无 passed 键）",
+      "scanned_files": 162
+    },
+    {
+      "id": "g6",
+      "name": "融合升级包校验",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "exit_code": 0,
+      "seconds": 0.24,
+      "verdict": "GREEN",
+      "note": "结果：17/17 全绿；快照锁 {agents:25, skills:47, packs:9}；总工时 15.0 人天；12→17 mapped=12/pending=5"
+    },
+    {
+      "id": "g7",
+      "name": "IVSA 开源发布自检",
+      "cmd": "python main.py",
+      "passed": 21,
+      "total": 21,
+      "exit_code": 0,
+      "seconds": 1.14,
+      "verdict": "GREEN",
+      "note": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "workdir": "F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa"
+    }
+  ],
+  "failures": [],
+  "exception_summary": [
+    "无失败项；七闸 exit_code 全 0",
+    "口径差异①：任务书写 l v3_gate 32/32，实测 34/34（32 为 V18 世代旧锚点，34 为当前 V4 维表）",
+    "口径差异②：任务书写 l 单测 34 OK，实测 Ran 2444 tests -> OK（34 为闸项数误记，非测试数）",
+    "闸⑤ 无 passed 键，票据以 passed=None + scanned_files=162 记录",
+    "闸② 11-29 的 PHC-2025 source_sha16 漂移（9efd4ca52667efd2 vs 实际 08c5fffdd26e0d4b）本轮已消失，2444 tests 全 OK，与 HEAD 957e340 自述 claims PASS 一致"
+  ],
+  "acceptance_check": {
+    "as_written_in_task": {
+      "g1_v3_gate": "32/32",
+      "g2_unittest": "34 OK",
+      "g3_selftest": "25/25",
+      "g4_skill_matrix": "passed=17",
+      "g5_redline": "零违规",
+      "g6_fusion": "17/17",
+      "g7_ivsa": "21/21"
+    },
+    "as_measured": {
+      "g1_v3_gate": "34/34 PASS",
+      "g2_unittest": "Ran 2444 tests, OK (0 failures)",
+      "g3_selftest": "25/25",
+      "g4_skill_matrix": "passed=17/17",
+      "g5_redline": "162 文件，零违规",
+      "g6_fusion": "17/17",
+      "g7_ivsa": "21/21"
+    },
+    "a1_dimension_lock": {
+      "agents": 25,
+      "packs": 9,
+      "skills": 47
+    },
+    "a1_dimension_lock_matches": true,
+    "green_dimensions_intact": true,
+    "drift": false,
+    "criteria_drift": true,
+    "criteria_drift_note": "闸本体与维度锁全绿；仅任务书字面计数（32/32、34 OK）与仓库当前真值（34/34、2444 tests）不符，属历史口径遗留",
+    "coverage": "7/7 闸实跑，无跳闸、无空跑"
+  },
+  "counts_delta": {
+    "vs_20261129": {
+      "unittest_tests": "2415 -> 2444 (+29)",
+      "redline_files": "160 -> 162 (+2)",
+      "sums_lines": "441（与 11-30 开工基线一致）",
+      "reports_count": "225（与开工基线一致）",
+      "dirty": "0 -> 12（生成物/日志，非源码）"
+    }
+  },
+  "timings_total_seconds": 83.99,
+  "notes": [
+    "全部只读执行：未改代码、未 git push、未自动准入",
+    "闸① 按任务书重写 reports/gate_fusion_v4.json（7771B / 2026-11-30 09:11:22），此为闸本身产物",
+    "额外探针披露：为核对 SUMS 曾执行一次 scripts/ci_preflight.py，重写 reports/ci_preflight.json 与 reports/asset_census.json（生成物）；如需复原可经人工授权 git checkout -- reports/ci_preflight.json reports/asset_census.json",
+    "B7 准入与人工签字不在本票据授权范围；本票据仅作观测凭证"
+  ],
+  "evidence_class_note": "全部 evidence_class=simulated；仿真≠证明，碳基终裁"
+}

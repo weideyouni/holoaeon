@@ -1,0 +1,178 @@
+{
+  "schema": "YUAN-POLISAEON-COUPLING-RECEIPT/1.0",
+  "as_of": "2026-12-04T21:56:56",
+  "base": "holoaeon",
+  "sibling": "polisaeon",
+  "verdict": "PASS",
+  "doctor": {
+    "schema": "YUAN-POLISAEON-BRIDGE/1.0",
+    "check": "doctor",
+    "ok": true,
+    "root": "F:\\doubaowork\\polisaeon",
+    "repo_exists": true,
+    "package_exists": true,
+    "entry_exists": true,
+    "entry_path": "F:\\doubaowork\\polisaeon\\data\\PROJECT_ENTRY_POLISAEON.json",
+    "head": "d86f7f9f64e293cd7ed3f137104873f7f055737d",
+    "head_expected": "d86f7f9f64e293cd7ed3f137104873f7f055737d",
+    "head_key": "head_20261130",
+    "head_match": true,
+    "working_tree_clean": true,
+    "entry_readback": {
+      "project": "polisaeon",
+      "project_cn": "智慧城邦矩阵（贵港市智能化引擎赋能工程）",
+      "version": "0.1.0",
+      "batch": "PA-V1",
+      "series": "PA",
+      "open_source": null,
+      "relation": "holoaeon"
+    }
+  },
+  "metrics": {
+    "schema": "YUAN-POLISAEON-BRIDGE/1.0",
+    "check": "metrics",
+    "ok": true,
+    "repo_name": "polisaeon",
+    "repo_cn": "智慧城邦矩阵",
+    "version": "0.3.0",
+    "axes": [
+      {
+        "code": "G",
+        "name": "政府",
+        "seats": 36,
+        "prefix": "G"
+      },
+      {
+        "code": "E",
+        "name": "企业",
+        "seats": 24,
+        "prefix": "E"
+      },
+      {
+        "code": "L",
+        "name": "民生",
+        "seats": 24,
+        "prefix": "L"
+      }
+    ],
+    "total_seats": 84,
+    "chains": 6,
+    "batches": 3,
+    "clusters": 5,
+    "p0_count": 12,
+    "polis_grid": 1331,
+    "entities": 111,
+    "halls": 15,
+    "seats": 84,
+    "fragments": 111
+  },
+  "gates": {
+    "schema": "YUAN-POLISAEON-BRIDGE/1.0",
+    "check": "gates",
+    "ok": true,
+    "gate_rows": {
+      "polis_core": {
+        "total": 36,
+        "passed": 36,
+        "failed": 0,
+        "verdict": "PASS"
+      },
+      "flower_seed": {
+        "total": 30,
+        "passed": 30,
+        "failed": 0,
+        "verdict": "PASS"
+      },
+      "city_tensor": {
+        "total": 24,
+        "passed": 24,
+        "failed": 0,
+        "verdict": "PASS"
+      },
+      "scene_graph": {
+        "total": 23,
+        "passed": 23,
+        "failed": 0,
+        "verdict": "PASS"
+      },
+      "voxel_cube": {
+        "total": 19,
+        "passed": 19,
+        "failed": 0,
+        "verdict": "PASS"
+      },
+      "bayes_modules": {
+        "total": 27,
+        "passed": 27,
+        "failed": 0,
+        "verdict": "PASS"
+      },
+      "bayes_kernel": {
+        "total": 22,
+        "passed": 22,
+        "failed": 0,
+        "verdict": "PASS"
+      },
+      "meridian_all": {
+        "total": 82,
+        "passed": 82,
+        "failed": 0,
+        "verdict": "PASS"
+      }
+    },
+    "meridian_all": {
+      "batch": "PA-V1",
+      "total": 82,
+      "passed": 82,
+      "failed": 0,
+      "verdict": "PASS",
+      "parts": {
+        "polis_core": {
+          "total": 36,
+          "passed": 36,
+          "failed": 0,
+          "verdict": "PASS"
+        },
+        "flower_seed": {
+          "total": 30,
+          "passed": 30,
+          "failed": 0,
+          "verdict": "PASS"
+        },
+        "mech_registry": {
+          "total": 6,
+          "passed": 6,
+          "failed": 0,
+          "verdict": "PASS"
+        },
+        "fragments": {
+          "total": 7,
+          "passed": 7,
+          "failed": 0,
+          "verdict": "PASS"
+        },
+        "injection": {
+          "total": 3,
+          "passed": 3,
+          "failed": 0,
+          "verdict": "PASS"
+        }
+      }
+    }
+  },
+  "tests": {
+    "schema": "YUAN-POLISAEON-BRIDGE/1.0",
+    "check": "tests",
+    "ok": true,
+    "rc": 0,
+    "ran": "Ran 123 tests in 0.098s",
+    "ok_line": true,
+    "tail": [
+      "",
+      "OK"
+    ]
+  },
+  "boundary": "read-only toward polisaeon（不写/不提交/不推送对端仓）",
+  "seal": "潮起开门，潮落闭嘴",
+  "signature": "桃花庵出品"
+}

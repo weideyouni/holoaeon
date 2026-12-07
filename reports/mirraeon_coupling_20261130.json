@@ -1,0 +1,207 @@
+{
+  "schema": "YUAN-MIRRAEON-COUPLING-RECEIPT/1.0",
+  "as_of": "2026-11-30T18:31:52",
+  "base": "holoaeon",
+  "sibling": "mirraeon",
+  "verdict": "PASS",
+  "doctor": {
+    "schema": "YUAN-MIRRAEON-BRIDGE/1.0",
+    "check": "doctor",
+    "ok": true,
+    "root": "F:\\doubaowork\\mirraeon",
+    "repo_exists": true,
+    "package_exists": true,
+    "entry_exists": true,
+    "head": "36be55360a7dfbb776f512a235a6402912cd718b",
+    "head_expected": "36be55360a7dfbb776f512a235a6402912cd718b",
+    "head_key": "head_20261130",
+    "head_match": true,
+    "working_tree_clean": true,
+    "entry_readback": {
+      "project": "mirraeon",
+      "version": "0.1.0",
+      "batch": "MR-V2",
+      "root_head": "fa752fc457ff322f6475a7813a182e3cc35682da",
+      "head_lag": 1,
+      "repo_head": "f452c2210b843a5c32e6ee72918061fef8018e32",
+      "open_source": "观阅（public 只读，许看不许分发；非开源授权）"
+    }
+  },
+  "metrics": {
+    "schema": "YUAN-MIRRAEON-BRIDGE/1.0",
+    "check": "metrics",
+    "ok": true,
+    "repo_name": "mirraeon",
+    "repo_cn": "镜面·全职业数字分身矩阵",
+    "version": "0.1.0",
+    "profession_total": 1639,
+    "eight_categories": 8,
+    "four_realms": 4,
+    "cog_layers": 4,
+    "dual_brain": 2,
+    "mirror_entities": 19,
+    "mirror_grid": 1331,
+    "grid_map_nonempty": 19,
+    "profession_status": "pending_detail",
+    "guard_layers": "L1-L8（spec.py layers=8 在案；L9 为附加层不计入维度锁）"
+  },
+  "gates": {
+    "schema": "YUAN-MIRRAEON-BRIDGE/1.0",
+    "check": "gates",
+    "ok": true,
+    "batch": {
+      "batch": "MR-V2",
+      "total": 202,
+      "passed": 202,
+      "failed": 0,
+      "verdict": "PASS"
+    },
+    "parts": {
+      "mirror_ledger": {
+        "total": 20,
+        "passed": 20,
+        "verdict": "PASS"
+      },
+      "scene": {
+        "total": 11,
+        "passed": 11,
+        "verdict": "PASS"
+      },
+      "occupation_slot": {
+        "total": 8,
+        "passed": 8,
+        "verdict": "PASS"
+      },
+      "brain_gate": {
+        "total": 9,
+        "passed": 9,
+        "verdict": "PASS"
+      },
+      "distill_demo": {
+        "total": 12,
+        "passed": 12,
+        "verdict": "PASS"
+      },
+      "fidelity_eval": {
+        "total": 8,
+        "passed": 8,
+        "verdict": "PASS"
+      },
+      "readme_sync": {
+        "total": 3,
+        "passed": 3,
+        "verdict": "PASS"
+      },
+      "quartet_twins": {
+        "total": 11,
+        "passed": 11,
+        "verdict": "PASS"
+      },
+      "ledger_legion": {
+        "total": 15,
+        "passed": 15,
+        "verdict": "PASS"
+      },
+      "catalyst": {
+        "total": 13,
+        "passed": 13,
+        "verdict": "PASS"
+      },
+      "seat_match": {
+        "total": 7,
+        "passed": 7,
+        "verdict": "PASS"
+      },
+      "gap_audit": {
+        "total": 15,
+        "passed": 15,
+        "verdict": "PASS"
+      },
+      "legion_slot_bridge": {
+        "total": 12,
+        "passed": 12,
+        "verdict": "PASS"
+      },
+      "yuanjing": {
+        "total": 14,
+        "passed": 14,
+        "verdict": "PASS"
+      },
+      "legion_dispatch": {
+        "total": 13,
+        "passed": 13,
+        "verdict": "PASS"
+      },
+      "mirror_core": {
+        "total": 18,
+        "passed": 18,
+        "verdict": "PASS"
+      },
+      "mech_registry": {
+        "total": 5,
+        "passed": 5,
+        "verdict": "PASS"
+      },
+      "fragments": {
+        "total": 5,
+        "passed": 5,
+        "verdict": "PASS"
+      },
+      "injection": {
+        "total": 3,
+        "passed": 3,
+        "verdict": "PASS"
+      }
+    },
+    "meridian_all": {
+      "batch": "MR-V1",
+      "total": 31,
+      "passed": 31,
+      "failed": 0,
+      "verdict": "PASS",
+      "parts": {
+        "mirror_core": {
+          "total": 18,
+          "passed": 18,
+          "failed": 0,
+          "verdict": "PASS"
+        },
+        "mech_registry": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "verdict": "PASS"
+        },
+        "fragments": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "verdict": "PASS"
+        },
+        "injection": {
+          "total": 3,
+          "passed": 3,
+          "failed": 0,
+          "verdict": "PASS"
+        }
+      }
+    },
+    "brain_gate_native": "PASS",
+    "core_native": "PASS"
+  },
+  "tests": {
+    "schema": "YUAN-MIRRAEON-BRIDGE/1.0",
+    "check": "tests",
+    "ok": true,
+    "rc": 0,
+    "ran": "Ran 239 tests in 7.965s",
+    "ok_line": true,
+    "tail": [
+      "",
+      "OK"
+    ]
+  },
+  "boundary": "read-only toward mirraeon（不写/不提交/不推送对端仓）",
+  "seal": "潮起开门，潮落闭嘴",
+  "signature": "桃花庵出品"
+}
