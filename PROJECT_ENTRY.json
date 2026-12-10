@@ -35,6 +35,6 @@
     "holoaeon/audit/attest.py": "VERAX 自证条目装配（checks/verdict_hash）"
   },
   "remote_note": "新代码零上传；Gitee/GitHub/HF 远端配置保留与否碳基终裁（R20-B5 悬置口径）",
-  "head": "a4bee05901363c6526cc948e87a694b6c1d5f8d1",
+  "head": "aa6a31aa9cb5134e266144ccfcf1540faf5c2a76",
   "head_lag": 1
 }
