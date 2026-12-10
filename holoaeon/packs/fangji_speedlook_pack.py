@@ -982,10 +982,11 @@ def fangji_selftest(**_kw: Any) -> Dict[str, Any]:
         set(_PORTS) == {"inproc", "bus", "bridge"}
         and fangji_port(port="inproc", task="fangji_digest")["ok"] is True,
         {"ports": list(_PORTS)})
+    _d1 = fangji_digest()["payload"]["digest_sha256"]
+    _d2 = fangji_digest()["payload"]["digest_sha256"]
     add("S18", "确定性：同输入两次 digest 一致",
-        fangji_digest()["payload"]["digest_sha256"]
-        == fangji_digest()["payload"]["digest_sha256"],
-        {"digest": fangji_digest()["payload"]["digest_sha256"][:16]})
+        _d1 == _d2,
+        {"digest": _d1[:16]})
     add("S19", "bridge 工具表 12 项且不监听",
         fangji_manifest()["payload"]["count"] == 12
         and fangji_manifest()["payload"]["listen"] is False,

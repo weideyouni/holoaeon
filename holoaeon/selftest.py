@@ -1305,8 +1305,9 @@ def g26_fairytale_king() -> Tuple[bool, str]:
     checks.append(len(IP_LIBRARY) == 84 and len(SEATS) == 5 and len(STYLE_DIMS) == 8)
     c = fairytale_council(brief="一个关于成长与勇气的原创童话")
     checks.append(c["payload"]["seat_count"] == 5 and c["payload"]["verdict"] == "PASS")
-    checks.append(fairytale_digest()["payload"]["digest_sha256"]
-                  == fairytale_digest()["payload"]["digest_sha256"])
+    _d1 = fairytale_digest()["payload"]["digest_sha256"]
+    _d2 = fairytale_digest()["payload"]["digest_sha256"]
+    checks.append(_d1 == _d2)
     mr = fairytale_mirror()
     checks.append(mr["payload"]["status"] in ("loaded", "unavailable")
                   and mr["payload"]["read_only"] is True)

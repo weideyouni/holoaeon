@@ -1008,13 +1008,14 @@ def fairytale_selftest(**_kw: Any) -> Dict[str, Any]:
         and round(sum(d["weight"] for d in STYLE_SAINTEX["dims"].values()), 6) == 1.0,
         {"rowling": round(sum(d["weight"] for d in STYLE_ROWLING["dims"].values()), 6),
          "saintex": round(sum(d["weight"] for d in STYLE_SAINTEX["dims"].values()), 6)})
+    _w1, _w2 = _blend_weights(0.5), _blend_weights(0.5)
     add("S5", "融合权重和 == 1.0 且确定性",
-        round(sum(_blend_weights(0.5).values()), 6) == 1.0
-        and _blend_weights(0.5) == _blend_weights(0.5),
-        {"sum": round(sum(_blend_weights(0.5).values()), 6)})
+        round(sum(_w1.values()), 6) == 1.0 and _w1 == _w2,
+        {"sum": round(sum(_w1.values()), 6)})
+    _c1 = _canon(fairytale_match(query="成长 试炼 隐秘世界")["payload"]["candidates"])
+    _c2 = _canon(fairytale_match(query="成长 试炼 隐秘世界")["payload"]["candidates"])
     add("S6", "匹配确定性：同 query 两次排序一致",
-        _canon(fairytale_match(query="成长 试炼 隐秘世界")["payload"]["candidates"])
-        == _canon(fairytale_match(query="成长 试炼 隐秘世界")["payload"]["candidates"]),
+        _c1 == _c2,
         {"dim": VECTOR_DIM})
     add("S7", "合规闸拦截生效（版权/诚实/身份）",
         _guard("霍格沃茨开学")["code"] == "C1"
@@ -1038,9 +1039,11 @@ def fairytale_selftest(**_kw: Any) -> Dict[str, Any]:
         all(e.get("neural") is False and e.get("claim") == 0
             for e in (fairytale_digest(), fairytale_manifest(), fairytale_library())),
         {"ok": True})
+    _d1 = fairytale_digest()["payload"]["digest_sha256"]
+    _d2 = fairytale_digest()["payload"]["digest_sha256"]
     add("S12", "指纹确定性：两次 digest 一致",
-        fairytale_digest()["payload"]["digest_sha256"] == fairytale_digest()["payload"]["digest_sha256"],
-        {"digest": fairytale_digest()["payload"]["digest_sha256"][:16]})
+        _d1 == _d2,
+        {"digest": _d1[:16]})
     mr = fairytale_mirror()
     add("S13", "mirraeon 耦合状态诚实（loaded/unavailable，不伪造）",
         mr["payload"]["status"] in ("loaded", "unavailable") and mr["payload"]["read_only"] is True,

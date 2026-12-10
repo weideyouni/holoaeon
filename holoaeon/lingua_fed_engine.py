@@ -325,8 +325,8 @@ def self_check() -> Dict[str, Any]:
     add("L9", "指针纪律：未核实 null 合法",
         pointer_check({"slot": "N1", "value": None, "verified": False})["ok"] is True,
         {"value": None})
-    add("L10", "确定性 digest 两跑一致", determinism_digest() == determinism_digest(),
-        {"digest": determinism_digest()})
+    _d1, _d2 = determinism_digest(), determinism_digest()
+    add("L10", "确定性 digest 两跑一致", _d1 == _d2, {"digest": _d1})
     failed = [c["id"] for c in checks if not c["ok"]]
     return {
         "verdict": "PASS" if not failed else "FAIL",

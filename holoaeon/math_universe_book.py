@@ -377,7 +377,8 @@ def selftest() -> Dict[str, Any]:
     p = progress(led)
     add("B12", "初始进度0字", p["words_written"] == 0 and p["chapters_written"] == 0,
         {"words": 0})
-    add("B13", "指纹确定性", digest(led) == digest(led), {"digest": digest(led)})
+    _d1, _d2 = digest(led), digest(led)
+    add("B13", "指纹确定性", _d1 == _d2, {"digest": _d1})
     add("B14", "状态机五态", len(STATES) == 5, {"states": list(STATES)})
     failed = [c["id"] for c in checks if not c["ok"]]
     return {"verdict": "PASS" if not failed else "FAIL", "failed": failed,
