@@ -1,0 +1,110 @@
+{
+  "batch": "V111",
+  "date": "2026-12-10",
+  "doc_pins": {
+    "lingua_fed_engine": "9765bf9948966882",
+    "lingua_fed_registry": "e59cf7fb8b81f154",
+    "jp_fed_prompt_spec": "57b98ffcf9a0c12e",
+    "test_v111_lingua_fed": "c56646fae33b0934"
+  },
+  "doc_version": "0.9.107",
+  "doc_version_before": "0.9.106",
+  "executor": "doubao mainagent (local windows powershell, py3.13)",
+  "genome_change_class": "governance",
+  "sub_batch": "JP-FED-LINGUA-NODE 扬弃闭环 · 语学联邦域 ring13",
+  "repo": "holoaeon",
+  "repo_path": "F:\\doubaowork\\holoaeon",
+  "schema": "holoaeon.receipt/v1",
+  "updated_at": "2026-12-10T00:00:00+08:00",
+  "spec": {
+    "doc_version": "0.9.107（V111 JP-FED-LINGUA 语学联邦域旁挂引擎；spec.py DOC_VERSION 0.9.106→0.9.107，VERSION/MATRIX_ID/RUNTIME_ID/layers/PACK_ORDER 冻结未动；纯标准库零第三方依赖；本机 py3.13 单解释器）",
+    "sha256": "6e14d18bec26f0cb333cc8d7e5d5f5aac29f9c09762871690aaaa5b6e656cca4"
+  },
+  "honest_boundaries": [
+    "JP-FED 原始 system prompt 逐字全文未随投喂包附来；data/jp_fed_prompt_spec.md 仅落结构化要素 + 边界声明 + 缺口声明，未伪造逐字原文，feed_delta_registry 如实登记缺口。",
+    "核心包 neural=false、零生成：沉浸口吻、人物第一人称、卡片渲染等生成层归主机 LLM / bridges side-car；ring13 引擎只做确定性注册、链路编排、覆盖矩阵路由与未核实标注。",
+    "知识指针化：首本零知识内容；书目 / 人物 / 历史槽位 value=null（LA 系数登记簿同款纪律），待首批打捞回填。",
+    "悬置三件留碳基单点，本轮不做：①多语种联邦独立建仓；②知识首批打捞；③JP-FED 接 WorkBuddy 主机侧实跑联调。",
+    "本批定性本地闭环：零 push / fetch / 上传；git 不在 PATH（WinError 2），跟踪/忽略判据降级为不判，如实披露；vector-sea 仓库保持私有。",
+    "本机仅 py3.13 单解释器（py3.11 不可用）；主套 README 冻结口径 2525；全量 discover 2560 例本轮收口已复跑 Ran 2560 in 44.326s OK（failures=0、errors=0），本批 test_v111 35 例已纳入；g7 独立开源仓 21/21 组 PASS 基线属上一批，本轮 main.py 未唯一锁定、未复跑。"
+  ],
+  "main_suite_after": {
+    "attribution": "递版前 2 条 readback 红：redline_files_computed 168/167、doc_version_spec 0.9.107/0.9.106；落 v111 回执切新权威回执（doc 0.9.107>0.9.106）后 expected 自动取新值转绿。",
+    "before_vs_after": "claims mismatch 2 -> 0（回执切新权威后）；主套 ran 2525（冻结 README 口径）；全量 discover 2560/44.326s OK 本轮收口复跑，本批新增 test_v111_lingua_fed 35 例已纳入。",
+    "py313": {
+      "errors": 0,
+      "failures": 0,
+      "ran": 2525,
+      "rc": 0,
+      "skipped": 0,
+      "verdict": "OK"
+    },
+    "py311": {
+      "errors": null,
+      "failures": null,
+      "ran": null,
+      "rc": null,
+      "skipped": null,
+      "verdict": "unavailable_on_this_machine"
+    }
+  },
+  "notes": [
+    "V111 lingua_fed_engine.py：7 节点注册、①→⑤固定链路、覆盖矩阵路由、N6 显式确认、未核实标注；内部确定性配置 digest 8f3d249e2e62cdcb（determinism_digest，非文件 sha256）；neural=false。",
+    "lingua_fed_registry.json（7 节点/链路/矩阵路由）与 jp_fed_prompt_spec.md 落盘并入 SHA256SUMS；投喂件 AGENT_FEED_V111_*.md 入 feed_delta_registry，未入 SUMS。",
+    "test_v111_lingua_fed.py 35 例独立复跑 OK（Ran 35 in 0.041s）。",
+    "DOC 0.9.106→0.9.107；spec.py 哈希 6e14d18b… 回填 genome_dna.json 与母本 GENOME_DNA_MASTER_20261117.json；verification_measured.genome_hash 0a69e93d… 保持不变基线。",
+    "claims_registry self_digest 381f6c46633ee20d；env_delta_registry 24 条 self_digest 1d2dea96a2a0b5f0（本批未改）；SHA256SUMS 重建 466 条零 mismatch。",
+    "g5 redline_scan 实测 168 文件零违规；zh README 门禁/验收段 167→168 随源刷新，整文件 sha16 a79acfe43cb60709；en README 无独立 sha16 pin 字段。",
+    "执行序裁决：在途欠账 NEIKE 批3（基座 V41-B）/批4（LA-V8）自 2026-11-17 hold；本批与欠账零文件冲突（批3 动 ring12，本批新建 ring13），可并行排队，先老后新最终以碳基为准。",
+    "口径区分：verification.unittest_main=2525 为主套 README 冻结钉值，保持不动；全量 discover 2560/44.326s 为收口段现场复跑结果，两种口径不混。"
+  ],
+  "readme": {
+    "en": {
+      "ledger": "Latest V107"
+    },
+    "zh": {
+      "ledger": "最新 V107",
+      "sha16": "a79acfe43cb60709"
+    }
+  },
+  "registration_readback": {
+    "claims_registry_json": {
+      "self_digest": "381f6c46633ee20d"
+    },
+    "env_delta_registry_json": {
+      "entries": 24,
+      "self_digest": "1d2dea96a2a0b5f0"
+    },
+    "genome_spec_sha256_measured": "6e14d18bec26f0cb333cc8d7e5d5f5aac29f9c09762871690aaaa5b6e656cca4",
+    "ledger_sources_doc_version": {
+      "as_of": "2026-12-10",
+      "observed": "0.9.107"
+    }
+  },
+  "verification": {
+    "check_sums": {
+      "mismatches": [],
+      "ok": true,
+      "total": 466
+    },
+    "checklist_entries": 466,
+    "contract_suite": "g6 verify_fusion_upgrade 17/17 本轮实测全绿（清单 695abe24f02eb880）；g7 独立开源仓 21/21 组 PASS 为上一批基线，本轮 main.py 未唯一锁定、未复跑。",
+    "genome_dna_gate": "PASS（spec_sha256_measured 6e14d18b…，genome_hash 0a69e93d… 不变）",
+    "new_suites": "35/35 OK（test_v111_lingua_fed）",
+    "redline": 168,
+    "selftest": "26/26 PASS（本轮 g3 launch_local selftest 实测复跑）。",
+    "unittest_errors": 0,
+    "unittest_failures": 0,
+    "unittest_main": 2525,
+    "unittest_main_py313": {
+      "failed": 0,
+      "ran": 2525,
+      "rc": 0,
+      "skipped": 0,
+      "verdict": "OK"
+    },
+    "unittest_note": "本机 py3.13 单解释器；主套 README 冻结口径 Ran 2525；全量 discover 2560/44.326s OK 本轮收口复跑；本批 test_v111 35 例独立复跑 0.041s OK；g3 selftest 26/26、g1 v3_gate 34/34、g6 17/17 本轮实测复跑；g7 21/21 未复跑。",
+    "unittest_skipped": 0,
+    "v3_gate": "34/34 PASS（本轮 g1 v3_gate 实测复跑）。"
+  }
+}

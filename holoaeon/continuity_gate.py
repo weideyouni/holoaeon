@@ -53,6 +53,7 @@ from .c18_cluster import (
     validate_edge,
 )
 from .hypervector import HypervectorSpace
+from .packs import PACK_ORDER as _PACK_ORDER, EXTRA_PACK_ORDER as _EXTRA_PACK_ORDER
 
 # ---------------------------------------------------------------------------
 # 一、贯续常量（三条贯续 + 四问判据 + 八期次序）
@@ -237,8 +238,8 @@ DIMENSION_FREEZE: Dict[str, Any] = {
     "VERSION": "0.9.1",
     "MATRIX_ID": "HOLOAEON-MATRIX-0.9.1",
     "BUILTIN_LAYERS": "L1-L8（8 层；guard_layers=8）",
-    "PACK_ORDER": 9,
-    "EXTRA_PACK_ORDER": 19,
+    "PACK_ORDER": len(_PACK_ORDER),
+    "EXTRA_PACK_ORDER": len(_EXTRA_PACK_ORDER),
     "dimensions": 12,
     "untouchable_modules": list(UNTOUCHABLE_MODULES),
 }

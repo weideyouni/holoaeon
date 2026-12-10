@@ -96,7 +96,7 @@ EMERGENCE_RULES = {"P2xP3_min": 0.7, "P1_min": 0.6, "P4_max": 0.4, "order_min": 
 # 本表只是**数据**，不在包内执行；执行层 scripts/machine_tool_run.py 按此真跑。
 # bench 默认不跑（会写 benchmarks/ 下的运行时产物），需显式 --bench。
 GATES = {
-    "selftest": (["-m", "holoaeon.selftest"], "25/25"),
+    "selftest": (["-m", "holoaeon.selftest"], "26/26"),
     "v3_gate": (["scripts/v3_gate.py"], "PASS"),
     "unittest_main": (["-m", "unittest", "discover", "-s", "tests"], "OK"),
     "unittest_v3": (["-m", "unittest", "discover", "-s", "tests/v3"], "OK"),

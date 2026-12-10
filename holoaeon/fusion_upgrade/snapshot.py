@@ -75,9 +75,9 @@ def build() -> Dict[str, Any]:
         "plan": plan.summary(),
         "quartet": _quartet(),
         "gates_last_known": {
-            "holoaeon_v3_gate": "32/32 PASS, A1=25/47/9",
-            "holoaeon_unittest": "34 OK",
-            "holoaeon_selftest": "25/25",
+            "holoaeon_v3_gate": "34/34 PASS, A1=25/47/9",
+            "holoaeon_unittest": "2560 OK",
+            "holoaeon_selftest": "26/26",
             "holoaeon_redline": "0 violations",
             "ivsa_main": "21/21 PASS",
             "ivsa_unittest": "16 OK",

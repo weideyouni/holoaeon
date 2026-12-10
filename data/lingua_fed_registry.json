@@ -1,0 +1,119 @@
+{
+  "schema": "JP-FED-REG/1.0",
+  "engine_id": "SG-LINGUA-JP-FED-ENGINE-V1.0",
+  "batch": "V111-JP-FED-LINGUA",
+  "version": "1.0.0",
+  "created_at": "2026-12-10",
+  "seal": "潮起开门，潮落闭嘴",
+  "evidence_class": "simulated",
+  "chain_position": {
+    "ring": 13,
+    "domain": "语学联邦域 · 日语学习联邦 JP-FED",
+    "upstream": ["ssyd_chronic_engine", "phc_chronic_engine", "kernel", "bus"],
+    "cross_domain_note": "lingua 域与医疗域零交叉；与 bridges 零 import；与提示词资产零 import"
+  },
+  "five_seat_panel": {
+    "lead": "P5 语学域官（本批新设带队域官，非常设编制，产包即卸任）",
+    "members": ["P1 探微", "P2 筑基", "P3 构弦", "P4 持衡", "P5 语学域官"],
+    "note": "五人组裁决端；执行端落地，碳基终裁"
+  },
+  "nodes": [
+    {
+      "node_id": "N1-timeline",
+      "name": "语脉演变",
+      "stage_position": 1,
+      "input_schema": {"topic": "str", "depth": "L0-L3"},
+      "output_schema": {"timeline": "list[structured]"},
+      "guards": ["知识槽位 value=null/verified=false", "未核实成因标注未核实"]
+    },
+    {
+      "node_id": "N2-persona",
+      "name": "人物视点",
+      "stage_position": 2,
+      "input_schema": {"persona_ref": "str|null"},
+      "output_schema": {"viewpoint": "structured_schema"},
+      "guards": ["人物池未核实不填充", "第一人称口吻归主机 LLM 层"]
+    },
+    {
+      "node_id": "N3-frame",
+      "name": "取景构图",
+      "stage_position": 3,
+      "input_schema": {"keigo_level": "enum", "min_words": "int"},
+      "output_schema": {"formula": "structured_schema", "draft_slots": "list"},
+      "guards": ["keigo_level 必须在 KEIGO_LEVELS 枚举内", "接续公式+最少词数+替换槽位+NG示例+1句成品 schema"]
+    },
+    {
+      "node_id": "N4-reader",
+      "name": "延伸路径",
+      "stage_position": 4,
+      "input_schema": {"depth": "L0-L3"},
+      "output_schema": {"path": "list[structured]"},
+      "guards": ["depth 必须在 DEPTH_LEVELS 枚举内", "书目媒介池 value=null/verified=false"]
+    },
+    {
+      "node_id": "N5-card",
+      "name": "金句卡片",
+      "stage_position": 5,
+      "input_schema": {"style": "enum", "quote_ref": "str|null"},
+      "output_schema": {"card": "four_zone_json_schema"},
+      "guards": ["style 必须在 CARD_STYLES 枚举内", "卡片四区=JSON schema 输出；图片/长按保存渲染归主机层"]
+    },
+    {
+      "node_id": "N6-memory",
+      "name": "我的回忆",
+      "stage_position": 5,
+      "input_schema": {"entry": "archive_entry", "explicit_confirm": "bool"},
+      "output_schema": {"archived": "bool", "record": "structured"},
+      "guards": ["explicit_confirm 必须为 True 才写入", "五项记录字段 schema 校验", "禁止自动记录"]
+    },
+    {
+      "node_id": "N7-viz",
+      "name": "脉络可视化",
+      "stage_position": 5,
+      "input_schema": {"viz_kind": "enum[timeline|relation|ladder]"},
+      "output_schema": {"viz_data": "structured_data"},
+      "guards": ["只输出结构化数据；竖版/双端适配/图形渲染归主机渲染层"]
+    }
+  ],
+  "stages": ["bg_brief", "persona_immersion", "frame_formula", "extension_path", "memory_archive"],
+  "keigo_levels": ["tameguchi", "teineigo", "sonkeigo", "kenjougo"],
+  "depth_levels": ["L0", "L1", "L2", "L3"],
+  "card_styles": ["侘寂水墨", "浮世绘", "明治活版", "现代极简和风", "书道墨迹"],
+  "coverage_matrix": [
+    {"dimension": "文字书写", "keywords": ["文字书写"], "subitems": [], "subitems_note": "投喂件正文未展开子项；以现场可见原文为准，不虚构"},
+    {"dimension": "语音音韵", "keywords": ["语音音韵"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "词汇", "keywords": ["词汇"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "语法", "keywords": ["语法"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "句段文章", "keywords": ["句段文章"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "文体语域", "keywords": ["文体语域"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "四大技能", "keywords": ["四大技能"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "译介", "keywords": ["译介"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "文化背景", "keywords": ["文化背景"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "考试认证", "keywords": ["考试认证"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "应用学术", "keywords": ["应用学术"], "subitems": [], "subitems_note": "同上"},
+    {"dimension": "巩固机制", "keywords": ["巩固机制"], "subitems": [], "subitems_note": "同上"}
+  ],
+  "knowledge_pointer_slots": [
+    {"slot": "N1 时代分期", "value": null, "verified": false, "source_pointer": null},
+    {"slot": "N2 人物池", "value": null, "verified": false, "source_pointer": null},
+    {"slot": "N3 场景池", "value": null, "verified": false, "source_pointer": null},
+    {"slot": "N4 书目媒介池", "value": null, "verified": false, "source_pointer": null},
+    {"slot": "N5 卡片风格池", "value": null, "verified": false, "source_pointer": null}
+  ],
+  "archive_fields": ["topic", "date", "note_slot", "person_story", "feeling_line"],
+  "golden_route_cases": [
+    {"case": "G1", "profile": "词汇", "expect": ["词汇"]},
+    {"case": "G2", "profile": "语法", "expect": ["语法"]},
+    {"case": "G3", "profile": "文字书写", "expect": ["文字书写"]},
+    {"case": "G4", "profile": "语音音韵", "expect": ["语音音韵"]},
+    {"case": "G5", "profile": "词汇 语法", "expect": ["词汇", "语法"]},
+    {"case": "G6", "profile": "文化背景 考试认证", "expect": ["文化背景", "考试认证"]}
+  ],
+  "determinism_digest": "8f3d249e2e62cdcb",
+  "boundaries": [
+    "neural=false / claim=0：核心包不生成自然语言、不渲染图片、不联网核实",
+    "历史/书目/人物知识由主机 LLM 联网核实后指针化；本批首本知识槽位全 null",
+    "沉浸口吻、第一人称讲解、卡片文案、可视化渲染归主机 LLM / bridges side-car",
+    "纯标准库 / 零网络 / 零第三方 / 零 subprocess；与 spec 零侵入（spec 常量 byte-identical）"
+  ]
+}

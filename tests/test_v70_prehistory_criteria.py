@@ -306,7 +306,7 @@ class SourceDiscipline(unittest.TestCase):
 class DocAndDimensions(unittest.TestCase):
 
     def test_doc_version_bumped(self):
-        self.assertEqual(spec.DOC_VERSION, "0.9.106")  # V106 同批重钉（0.9.105→0.9.106；唯一精确权威点在 spec.py）
+        self.assertEqual(spec.DOC_VERSION, "0.9.107")  # V111 同批重钉（0.9.106→0.9.107；唯一精确权威点在 spec.py）
 
     def test_version_frozen(self):
         self.assertEqual(spec.VERSION, "0.9.1")

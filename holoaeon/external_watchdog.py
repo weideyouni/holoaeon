@@ -35,7 +35,7 @@ class ExternalWatchdog:
 
     # 关键指标基线（确定性冻结值，来自 V 系列批次工程）
     BASE_LINE = {
-        "selftest": "25/25",
+        "selftest": "26/26",
         "diff0": "2fc892cf9af6e755",
         "dimensions": "25/47/9",
         "version": "0.9.1",

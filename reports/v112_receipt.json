@@ -1,0 +1,108 @@
+{
+ "batch": "V112",
+ "date": "2026-12-11",
+ "doc_pins": {
+  "lingua_fed_engine": "9765bf9948966882",
+  "lingua_fed_registry": "e59cf7fb8b81f154",
+  "jp_fed_prompt_spec": "57b98ffcf9a0c12e",
+  "test_v111_lingua_fed": "c56646fae33b0934"
+ },
+ "doc_version": "0.9.107",
+ "doc_version_before": "0.9.107",
+ "executor": "doubao mainagent (local windows powershell, py3.13)",
+ "genome_change_class": "governance",
+ "sub_batch": "R20 FAMILY_FIX · A3+B3 基座治理批 #180 claims_gate 九处 FAIL 收口（双口径回填 / D25 在途闭环 / PHC-2025 重钉）",
+ "repo": "holoaeon",
+ "repo_path": "F:\\doubaowork\\holoaeon",
+ "schema": "holoaeon.receipt/v1",
+ "updated_at": "2026-12-11T00:00:00+08:00",
+ "spec": {
+  "doc_version": "0.9.107（R20 治理回填批；spec.py DOC_VERSION 未动，VERSION/MATRIX_ID/RUNTIME_ID/layers/PACK_ORDER 冻结未动；纯标准库零第三方依赖；本机 py3.13 单解释器）",
+  "sha256": "6e14d18bec26f0cb333cc8d7e5d5f5aac29f9c09762871690aaaa5b6e656cca4"
+ },
+ "honest_boundaries": [
+  "本批为治理回填：零 push / fetch / 上传；git 不在 PATH（WinError 2），跟踪/忽略判据降级为不判，如实披露；vector-sea 仓库保持私有。",
+  "双口径不混：2525 为 V111 回执冻结钉值历史口径；2560 为现行全量 discover 口径（Ran 2560，test_v111 35 例已纳入）。两口径各自留痕，不得相互替代。",
+  "2560 为本地闭环实测；云端 CI 尚未回读本批新增 35 例，登记 D25 open_pending_cloud_sync，关闭条件 = CI 日志 Ran ≥ 2560。",
+  "V111 回执历史冻结不改；本回执在 claims_gate 中切为现行权威回执（同 doc_version 下按文件名取新），V111 件仅作历史留档。"
+ ],
+ "main_suite_after": {
+  "attribution": "#180 收口：claims_gate 九处 FAIL（5 处 readback 口径 + 1 处 PHC-2025 整文件哈希漂移 + 1 处 main_suite 未登记冲突 + 2 处 env_delta README 双口径同屏）经双口径回填、D25 在途闭环、PHC-2025 随源重钉后转绿。",
+  "before_vs_after": "claims mismatch 9 → 0；主套现行全量 discover 2560（2525 为 V111 冻结钉值历史口径，两口径不混）；契约套 184。",
+  "py313": {
+   "errors": 0,
+   "failures": 0,
+   "ran": 2560,
+   "rc": 0,
+   "skipped": 0,
+   "verdict": "OK"
+  },
+  "py311": {
+   "errors": null,
+   "failures": null,
+   "ran": null,
+   "rc": null,
+   "skipped": null,
+   "verdict": "unavailable_on_this_machine"
+  }
+ },
+ "notes": [
+  "口径区分：verification.unittest_main=2560 为现行全量 discover 口径；2525 为 V111 回执冻结钉值历史口径，V111 件保持冻结不改，两口径不混。",
+  "ledger_sources.main_suite observed 2525→2560；env_delta D08 local 2525→2560，ran_diff −348→−383、executed_diff −381→−416；新增 D25（V111 test_v111_lingua_fed 35 例尚未上云）闭环 explained_by。",
+  "PHC-2025 source_sha16 随源重钉 a79acfe43cb60709→5f10f2d8734bb90f→f82306413ea02221（R20-SWEEP 复算闸条目数 469→500，仅门禁/验收/复算闸行，公卫口径段未改），verified_at 同步 2026-12-11。",
+  "claims_registry self_digest 381f6c46633ee20d→c9cc0235f18b762e→b1413f44bed0434e（R20-EVAL 2525 历史时点盒入册）→444f943505d93fa4（PHC 随源重钉）；env_delta_registry 24→25 条，self_digest 1d2dea96a2a0b5f0→e35c867d7d9ed674。",
+  "SHA256SUMS 重建 500 条零 mismatch（两册在册条目哈希重算；回执属运行期产物，不入 SUMS）。",
+  "g5 redline_scan 实测 168 文件 0 违规；g3 selftest 26/26；g1 v3_gate 34/34；genome_dna_gate PASS（spec_sha256 6e14d18b… 不变）。",
+  "本批零远端推送；老仓 remote 去留待 B5 碳基终裁，本端不代裁。",
+  "R20-SWEEP-ZERO 2026-12-11 收口：主套 2560 / 契约 184 / 红线 168 / selftest 26/26 / v3 34/34 / 复算闸 500 条 0 不匹配；2525 作 R20-EVAL 历史时点盒登记，现行真值以现场 discover 回读为准。"
+ ],
+ "readme": {
+  "en": {
+   "ledger": "Latest V107"
+  },
+  "zh": {
+   "ledger": "最新 V107",
+   "sha16": "5f10f2d8734bb90f"
+  }
+ },
+ "registration_readback": {
+  "claims_registry_json": {
+   "self_digest": "444f943505d93fa4"
+  },
+  "env_delta_registry_json": {
+   "entries": 25,
+   "self_digest": "e35c867d7d9ed674"
+  },
+  "genome_spec_sha256_measured": "6e14d18bec26f0cb333cc8d7e5d5f5aac29f9c09762871690aaaa5b6e656cca4",
+  "ledger_sources_doc_version": {
+   "as_of": "2026-12-11",
+   "observed": "0.9.107"
+  }
+ },
+ "verification": {
+  "check_sums": {
+   "mismatches": [],
+   "ok": true,
+   "total": 500
+  },
+  "checklist_entries": 500,
+  "contract_suite": "契约套 tests_contract discover 184 OK（本轮实测回读）；g6 verify_fusion_upgrade 17/17 沿上一批基线，g7 独立开源仓 21/21 未复跑。",
+  "genome_dna_gate": "PASS（spec_sha256_measured 6e14d18b…，genome_hash 不变）",
+  "new_suites": "35/35 OK（test_v111_lingua_fed）",
+  "redline": 168,
+  "selftest": "26/26 PASS（本轮 g3 launch_local selftest 实测复跑）。",
+  "unittest_errors": 0,
+  "unittest_failures": 0,
+  "unittest_main": 2560,
+  "unittest_main_py313": {
+   "failed": 0,
+   "ran": 2560,
+   "rc": 0,
+   "skipped": 0,
+   "verdict": "OK"
+  },
+  "unittest_note": "本机 py3.13 单解释器；现行全量 discover Ran 2560 OK；2525 为 V111 冻结钉值历史口径（两口径不混）；test_v111 35 例独立复跑 OK；g3 selftest 26/26、g1 v3_gate 34/34 本轮实测复跑；g6 17/17 沿基线，g7 21/21 未复跑。",
+  "unittest_skipped": 0,
+  "v3_gate": "34/34 PASS（本轮 g1 v3_gate 实测复跑）。"
+ }
+}

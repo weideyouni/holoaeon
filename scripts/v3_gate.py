@@ -44,6 +44,7 @@ from holoaeon.skill_loader import SkillLoader  # noqa: E402
 from holoaeon.skill_schema import (  # noqa: E402
     SchemaError, SchemaField, call_with_repair, schema_from_inputs, validate,
 )
+from holoaeon.spec import DOC_VERSION as _SPEC_DOC_VERSION  # noqa: E402
 
 sys.path.insert(0, os.path.join(ROOT, "bridges"))
 from conformance import Bridge, conformance  # noqa: E402
@@ -458,7 +459,7 @@ def main() -> int:
     a14_tautology_watch()
 
     failed = [c for c in CHECKS if not c["ok"]]
-    rep = {"gate": "v3", "doc_version": "0.9.3", "checks": CHECKS,
+    rep = {"gate": "v3", "doc_version": _SPEC_DOC_VERSION, "checks": CHECKS,
            "passed": len(CHECKS) - len(failed), "total": len(CHECKS),
            "failed": [c["id"] for c in failed],
            "verdict": "PASS" if not failed else "FAIL",

@@ -92,7 +92,8 @@ class T1RegistryShape(_Base):
         self.assertEqual(len(self.reg.get("coverage") or []), 6)
 
     def test_doc_claims_twentyone(self):
-        self.assertEqual(self.reg["totals"]["doc_claims"], 21)
+        # 计数含历史时点盒（R20-EVAL 2525 盒入册后 21→22）；总数以注册簿回读为准。
+        self.assertEqual(self.reg["totals"]["doc_claims"], 22)
         self.assertEqual(self.reg["totals"]["narrative"], 9)
 
 

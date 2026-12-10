@@ -1,41 +1,41 @@
 {
  "schema": "README-CLAIMS-CHECK-v1.0",
  "measured": {
-  "doc_version": "0.9.103",
-  "head": "2ba95db",
-  "unittest_main": 2415,
+  "doc_version": "0.9.107",
+  "head": "b9d5ac6",
+  "unittest_main": 2560,
   "unittest_v3": 11,
   "unittest_verax": 21,
-  "selftest": "25/25",
+  "selftest": "26/26",
   "v3_gate": "OK",
-  "redline_files": 160,
+  "redline_files": 168,
   "redline_violations": 0,
-  "sums_total": 423,
+  "sums_total": 500,
   "sums_ok": true
  },
  "readme": {
   "README.zh-CN.md": [
    {
-    "claim": "徽章 tests-2415%2B11%2B21",
-    "readme": "tests-2415%2B11%2B21",
+    "claim": "徽章 tests-2560%2B11%2B21",
+    "readme": "tests-2560%2B11%2B21",
     "measured": "True",
     "verdict": "MATCH"
    },
    {
     "claim": "工程验收行（主套+合计）",
-    "readme": "2415 OK / 合计 2447",
+    "readme": "2560 OK / 合计 2592",
     "measured": "True",
     "verdict": "MATCH"
    },
    {
     "claim": "门禁行（主套+redline）",
-    "readme": "unittest 2415 OK / redline 160",
+    "readme": "unittest 2560 OK / redline 168",
     "measured": "True",
     "verdict": "MATCH"
    },
    {
     "claim": "清单条数",
-    "readme": "423 条 0 不匹配",
+    "readme": "500 条 0 不匹配",
     "measured": "True",
     "verdict": "MATCH"
    },
@@ -66,26 +66,26 @@
   ],
   "README.md": [
    {
-    "claim": "徽章 tests-2415%2B11%2B21",
-    "readme": "tests-2415%2B11%2B21",
+    "claim": "徽章 tests-2560%2B11%2B21",
+    "readme": "tests-2560%2B11%2B21",
     "measured": "True",
     "verdict": "MATCH"
    },
    {
     "claim": "工程验收行（主套+合计）",
-    "readme": "2415 OK / 合计 2447",
+    "readme": "2560 OK / 合计 2592",
     "measured": "True",
     "verdict": "MATCH"
    },
    {
     "claim": "门禁行（主套+redline）",
-    "readme": "unittest 2415 OK / redline 160",
+    "readme": "unittest 2560 OK / redline 168",
     "measured": "True",
     "verdict": "MATCH"
    },
    {
     "claim": "清单条数",
-    "readme": "423 条 0 不匹配",
+    "readme": "500 条 0 不匹配",
     "measured": "True",
     "verdict": "MATCH"
    },

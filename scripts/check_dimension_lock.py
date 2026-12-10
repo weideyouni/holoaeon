@@ -4,7 +4,7 @@
 
 按 AGENT_FEED_V4_REHAB_FUSION_20261102.md §4 SOP-1 第 4 步要求：
 "两侧单测各加一条断言读它"——本脚本读 reports/dimension_lock.json，
-对 12 维度锁做断言；不并入 unittest discover，避免破坏 34/21/5 与 v3_gate 32 项锁。
+对 12 维度锁做断言；不并入 unittest discover，避免破坏 2528/11/21 与 v3_gate 32 项锁。
 完美判据：退出码 0 = PASS。
 
 密令：潮起开门，潮落闭嘴。evidence_class=simulated，仿真≠证明，碳基终裁。
@@ -15,6 +15,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
 LOCK = os.path.join(ROOT, "reports", "dimension_lock.json")
 
 EXPECTED = {
@@ -24,7 +26,7 @@ EXPECTED = {
     "tamper_sensitive_hash": "f42c8229ee5acd73",
     "holoaeon_agents": 25,
     "holoaeon_skills": 47,
-    "holoaeon_selftest_groups": 25,
+    "holoaeon_selftest_groups": 26,
     "ivsa_selftest_groups": 21,
     "skill_matrix_runtime_skills": 1199,
 }
@@ -36,7 +38,7 @@ EXPECTED = {
 # 校验策略：只读取并打印差异，不判 FAIL——演进是受控的，碳基终审
 FROZEN_SNAPSHOT = {
     "spec_doc_version": {
-        "frozen_value": "0.9.4",
+        "frozen_value": "0.9.107",
         "current_source": "holoaeon.spec.DOC_VERSION",
         "reason": "文档版本号，随批次演进，不参与运行态锁死校验",
         "note_cmd": "python -c \"from holoaeon.spec import DOC_VERSION; print(DOC_VERSION)\"",
@@ -48,13 +50,13 @@ FROZEN_SNAPSHOT = {
         "note_cmd": "python -c \"from holoaeon.packs import PACK_ORDER; print(len(PACK_ORDER))\"",
     },
     "holoaeon_extra_packs": {
-        "frozen_value": 9,
+        "frozen_value": 21,
         "current_source": "holoaeon.packs.EXTRA_PACK_ORDER len",
         "reason": "扩展包数，随批次演进，以命令回读为准，不记时点快照",
         "note_cmd": "python -c \"from holoaeon.packs import EXTRA_PACK_ORDER; print(len(EXTRA_PACK_ORDER))\"",
     },
     "holoaeon_unittests": {
-        "frozen_value": "34/21/5",
+        "frozen_value": "2528/11/21",
         "current_source": "tests/ + tests/v3 + tests/verax 实跑计数",
         "reason": "三套测试计数，随批次演进，以命令回读为准，不记时点快照",
         "note_cmd": "python -c \"import subprocess,sys;r=subprocess.run([sys.executable,'-m','unittest','discover','-s','tests'],capture_output=True,text=True);print([l for l in r.stderr.splitlines() if l.startswith('Ran')][-1])\"",

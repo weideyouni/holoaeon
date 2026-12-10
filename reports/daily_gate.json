@@ -349,9 +349,9 @@
         "claimed_steps": 16,
         "last_preflight": {
           "failed": [
+            "unit_tests",
             "contract_tests",
-            "manifest_integrity",
-            "v3_gate"
+            "claims_gate"
           ],
           "passed": 13,
           "total": 16,

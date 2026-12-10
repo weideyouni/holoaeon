@@ -1,0 +1,8 @@
+#!/bin/sh
+# P38-A pre-commit launcher（R20-A3 修法 #3）
+# 源件：scripts/hooks/pre-commit（纳入版本管理）；安装：
+#   python scripts/install_precommit_hook.py
+# 阻断逻辑与复算口径：scripts/precommit_sums_check.py（同源 check_sums）
+# 封口密语：潮起开门，潮落闭嘴。
+ROOT=$(git rev-parse --show-toplevel 2>/dev/null) || exit 1
+exec python "$ROOT/scripts/precommit_sums_check.py"

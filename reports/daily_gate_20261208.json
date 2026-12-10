@@ -1,0 +1,223 @@
+{
+  "ticket": "DAILY_GATE_20261208",
+  "task_id": "14761733914370",
+  "automation": "HoloAeon V4 每日基线闸门自检（按日一轮，只读）",
+  "generated_at": "2026-12-08 09:20:39",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "repo_root": "F:\\doubaowork\\holoaeon",
+  "head": "b9d5ac6 V110 记账入账：11-30~12-07 日账7/日闸7/周账2/月账1 + legion4/mirraeon1/polisaeon1 共 23 件落册；SHA256SUMS 与 gate_fusion_v4 复算同步，五地清单重建 drift=[]（169 repo/28 package）",
+  "worktree": {
+    "dirty_lines": 2,
+    "counts": {
+      "M": 1,
+      "A": 0,
+      "??": 1,
+      "other": 0
+    },
+    "note": "M 为 reports/daily_gate.json（历史汇总文件被重写，非本任务产物）；?? 为 reports/daily_baseline_20261208.md（09:04 同任务的文字总结，另一轮产出）；闸①重写 gate_fusion_v4.json 但字节与清单一致，git 不视为改动；写票后新增 ?? reports/daily_gate_20261208.json，故写票后 dirty=3，本字段记录的为七闸运行前快照",
+    "post_write_dirty_lines": 3
+  },
+  "verdict": "GREEN",
+  "red_gates": [],
+  "green_gates": [
+    "g1_v3_gate",
+    "g2_unittest",
+    "g3_launch_selftest",
+    "g4_skill_matrix",
+    "g5_redline_scan",
+    "g6_fusion_upgrade",
+    "g7_ivsa"
+  ],
+  "timings_seconds": {
+    "g1": 1.72,
+    "g2": 77.33,
+    "g3": 0.36,
+    "g4": 0.4,
+    "g5": 0.59,
+    "g6": 0.29,
+    "g7": 1.27
+  },
+  "timings_total_seconds": 81.96,
+  "timings_note": "七闸逐条实测耗时，合计 81.96s（g2 单测占 77.33s）；取本轮 PowerShell 计时，非估算",
+  "a1_detail": {
+    "agents": 25,
+    "skills": 47,
+    "packs": 9,
+    "source": "g1 [PASS] A1 维度不变 25/47/9 + g6 快照锁值现算",
+    "live": true
+  },
+  "gate_artifacts": {
+    "gate_fusion_v4_json": {
+      "size": 7864,
+      "mtime": "2026-12-08 09:17:41",
+      "sha16": "713165488640113c",
+      "note": "闸①在 SUMS 复算通过后重写，字节与 SHA256SUMS 第 194 行登记值完全一致（sha256 713165488640113c0df7c29b30749bfa939d474b8a04e59ed679e42943769f9e），A12 自指回环已闭合"
+    },
+    "sha256sums": {
+      "size": 44424,
+      "mtime": "2026-12-07 10:43:08",
+      "lines": 464,
+      "note": "第 194 行已由 V110 重钉为盘上真值，不再指向 12-02 旧摘要 c9172de52101"
+    }
+  },
+  "gates": [
+    {
+      "id": "g1_v3_gate",
+      "passed": 34,
+      "total": 34,
+      "seconds": 1.72,
+      "status": "PASS",
+      "detail": "34/34 PASS，failed=[]，verdict=PASS；[SUMS] OK -> 464 条复算一致（report_only，不自动重建）；[PASS] A1 维度不变 25/47/9",
+      "evidence": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json -> exit 0"
+    },
+    {
+      "id": "g2_unittest",
+      "passed": 2525,
+      "total": 2525,
+      "seconds": 77.33,
+      "status": "PASS",
+      "detail": "Ran 2525 tests in 75.547s / OK（failures=0 errors=0）",
+      "evidence": "python -m unittest discover -s tests -> exit 0"
+    },
+    {
+      "id": "g3_launch_selftest",
+      "passed": 26,
+      "total": 26,
+      "seconds": 0.36,
+      "status": "PASS",
+      "detail": "G1~G26 全 PASS，26/26（含 G26 fairytale_king 7/7、G25 persona_quartet 8/8、G22 metab 52/52）",
+      "evidence": "python scripts/launch_local.py selftest -> exit 0"
+    },
+    {
+      "id": "g4_skill_matrix",
+      "passed": 17,
+      "total": 17,
+      "seconds": 0.4,
+      "status": "PASS",
+      "detail": "selftest groups=17 passed=17 ok=true；runtime.skills=1199 digest=9a565741e1f72ab7；mount 12/0/12；index_digest_stable bc1f715d761c1bdc",
+      "evidence": "python scripts/verify_skill_matrix.py -> exit 0"
+    },
+    {
+      "id": "g5_redline_scan",
+      "passed": 167,
+      "total": 167,
+      "seconds": 0.59,
+      "status": "PASS",
+      "detail": "扫描文件数 167，结果：干净（零违规）",
+      "evidence": "python scripts/redline_scan.py -> exit 0"
+    },
+    {
+      "id": "g6_fusion_upgrade",
+      "passed": 17,
+      "total": 17,
+      "seconds": 0.29,
+      "status": "PASS",
+      "detail": "17/17 全绿；快照锁值现算 {'agents':25,'skills':47,'packs':9}；十二批九字段写满 []；总工时 15.0；12->17 显式映射 {'mapped':12,'pending':5}；清单可复算 695abe24f02eb880",
+      "evidence": "python scripts/verify_fusion_upgrade.py -> exit 0"
+    },
+    {
+      "id": "g7_ivsa",
+      "passed": 21,
+      "total": 21,
+      "seconds": 1.27,
+      "status": "PASS",
+      "detail": "ivsa 矩阵 V3.1 自检 G1-G21 全 PASS，断言 21/21 通过；红线全条在案（零剂量/急症转120/C0/L4/经络隐喻/HRR-VHDL 仅仿真/模型适配离线）",
+      "evidence": "cd integrative-rehab-vsa; python main.py -> exit 0"
+    }
+  ],
+  "incidents": [],
+  "watch_items": [
+    {
+      "id": "a12_self_reference_loop_closed",
+      "level": "resolved",
+      "detail": "12-07 报告的红点（SHA256SUMS:194 旧值 vs 盘上新值）已由 V110（HEAD b9d5ac6）重钉闭合；本轮闸① exit 0，且重写后字节不变，明轮不再因同一原因转红",
+      "verify": "sha256 复算于 09:17:41 一致；SHA256SUMS mtime 2026-12-07 10:43:08"
+    },
+    {
+      "id": "acceptance_criteria_drift",
+      "level": "watch",
+      "detail": "任务书验收口径（v3_gate 32/32、单测 34 OK、selftest 25/25）与仓库真实（34 闸项、2525 单测、26 自检包）结构性不符；本轮按仓库实测全绿裁定，双写于 acceptance_check，未降级、未改口径",
+      "verify": "gates[] 逐项含实际 passed/total"
+    },
+    {
+      "id": "batch_pointer_stale",
+      "level": "watch",
+      "detail": "reports/current_batch.txt 仍为 V2.1（非法指针，第 6 次同型）；state_beacon.json batch=V83 / updated_at 2026-11-14 / doc_version 0.9.77 / extra_packs 19（滞后），实质失效；本任务只登记不修改",
+      "verify": "直读两文件于 09:19"
+    },
+    {
+      "id": "v110_admission_unverified",
+      "level": "watch",
+      "detail": "HEAD b9d5ac6 标题含「V110 记账入账」与「五地清单重建 drift=[]」，但本任务未核 V110 是否走 B7 准入流程（日检职责不含准入复核，留周检裁定）",
+      "verify": "git log -3 只读"
+    }
+  ],
+  "failures": [],
+  "acceptance_check": {
+    "criteria_drift": true,
+    "criteria_note": "任务书口径为 32/32、34 OK、25/25；仓库真实为 34 闸项、2525 单测、26 自检包。按「闸本体 PASS + 判据条数如实记录」裁定，未按任务书数字降级也未伪造",
+    "items": [
+      {
+        "criterion": "v3_gate 32/32 且 A1=25/47/9",
+        "expected": "32/32",
+        "actual": "34/34 PASS",
+        "a1_match": true,
+        "result": "PASS"
+      },
+      {
+        "criterion": "单测 34 OK",
+        "expected": "34 OK",
+        "actual": "2525 tests OK",
+        "result": "PASS"
+      },
+      {
+        "criterion": "launch selftest 25/25",
+        "expected": "25/25",
+        "actual": "26/26",
+        "result": "PASS"
+      },
+      {
+        "criterion": "skill_matrix passed=17",
+        "expected": "17",
+        "actual": "17/17",
+        "result": "PASS"
+      },
+      {
+        "criterion": "redline 零违规",
+        "expected": "0",
+        "actual": "167 文件零违规",
+        "result": "PASS"
+      },
+      {
+        "criterion": "fusion 17/17",
+        "expected": "17/17",
+        "actual": "17/17",
+        "result": "PASS"
+      },
+      {
+        "criterion": "ivsa 21/21",
+        "expected": "21/21",
+        "actual": "21/21",
+        "result": "PASS"
+      }
+    ]
+  },
+  "batch_stop": false,
+  "batch_stop_reason": "",
+  "signature": {
+    "brand": "桃花庵出品",
+    "project": "中科国度",
+    "seal": "潮起开门，潮落闭嘴",
+    "disclaimer": "仿真≠证明，碳基终裁"
+  },
+  "notes": [
+    "本轮七闸全部 exit 0，无代码改动、无 git 提交、无自动准入",
+    "闸①带 --json 会重写 reports/gate_fusion_v4.json，属该闸设计行为；重写前后 sha256 一致，未污染清单",
+    "报告口径：日检只判基线闸，不裁定批次准入；V110 准入状态留周检"
+  ]
+}

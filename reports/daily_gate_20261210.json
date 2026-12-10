@@ -1,0 +1,277 @@
+{
+  "ticket": "DAILY_GATE_20261210",
+  "task_id": "14761733914370",
+  "automation": "HoloAeon V4 每日基线闸门自检（定时触发执行阶段）",
+  "generated_at": "2026-12-10 09:18:28",
+  "timezone": "Asia/Shanghai UTC+8",
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "repo_root": "F:\\doubaowork\\holoaeon",
+  "head": {
+    "commit": "b9d5ac6",
+    "subject": "V110 记账入账：11-30~12-07 日账7/日闸7/周账2/月账1 + legion4/mirraeon1/polisaeon1 共 23 件落册；SHA256SUMS 与 gate_fusion_v4 复算同步，五地清单重建 drift=[]（169 repo/28 package）",
+    "prev": "4f903c8"
+  },
+  "worktree": {
+    "dirty_lines": 8,
+    "counts": {
+      "modified": 1,
+      "untracked": 7
+    },
+    "lines": [
+      "M reports/daily_gate.json",
+      "?? AGENT_FEED_DAILY_GATE_20261209_REPAIR_20261209.md",
+      "?? AGENT_FEED_V111_JP_FED_LINGUA_NODE_20261210.md",
+      "?? reports/daily_baseline_20261208.md",
+      "?? reports/daily_baseline_20261209.md",
+      "?? reports/daily_gate_20261208.json",
+      "?? reports/daily_gate_20261209.json",
+      "?? reports/v118_receipt.json"
+    ],
+    "note": "运行前状态；含第三方新增 AGENT_FEED 两件、daily_baseline_20261209.md、v118_receipt.json，非本任务产物",
+    "post_write_dirty_lines": 9,
+    "post_write_note": "写票后新增 ?? reports/daily_gate_20261210.json，其余沿用运行前状态"
+  },
+  "verdict": "GREEN",
+  "red_gates": [],
+  "green_gates": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+  ],
+  "timings_seconds": {
+    "g1": 3.79,
+    "g2": 72.63,
+    "g3": 0.32,
+    "g4": 0.35,
+    "g5": 0.56,
+    "g6": 0.24,
+    "g7": 1.18
+  },
+  "timings_total_seconds": 79.07,
+  "timings_note": "wall time，闸①–⑥同枪串跑，闸⑦单独一枪；g2 为 72.63s wall（内部 71.253s）",
+  "a1_detail": {
+    "agents": 25,
+    "skills": 47,
+    "packs": 9,
+    "source": "SHA256SUMS 第194行 + gate_fusion_v4.json 实算 + g6 快照现算，三重一致",
+    "live": true
+  },
+  "gate_artifacts": {
+    "gate_fusion_v4_json": {
+      "size": 7864,
+      "mtime": "2026-12-10 09:14:28",
+      "sha16": "713165488640113c",
+      "note": "闸①按任务书重写，字节数与 sha256 均未变；重写前 mtime 为 2026-12-09 23:18:33（第三方晚间重写，字节相同，来源未确认）"
+    },
+    "sha256sums": {
+      "size": 44424,
+      "mtime": "2026-12-07 10:43:08",
+      "lines": 464,
+      "line194_sha16": "713165488640113c",
+      "match": true,
+      "note": "第194行指向 reports/gate_fusion_v4.json，与实算一致"
+    }
+  },
+  "gates": [
+    {
+      "id": "g1",
+      "name": "v3_gate 基线闸门",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 34,
+      "total": 34,
+      "seconds": 3.79,
+      "status": "PASS",
+      "detail": "A1 维度不变 25/47/9；A10.1 原账本字节不变；A11.1 新桥 3 方法+conformance；A12.1 零依赖未破；A13.1 ci.yml 与 ci_preflight 步骤表双向对齐；A14.1 恒真判据常驻金哨",
+      "evidence": "simulated"
+    },
+    {
+      "id": "g2",
+      "name": "单元测试全量",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 2525,
+      "total": 2525,
+      "seconds": 72.63,
+      "status": "PASS",
+      "detail": "Ran 2525 tests in 71.253s / OK",
+      "evidence": "simulated"
+    },
+    {
+      "id": "g3",
+      "name": "本地自检包",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 26,
+      "total": 26,
+      "seconds": 0.32,
+      "status": "PASS",
+      "detail": "==> 26/26；尾部 G24 uplift 46/46、G25 persona_quartet 8/8、G26 fairytale_king 7/7 均 PASS",
+      "evidence": "simulated"
+    },
+    {
+      "id": "g4",
+      "name": "技能矩阵校验",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "seconds": 0.35,
+      "status": "PASS",
+      "detail": "groups=17, passed=17, ok=true；skills=1199；digest=9a565741e1f72ab7；matrix_id=SG-MATRIX-SKILL-HOLOAEON-V3.0；distinct_mechanisms=3；core_skills 0→12 mount 12",
+      "evidence": "simulated"
+    },
+    {
+      "id": "g5",
+      "name": "红线扫描",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": 167,
+      "total": 167,
+      "seconds": 0.56,
+      "status": "PASS",
+      "detail": "扫描文件数 167；结果 干净（零违规）",
+      "evidence": "simulated"
+    },
+    {
+      "id": "g6",
+      "name": "融合升级校验",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "seconds": 0.24,
+      "status": "PASS",
+      "detail": "17/17 全绿；回执封缄 c260b40d25b57ebb；六机制对照 6 行；12→17 显式映射 mapped12 pending5；总工时 15.0 人天；快照可序列化且锁值现算 25/47/9",
+      "evidence": "simulated"
+    },
+    {
+      "id": "g7",
+      "name": "ivsa 康复工程自检",
+      "cmd": "cd integrative-rehab-vsa && python main.py",
+      "passed": 21,
+      "total": 21,
+      "seconds": 1.18,
+      "status": "PASS",
+      "detail": "自检 21/21 组 PASS | 断言 21/21 通过；G17 六大战域放行令牌+攻击全熔断；G18 宿主聚合全 simulated；G19 西医六元组 8卡/零剂量/雷公藤E13；G20 三场证据卡 磁5/电3全gap/液5禁外推；G21 模型适配横切层 8模块/4协议/26预设",
+      "evidence": "simulated"
+    }
+  ],
+  "incidents": [],
+  "watch_items": [
+    {
+      "id": "a12_self_reference_recurrence_risk",
+      "status": "closed_today",
+      "detail": "闸①先校验清单后写 gate json 的结构未改，今日靠 b9d5ac6 重钉第194行闭合；连续三日未复发但机制面仍在，属 watch 非删除"
+    },
+    {
+      "id": "acceptance_criteria_drift",
+      "status": "open",
+      "detail": "任务书 32/32、单测 34 OK、selftest 25/25 与仓库真实 34 闸项、2525 单测、26 自检包结构性不符；按闸本体 PASS + A1 25/47/9 超集通过，待人工裁定"
+    },
+    {
+      "id": "batch_pointer_stale",
+      "status": "open",
+      "detail": "reports/current_batch.txt=V2.1 为非法指针，未修"
+    },
+    {
+      "id": "state_beacon_stale",
+      "status": "open",
+      "detail": "state_beacon.json batch=V83 / updated_at 2026-11-14 / doc 0.9.77 / extra_packs 19，滞后多批"
+    },
+    {
+      "id": "v110_admission_unverified",
+      "status": "open",
+      "detail": "b9d5ac6 V110 记账是否走完 B7 式准入未裁定；日检只标注不判定"
+    },
+    {
+      "id": "third_party_baseline_20261208",
+      "status": "open",
+      "detail": "reports/daily_baseline_20261208.md 结论可推进批次，与 12-07 周检停工结论冲突，需人工裁定"
+    },
+    {
+      "id": "third_party_baseline_20261209",
+      "status": "open",
+      "detail": "新增 reports/daily_baseline_20261209.md 与 v118_receipt.json、AGENT_FEED 两件，均非本任务产物，来源未确认"
+    },
+    {
+      "id": "gate_json_rewritten_after_daily_check",
+      "status": "open",
+      "detail": "gate_fusion_v4.json mtime 2026-12-09 23:18:33 晚于 12-09 日检 09:05:47，字节与 sha 未变；疑与 AGENT_FEED_DAILY_GATE_20261209_REPAIR 相关，未确认"
+    }
+  ],
+  "failures": [],
+  "acceptance_check": {
+    "criteria_drift": true,
+    "note": "任务书口径与仓库真实结构存在三项结构性不符，来源为台账 B0 行原文；本票按闸本体 PASS + A1 25/47/9 判定",
+    "items": [
+      {
+        "gate": "g1_v3_gate",
+        "expected": "32/32",
+        "actual": "34/34",
+        "result": "PASS",
+        "note": "闸项计数口径不同，34 为当前仓库全量断言"
+      },
+      {
+        "gate": "a1_detail",
+        "expected": "{\"agents\":25,\"skills\":47,\"packs\":9}",
+        "actual": "{\"agents\":25,\"skills\":47,\"packs\":9}",
+        "result": "PASS",
+        "note": "三重一致"
+      },
+      {
+        "gate": "g2_unittest",
+        "expected": "34 OK",
+        "actual": "2525 tests OK",
+        "result": "PASS",
+        "note": "用例总数不同，全绿"
+      },
+      {
+        "gate": "g3_selftest",
+        "expected": "25/25",
+        "actual": "26/26",
+        "result": "PASS",
+        "note": "新增 G26 fairytale_king 包"
+      },
+      {
+        "gate": "g4_skill_matrix",
+        "expected": "passed=17",
+        "actual": "passed=17",
+        "result": "PASS",
+        "note": ""
+      },
+      {
+        "gate": "g5_redline",
+        "expected": "零违规",
+        "actual": "167 文件零违规",
+        "result": "PASS",
+        "note": ""
+      },
+      {
+        "gate": "g6_fusion",
+        "expected": "17/17",
+        "actual": "17/17",
+        "result": "PASS",
+        "note": ""
+      },
+      {
+        "gate": "g7_ivsa",
+        "expected": "21/21",
+        "actual": "21/21",
+        "result": "PASS",
+        "note": ""
+      }
+    ]
+  },
+  "batch_stop": false,
+  "batch_stop_reason": "",
+  "signature": "桃花庵出品 · 中科国度 · 潮起开门，潮落闭嘴 · 仿真≠证明，碳基终裁",
+  "notes": [
+    "全流程只读：未 git add/commit/push，未自动准入，未新建 cron，未跑会写盘的 ci_preflight.py / check_semantic_family.py。",
+    "闸① 的 --json 写盘属任务书授权动作，实测字节未变。",
+    "七闸均 EXIT 0，每闸 passed=total，无 failed 断言。",
+    "闸⑦ 期望 21/21，实测 21/21。"
+  ]
+}

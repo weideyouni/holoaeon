@@ -1,0 +1,229 @@
+{
+ "batch": "DG-REPAIR-20261209",
+ "date": "2026-12-09",
+ "schema": "holoaeon.receipt/v1",
+ "executor": "doubao mainagent (local Windows PowerShell, py3.13.16)",
+ "genome_change_class": "report_schema_repair_no_genome_change",
+ "repo": "holoaeon",
+ "repo_path": "F:\\doubaowork\\holoaeon",
+ "updated_at": "2026-12-10T02:58:22",
+ "doc_version": {
+  "observed": "0.9.80",
+  "changed": false,
+  "note": "本批仅修报告字段与落盘闭环，VERSION/layers/PACK_ORDER/A1/34 gates 等冻结值未动"
+ },
+ "feed_pins": {
+  "feed_package": {
+   "bytes": 6676,
+   "md5": "079C7FE44F5DE2D9F1FF79009E1D16D6"
+  },
+  "diagnostic_report": {
+   "bytes": 8326,
+   "md5": "0767D2C0ACC309A6788D4FB335C032D2"
+  },
+  "wb_input_fingerprints": {
+   "bytes": 760,
+   "md5": "CC85CE7CF32E15C9F1AD1BA1A6187C65"
+  }
+ },
+ "artifacts": {
+  "repaired_daily_report": {
+   "path": "F:\\doubaowork\\holoaeon\\reports\\daily_gate_20261209.json",
+   "bytes": 15728,
+   "md5": "8FC4B14DA828A2A057B7935EA5D16630"
+  },
+  "pre_repair_backup": {
+   "path": "F:\\doubaowork\\_holoaeon_devtools\\backups\\daily_gate_20261209.json.bak_pre_repair",
+   "bytes": 10333,
+   "md5": "E8F5CD5A0441F117E442A85E66DCAFE4"
+  },
+  "output_fingerprints": {
+   "path": "F:\\doubaowork\\holoaeon_hub\\reports\\DG_REPAIR_20261209_OUTPUT_FINGERPRINTS.json",
+   "bytes": 3009,
+   "md5": "315132B500793FA17E807791792D9C8C"
+  },
+  "delivery_manifest": {
+   "path": "F:\\doubaowork\\holoaeon_hub\\reports\\DG_REPAIR_20261209_交付清单.md",
+   "bytes": 4380,
+   "md5": "4831AFDDCA3911E99B73283DB39D1E30"
+  }
+ },
+ "repair_items": [
+  {
+   "id": "DG-01",
+   "target": "每闸恢复 expected/match/status；计数漂移判 COUNT_DRIFT/FAIL，verdict 不得 GREEN",
+   "status": "DONE",
+   "evidence": "g1/g2/g3 match=false status=COUNT_DRIFT；g4/g5/g6/g7 match=true status=PASS"
+  },
+  {
+   "id": "DG-02",
+   "target": "日报补落盘并登记 bytes/md5/size，玉安 vector_sea 域 append 一条",
+   "status": "DONE",
+   "evidence": "daily_gate_20261209.json 15728B；vector_sea history 19→20"
+  },
+  {
+   "id": "DG-03",
+   "target": "顶层增 workdir/tree_fingerprint/is_snapshot/snapshot_date；快照结果标 scope=snapshot_only",
+   "status": "DONE",
+   "evidence": "is_snapshot=false；快照树 _ci_sim/tree 仅作只读引用"
+  },
+  {
+   "id": "DG-04",
+   "target": "增机器字段 admissible=false/auto_admit=false；准入语义不被压扁",
+   "status": "DONE",
+   "evidence": "verdict=GREEN_SIMULATED_NOT_ADMITTABLE；admissible=false；auto_admit=false（保留旧 auto_admission=false）"
+  },
+  {
+   "id": "DG-05",
+   "target": "增 skills_count_source/skills_count_raw，溯源 1199 与 1229 双口径",
+   "status": "DONE",
+   "evidence": "1229=索引原始条目含 30 重名行；1199=runtime 按 name 去重唯一数；不擅改任一数字"
+  },
+  {
+   "id": "DG-06",
+   "target": "每闸增 script_path/tree_source/script_md5",
+   "status": "DONE",
+   "evidence": "七闸脚本真源指纹见 probe_dg.json；tree_source=real_repo/external_repo，快照树不冒充真源"
+  }
+ ],
+ "gate_readback": {
+  "total_seconds": 81.247,
+  "gates": [
+   {
+    "id": "g1",
+    "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+    "rc": 0,
+    "seconds": 4.377,
+    "verdict": "PASS",
+    "detail": "34/34；SUMS 464 条复算一致；A1 25/47/9"
+   },
+   {
+    "id": "g2",
+    "cmd": "python -m unittest discover -s tests",
+    "rc": 0,
+    "seconds": 74.848,
+    "verdict": "OK",
+    "detail": "Ran 2525 tests OK（ResourceWarning 不影响判定）"
+   },
+   {
+    "id": "g3",
+    "cmd": "python scripts/launch_local.py selftest",
+    "rc": 0,
+    "seconds": 0.258,
+    "verdict": "PASS",
+    "detail": "26/26；G15 25/47；G22 52/52；G25 8/8；G26 7/7"
+   },
+   {
+    "id": "g4",
+    "cmd": "python scripts/verify_skill_matrix.py",
+    "rc": 0,
+    "seconds": 0.284,
+    "verdict": "PASS",
+    "detail": "runtime skills=1199；digest 9a565741e1f72ab7；mount 12"
+   },
+   {
+    "id": "g5",
+    "cmd": "python scripts/redline_scan.py",
+    "rc": 0,
+    "seconds": 0.53,
+    "verdict": "CLEAN",
+    "detail": "扫描 167 文件，零违规"
+   },
+   {
+    "id": "g6",
+    "cmd": "python scripts/verify_fusion_upgrade.py",
+    "rc": 0,
+    "seconds": 0.199,
+    "verdict": "PASS",
+    "detail": "17/17 全绿；清单 695abe24f02eb880"
+   },
+   {
+    "id": "g7",
+    "cmd": "python main.py（独立开源仓）",
+    "rc": 0,
+    "seconds": 0.751,
+    "verdict": "PASS",
+    "detail": "21/21 组 PASS，断言 21/21 通过"
+   }
+  ]
+ },
+ "verification": {
+  "validate_dg": "errors=NONE（顶层/逐闸字段完整性 + 漂移闸布尔校验）",
+  "index_dual_count": {
+   "raw_index": 1229,
+   "unique_runtime": 1199,
+   "dup_extra_rows": 30,
+   "digest": "9a565741e1f72ab7"
+  },
+  "git_head": "b9d5ac6084947c3f03c16288f38338ed165700de",
+  "dirty_lines": 6
+ },
+ "five_site": {
+  "write_policy": "read_only: no push/fetch/upload; remote sha recorded as-is",
+  "S1_local": {
+   "head": "b9d5ac6084947c3f03c16288f38338ed165700de",
+   "head_short": "b9d5ac6",
+   "dirty_lines": [
+    "M reports/daily_gate.json",
+    "?? AGENT_FEED_DAILY_GATE_20261209_REPAIR_20261209.md",
+    "?? reports/daily_baseline_20261208.md",
+    "?? reports/daily_baseline_20261209.md",
+    "?? reports/daily_gate_20261208.json",
+    "?? reports/daily_gate_20261209.json"
+   ],
+   "dirty_count": 6
+  },
+  "S2_gitee": {
+   "sha": "4f903c80859939fe3d8095e1543e50a6fcd894ce",
+   "reachable": true,
+   "head_match_local": false
+  },
+  "S3_github": {
+   "sha": "4f903c80859939fe3d8095e1543e50a6fcd894ce",
+   "reachable": true,
+   "head_match_local": false
+  },
+  "S4_vector_sea": {
+   "file_count": 293,
+   "sample_seed": 9,
+   "sample_n": 12,
+   "checked": 12,
+   "missing": [],
+   "mismatch": []
+  },
+  "S5_hf": {
+   "reachable": true,
+   "repo_type": "model",
+   "sha": "a986862d43cd5188e1d420194879d9f50ff402b4",
+   "remote_files": 811
+  },
+  "sync_status": "LOCAL_ONLY_NOT_PUSHED",
+  "note": "S2/S3 远端为历史镜像头 4f903c80，与本地 b9d5ac6 不一致；按纪律不写「已同步」，远端对齐留待授权批次"
+ },
+ "registration_readback": {
+  "engineering_process_history": 141,
+  "vector_sea_history": 20,
+  "five_site_sync_history_before": 107,
+  "five_site_sync_history_after": 108,
+  "king_package": "V68 冻结件 sha 未触碰"
+ },
+ "honest_boundaries": [
+  "evidence_class=simulated 保持原样，未升格 real/clinical；不伪造临床证据，不主张意识觉醒",
+  "计数漂移 g1/g2/g3 如实双写 COUNT_DRIFT，未删测试/未删文件/未降版本来换全绿",
+  "快照树 _ci_sim/tree 只读，未回写本体；未复制脚本到别处冒充真源",
+  "本批零 push / 零 fetch / 零上传 Gitee/GitHub/HuggingFace/飞书；未代 WorkBuddy 端或千问端签字",
+  "旧日报备份已移出仓（_holoaeon_devtools/backups），避免 extra 红灯；台账只追加不覆盖",
+  "A1=25/47/9 为 agents25/skills47/packs9 口径，非失败数；评分 12 维、ring 谱系、已交付指纹未动"
+ ],
+ "open_watch": [
+  "acceptance_criteria_drift：台账 B0 行口径与仓库现状结构性不符，双写待人工终审",
+  "batch_pointer_stale：current_batch.txt 仍 V2.1 非法指针（第 7 次观察）",
+  "state_beacon_stale：停 V83 / 2026-11-14 / doc 0.9.77 / extra_packs 19",
+  "v110_admission_unverified：HEAD 准入未核",
+  "third_party_baseline_20261208：第三方基线结论待人工裁定"
+ ],
+ "seal": "潮起开门，潮落闭嘴",
+ "signature": "桃花庵出品 · 中科国度",
+ "renamed_from": "v118_receipt.json",
+ "rename_note": "R20-SWEEP §6 C1：原文件名 v118_receipt.json 与批次 DG-REPAIR-20261209 不符，重命名留痕；回执内容未改。"
+}

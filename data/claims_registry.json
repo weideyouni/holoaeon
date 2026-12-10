@@ -156,7 +156,7 @@
    "expected_from": "receipt.doc_version",
    "id": "doc_version_spec",
    "kind": "current",
-   "note": "DOC_VERSION 唯一权威点（holoaeon/spec.py）；MR-V3 活蒸馏+保真盲测基座登记同批重钉",
+   "note": "DOC_VERSION 唯一权威点（holoaeon/spec.py）；MR-V3 活蒸馏+保真盲测基座登记同批重钉；V111 JP-FED LINGUA ring13 治理蜕皮 DOC→0.9.107，同批重钉",
    "readback": "spec.doc_version",
    "sha16": "03b23ff41942969a",
    "timeboxed": false
@@ -292,13 +292,24 @@
    "readback": "readme.ledger_depth_ok",
    "sha16": "",
    "timeboxed": false
+  },
+  {
+   "as_of_batch": "R20-EVAL/20261210",
+   "evidence_class": "snapshot",
+   "expected_from": "literal.r20eval_2525",
+   "id": "r20_eval_main_suite_2525",
+   "kind": "historical",
+   "note": "R20 评估时点（2026-12-10）主套 discover 实测 2525，冻结历史口径；现行全量 discover 真值以现场回读为准（2560=2525+35 V111 例），两口径不混、历史值不占活体位。",
+   "readback": "ledger_sources.main_suite.historical_2525",
+   "sha16": "",
+   "timeboxed": true
   }
  ],
  "internal_baselines": [
   {
-   "core_py_count": 167,
+   "core_py_count": 168,
    "core_py_count_at_measure": 156,
-   "core_py_count_note": "V41-A 核心包 .py 157→158（新增 holoaeon/ssyd_chronic_engine.py）；基线数值本身未重测；V86 158→159（新增 holoaeon/genome_dna.py）；V89 159→160（新增 holoaeon/bayes_reasoning.py）——仅更新规模记录，基线数值未重测，本批沿用 V41-A 基线（回执登记为已知 stale）；NA-V1 2026-11-22 v3 闸重跑同比复测（仅耗时字段变，语义指标未变），pin 随源更新；V105 2026-12-01 核心包 .py 162→163（新增 holoaeon/packs/fairytale_king_pack.py，纯增量旁挂扩展包，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）；V106 2026-12-01 核心包 .py 163→164（新增 holoaeon/math_universe_book.py 独立书引擎模块，非 pack，bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V108 2026-12-06 核心包 .py 164→165（新增 holoaeon/compress_operators.py 压缩算子模块，纯增量旁挂，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V109 2026-12-06 核心包 .py 165→167（新增 holoaeon/cost_shift_scheduler.py、holoaeon/gap_monitor.py 两个独立调度/监控模块，非 pack，bench_public 与 semvec 均不枚举，语义基线数值不受影响、未重测，仅更新规模记录）",
+   "core_py_count_note": "V41-A 核心包 .py 157→158（新增 holoaeon/ssyd_chronic_engine.py）；基线数值本身未重测；V86 158→159（新增 holoaeon/genome_dna.py）；V89 159→160（新增 holoaeon/bayes_reasoning.py）——仅更新规模记录，基线数值未重测，本批沿用 V41-A 基线（回执登记为已知 stale）；NA-V1 2026-11-22 v3 闸重跑同比复测（仅耗时字段变，语义指标未变），pin 随源更新；V105 2026-12-01 核心包 .py 162→163（新增 holoaeon/packs/fairytale_king_pack.py，纯增量旁挂扩展包，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）；V106 2026-12-01 核心包 .py 163→164（新增 holoaeon/math_universe_book.py 独立书引擎模块，非 pack，bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V108 2026-12-06 核心包 .py 164→165（新增 holoaeon/compress_operators.py 压缩算子模块，纯增量旁挂，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V109 2026-12-06 核心包 .py 165→167（新增 holoaeon/cost_shift_scheduler.py、holoaeon/gap_monitor.py 两个独立调度/监控模块，非 pack，bench_public 与 semvec 均不枚举，语义基线数值不受影响、未重测，仅更新规模记录）；V111 2026-12-10 核心包 .py 167→168（新增 holoaeon/lingua_fed_engine.py ring13 语学域引擎，独立模块非 pack，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）",
    "id": "semvec-0.9.1",
    "max_age_days": 90,
    "measured_at": "2026-11-22",
@@ -308,9 +319,9 @@
    "stale_if_core_py_count_changes": true
   },
   {
-   "core_py_count": 167,
+   "core_py_count": 168,
    "core_py_count_at_measure": 156,
-   "core_py_count_note": "V41-A 核心包 .py 157→158（新增 holoaeon/ssyd_chronic_engine.py）；基线数值本身未重测；V86 158→159（新增 holoaeon/genome_dna.py）；V89 159→160（新增 holoaeon/bayes_reasoning.py）——仅更新规模记录，基线数值未重测，本批沿用 V41-A 基线（回执登记为已知 stale）；V105 2026-12-01 核心包 .py 162→163（新增 holoaeon/packs/fairytale_king_pack.py，纯增量旁挂扩展包，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）；V106 2026-12-01 核心包 .py 163→164（新增 holoaeon/math_universe_book.py 独立书引擎模块，非 pack，bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V108 2026-12-06 核心包 .py 164→165（新增 holoaeon/compress_operators.py 压缩算子模块，纯增量旁挂，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V109 2026-12-06 核心包 .py 165→167（新增 holoaeon/cost_shift_scheduler.py、holoaeon/gap_monitor.py 两个独立调度/监控模块，非 pack，bench_public 与 semvec 均不枚举，语义基线数值不受影响、未重测，仅更新规模记录）",
+   "core_py_count_note": "V41-A 核心包 .py 157→158（新增 holoaeon/ssyd_chronic_engine.py）；基线数值本身未重测；V86 158→159（新增 holoaeon/genome_dna.py）；V89 159→160（新增 holoaeon/bayes_reasoning.py）——仅更新规模记录，基线数值未重测，本批沿用 V41-A 基线（回执登记为已知 stale）；V105 2026-12-01 核心包 .py 162→163（新增 holoaeon/packs/fairytale_king_pack.py，纯增量旁挂扩展包，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）；V106 2026-12-01 核心包 .py 163→164（新增 holoaeon/math_universe_book.py 独立书引擎模块，非 pack，bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V108 2026-12-06 核心包 .py 164→165（新增 holoaeon/compress_operators.py 压缩算子模块，纯增量旁挂，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V109 2026-12-06 核心包 .py 165→167（新增 holoaeon/cost_shift_scheduler.py、holoaeon/gap_monitor.py 两个独立调度/监控模块，非 pack，bench_public 与 semvec 均不枚举，语义基线数值不受影响、未重测，仅更新规模记录）；V111 2026-12-10 核心包 .py 167→168（新增 holoaeon/lingua_fed_engine.py ring13 语学域引擎，独立模块非 pack，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）",
    "id": "semvec-kfold-0.9.2",
    "max_age_days": 90,
    "measured_at": "2026-11-01",
@@ -320,9 +331,9 @@
    "stale_if_core_py_count_changes": true
   },
   {
-   "core_py_count": 167,
+   "core_py_count": 168,
    "core_py_count_at_measure": 156,
-   "core_py_count_note": "V41-A 核心包 .py 157→158（新增 holoaeon/ssyd_chronic_engine.py）；基线数值本身未重测；V86 158→159（新增 holoaeon/genome_dna.py）；V89 159→160（新增 holoaeon/bayes_reasoning.py）——仅更新规模记录，基线数值未重测，本批沿用 V41-A 基线（回执登记为已知 stale）；V105 2026-12-01 核心包 .py 162→163（新增 holoaeon/packs/fairytale_king_pack.py，纯增量旁挂扩展包，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）；V106 2026-12-01 核心包 .py 163→164（新增 holoaeon/math_universe_book.py 独立书引擎模块，非 pack，bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V108 2026-12-06 核心包 .py 164→165（新增 holoaeon/compress_operators.py 压缩算子模块，纯增量旁挂，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V109 2026-12-06 核心包 .py 165→167（新增 holoaeon/cost_shift_scheduler.py、holoaeon/gap_monitor.py 两个独立调度/监控模块，非 pack，bench_public 与 semvec 均不枚举，语义基线数值不受影响、未重测，仅更新规模记录）",
+   "core_py_count_note": "V41-A 核心包 .py 157→158（新增 holoaeon/ssyd_chronic_engine.py）；基线数值本身未重测；V86 158→159（新增 holoaeon/genome_dna.py）；V89 159→160（新增 holoaeon/bayes_reasoning.py）——仅更新规模记录，基线数值未重测，本批沿用 V41-A 基线（回执登记为已知 stale）；V105 2026-12-01 核心包 .py 162→163（新增 holoaeon/packs/fairytale_king_pack.py，纯增量旁挂扩展包，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）；V106 2026-12-01 核心包 .py 163→164（新增 holoaeon/math_universe_book.py 独立书引擎模块，非 pack，bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V108 2026-12-06 核心包 .py 164→165（新增 holoaeon/compress_operators.py 压缩算子模块，纯增量旁挂，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V109 2026-12-06 核心包 .py 165→167（新增 holoaeon/cost_shift_scheduler.py、holoaeon/gap_monitor.py 两个独立调度/监控模块，非 pack，bench_public 与 semvec 均不枚举，语义基线数值不受影响、未重测，仅更新规模记录）；V111 2026-12-10 核心包 .py 167→168（新增 holoaeon/lingua_fed_engine.py ring13 语学域引擎，独立模块非 pack，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）",
    "id": "semvec-kfold-0.9.3",
    "max_age_days": 90,
    "measured_at": "2026-11-01",
@@ -332,9 +343,9 @@
    "stale_if_core_py_count_changes": true
   },
   {
-   "core_py_count": 167,
+   "core_py_count": 168,
    "core_py_count_at_measure": 156,
-   "core_py_count_note": "V41-A 核心包 .py 157→158（新增 holoaeon/ssyd_chronic_engine.py）；基线数值本身未重测；V86 158→159（新增 holoaeon/genome_dna.py）；V89 159→160（新增 holoaeon/bayes_reasoning.py）——仅更新规模记录，基线数值未重测，本批沿用 V41-A 基线（回执登记为已知 stale）；NA-V1 2026-11-22 v3 闸重跑同比复测（仅耗时字段变，语义指标未变），pin 随源更新；V105 2026-12-01 核心包 .py 162→163（新增 holoaeon/packs/fairytale_king_pack.py，纯增量旁挂扩展包，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）；V106 2026-12-01 核心包 .py 163→164（新增 holoaeon/math_universe_book.py 独立书引擎模块，非 pack，bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V108 2026-12-06 核心包 .py 164→165（新增 holoaeon/compress_operators.py 压缩算子模块，纯增量旁挂，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V109 2026-12-06 核心包 .py 165→167（新增 holoaeon/cost_shift_scheduler.py、holoaeon/gap_monitor.py 两个独立调度/监控模块，非 pack，bench_public 与 semvec 均不枚举，语义基线数值不受影响、未重测，仅更新规模记录）",
+   "core_py_count_note": "V41-A 核心包 .py 157→158（新增 holoaeon/ssyd_chronic_engine.py）；基线数值本身未重测；V86 158→159（新增 holoaeon/genome_dna.py）；V89 159→160（新增 holoaeon/bayes_reasoning.py）——仅更新规模记录，基线数值未重测，本批沿用 V41-A 基线（回执登记为已知 stale）；NA-V1 2026-11-22 v3 闸重跑同比复测（仅耗时字段变，语义指标未变），pin 随源更新；V105 2026-12-01 核心包 .py 162→163（新增 holoaeon/packs/fairytale_king_pack.py，纯增量旁挂扩展包，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）；V106 2026-12-01 核心包 .py 163→164（新增 holoaeon/math_universe_book.py 独立书引擎模块，非 pack，bench_public 只用冻结 PACK_ORDER、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V108 2026-12-06 核心包 .py 164→165（新增 holoaeon/compress_operators.py 压缩算子模块，纯增量旁挂，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，语义基线数值不受影响、未重测，仅更新规模记录）；V109 2026-12-06 核心包 .py 165→167（新增 holoaeon/cost_shift_scheduler.py、holoaeon/gap_monitor.py 两个独立调度/监控模块，非 pack，bench_public 与 semvec 均不枚举，语义基线数值不受影响、未重测，仅更新规模记录）；V111 2026-12-10 核心包 .py 167→168（新增 holoaeon/lingua_fed_engine.py ring13 语学域引擎，独立模块非 pack，bench_public 只用冻结 PACK_ORDER 九域包、semvec 纯标准库，均不枚举 EXTRA_PACK，语义基线数值不受影响、未重测，仅更新规模记录，回执 honest_boundaries 披露）",
    "id": "results-0.9.1",
    "max_age_days": 90,
    "measured_at": "2026-11-22",
@@ -424,8 +435,8 @@
    "non_evidence": [
     "runtime_snapshot"
    ],
-   "observed": "0.9.106",
-   "observed_at": "2026-12-01"
+   "observed": "0.9.107",
+   "observed_at": "2026-12-10"
   },
   "five_site_head": {
    "authority": "git_ls_remote_origin_main",
@@ -446,13 +457,13 @@
   },
   "main_suite": {
    "authority": "unittest_discover_measured",
-   "caliber_note": "V106 主套实测 2471；V108/V109 批次 discover 实测 2525（净增 54：compress_operators 16 + cost_shift_scheduler 12 + gap_monitor 12 + numeric_narcotics_scan 14；py3.11 单解释器）",
+   "caliber_note": "V106 主套实测 2471；V108/V109 discover 实测 2525（净增 54：compress_operators 16 + cost_shift_scheduler 12 + gap_monitor 12 + numeric_narcotics_scan 14）；V111 test_v111_lingua_fed 35 例纳入后全量 discover 2560（2525+35，本机 py3.13）。2525 为 V111 回执冻结钉值历史口径，2560 为现行全量 discover 口径，两口径不混。",
    "non_evidence": [
     "runtime_snapshot",
     "timeboxed_historical"
    ],
-   "observed": 2525,
-   "observed_at": "2026-12-06"
+   "observed": 2560,
+   "observed_at": "2026-12-11"
   },
   "redline": {
    "authority": "redline_scan_measured",
@@ -568,15 +579,15 @@
    "effective_from": "2025",
    "id": "PHC-2025",
    "max_age_days": 180,
-   "note": "只存文号指针，不复制规范全文（V89-A 插入济世主旨段后按整文件实测重算 sha16）；NA-V1 2026-11-22 台账行 V90 改号致 README.zh-CN.md 变（186830B），pin 随源更新（仅台账行，公卫口径段未改）；NA-V1 复算闸活体行 362→363 同步致 README.zh-CN.md sha16 再变，pin 随源更新；MR-V10 2026-11-24 A1 修法后 README.zh-CN.md 台账增 V96 行（188611B），pin 随源按整文件 _file_sha16 重算；QC-V1（2026-11-25）：README.zh-CN.md 台账增 V97 行（qicangaeon 启藏建仓批），整文件 sha16 随源重算 fc83325e856d4dd4；QC-V2 2026-11-26 README.zh-CN.md 台账增 V98 行（190670B），pin 随源更新（仅台账行，公卫口径段未改）。；ED-V1 2026-11-26 README.zh-CN.md 台账增 V100 行（eduaeon 教育环第八员，193114B），pin 随源按整文件 _file_sha16 重算（仅台账行，公卫口径段未改）；FG-V2 2026-11-28 README.zh-CN.md 台账随 V101 批次变动，pin 随源按整文件 _file_sha16 重算 d266f306bb6f3d99（仅台账行，公卫口径段未改）。；V102 2026-11-28 README.zh-CN.md 台账随 V102 批次变动（195108B），pin 随源按整文件 _file_sha16 重算 670d9787d505d2b0（仅台账行，公卫口径段未改）；V103 2026-11-28 README.zh-CN.md 台账随 V103 批次变动，pin 随源按整文件 _file_sha16 重算 9efd4ca52667efd2（仅台账行，公卫口径段未改）；V104 2026-11-29 README.zh-CN.md 随方剂速查插件批次变动（197504B），pin 随源按整文件 _file_sha16 重算 72b69277171f4e7b（仅台账行，公卫口径段未改）。；V105 2026-12-01 README.zh-CN.md 随童话之王创作联盟批次变动（199471B），pin 随源按整文件 _file_sha16 重算 2f67b3f3d5c60da2（仅台账行，公卫口径段未改）。；V109 2026-12-06 README.zh-CN.md 门禁行随 V109 批次刷新（167 文件 0 违规 / 464 条 0 不匹配，201397B），pin 随源按整文件 _file_sha16 重算 e064b6300193d1b6（仅门禁/验收行，公卫口径段未改）。；V109 2026-12-06 README.zh-CN.md 验收/门禁行随 V108/V109 批次刷新（主套 2525 OK / 合计 2557，167 文件 0 违规 / 464 条 0 不匹配），pin 随源按整文件 _file_sha16 重算 8b6933005771f0eb（仅门禁/验收行，公卫口径段未改）。",
+   "note": "只存文号指针，不复制规范全文（V89-A 插入济世主旨段后按整文件实测重算 sha16）；NA-V1 2026-11-22 台账行 V90 改号致 README.zh-CN.md 变（186830B），pin 随源更新（仅台账行，公卫口径段未改）；NA-V1 复算闸活体行 362→363 同步致 README.zh-CN.md sha16 再变，pin 随源更新；MR-V10 2026-11-24 A1 修法后 README.zh-CN.md 台账增 V96 行（188611B），pin 随源按整文件 _file_sha16 重算；QC-V1（2026-11-25）：README.zh-CN.md 台账增 V97 行（qicangaeon 启藏建仓批），整文件 sha16 随源重算 fc83325e856d4dd4；QC-V2 2026-11-26 README.zh-CN.md 台账增 V98 行（190670B），pin 随源更新（仅台账行，公卫口径段未改）。；ED-V1 2026-11-26 README.zh-CN.md 台账增 V100 行（eduaeon 教育环第八员，193114B），pin 随源按整文件 _file_sha16 重算（仅台账行，公卫口径段未改）；FG-V2 2026-11-28 README.zh-CN.md 台账随 V101 批次变动，pin 随源按整文件 _file_sha16 重算 d266f306bb6f3d99（仅台账行，公卫口径段未改）。；V102 2026-11-28 README.zh-CN.md 台账随 V102 批次变动（195108B），pin 随源按整文件 _file_sha16 重算 670d9787d505d2b0（仅台账行，公卫口径段未改）；V103 2026-11-28 README.zh-CN.md 台账随 V103 批次变动，pin 随源按整文件 _file_sha16 重算 9efd4ca52667efd2（仅台账行，公卫口径段未改）；V104 2026-11-29 README.zh-CN.md 随方剂速查插件批次变动（197504B），pin 随源按整文件 _file_sha16 重算 72b69277171f4e7b（仅台账行，公卫口径段未改）。；V105 2026-12-01 README.zh-CN.md 随童话之王创作联盟批次变动（199471B），pin 随源按整文件 _file_sha16 重算 2f67b3f3d5c60da2（仅台账行，公卫口径段未改）。；V109 2026-12-06 README.zh-CN.md 门禁行随 V109 批次刷新（167 文件 0 违规 / 464 条 0 不匹配，201397B），pin 随源按整文件 _file_sha16 重算 e064b6300193d1b6（仅门禁/验收行，公卫口径段未改）。；V109 2026-12-06 README.zh-CN.md 验收/门禁行随 V108/V109 批次刷新（主套 2525 OK / 合计 2557，167 文件 0 违规 / 464 条 0 不匹配），pin 随源按整文件 _file_sha16 重算 8b6933005771f0eb（仅门禁/验收行，公卫口径段未改）。；V111 2026-12-10 README.zh-CN.md 随 JP-FED-LINGUA 语学联邦引擎批次变动（204585B），pin 随源按整文件 _file_sha16 重算 6f499c59aed7e3cb（仅批次表/门禁枚举/验收复算闸/引擎专段，公卫口径段未改）。；V111 2026-12-10 README.zh-CN.md 门禁/验收段 redline 167→168 随源刷新，pin 重算 a79acfe43cb60709（仅门禁/验收行，公卫口径段未改）。；R20/V112 2026-12-11 README.zh-CN.md 门禁/验收段随 readme 回读式改造与 #179 钩子三件套入册再次变动，pin 随源按整文件 _file_sha16 重算 5f10f2d8734bb90f（仅门禁/验收/复算闸行，公卫口径段未改）。；R20-SWEEP 2026-12-11 README.zh-CN.md 复算闸条目数 469→500 随源刷新，pin 按整文件 _file_sha16 重算 f82306413ea02221（仅门禁/验收/复算闸行，公卫口径段未改）",
    "risk_tier": "annual",
    "runtime_pointer": "holoaeon/phc_chronic_engine.py#L4-L5",
    "runtime_role": "current",
    "runtime_value": "2025",
    "source_pointer": "README.zh-CN.md#公卫口径段（V41 小节）",
-   "source_sha16": "8b6933005771f0eb",
+   "source_sha16": "f82306413ea02221",
    "status": "current",
-   "verified_at": "2026-12-06",
+   "verified_at": "2026-12-11",
    "version": "2025",
    "version_chain": [
     {
@@ -723,10 +734,10 @@
   }
  ],
  "schema": "CLAIMS-GATE-v1",
- "self_digest": "e40239dca914facb",
+ "self_digest": "444f943505d93fa4",
  "totals": {
-  "doc_claims": 21,
-  "historical": 3,
+  "doc_claims": 22,
+  "historical": 4,
   "narrative": 9,
   "regulation_pins": 7
  }

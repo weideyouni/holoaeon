@@ -59,3 +59,10 @@ holoaeon_memory/
 _backup_*/
 bak_holo_red/
 reports/*_push_v11.log
+
+# R20-SWEEP：运行期钩子拒绝回执 / 调试复跑件 / 单测日志（本地留痕，不入库；需要时按流程重跑生成）
+reports/precommit_hook_reject_*.json
+reports/_claims_r20_*.json
+reports/r20_baseline_recheck_*.json
+reports/*.log
+reports/*.err

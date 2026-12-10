@@ -40,7 +40,27 @@
       "sha16": "63ae91efffbcb978",
       "tracked": false,
       "status": "IN_PROGRESS"
+    },
+    {
+      "file": "AGENT_FEED_V111_JP_FED_LINGUA_NODE_20261210.md",
+      "path_abs": "F:\\doubaowork\\holoaeon\\AGENT_FEED_V111_JP_FED_LINGUA_NODE_20261210.md",
+      "bytes": 13429,
+      "lines": 141,
+      "sha256": "b2eec8729e93e9e470fcde403b4a60eead0372b3888d477144a65f1e0de36f72",
+      "sha16": "b2eec8729e93e9e4",
+      "tracked": false,
+      "status": "EXECUTED_DONE"
+    },
+    {
+      "file": "data/jp_fed_prompt_spec.md",
+      "path_abs": "F:\\doubaowork\\holoaeon\\data\\jp_fed_prompt_spec.md",
+      "bytes": 5923,
+      "lines": 69,
+      "sha256": "57b98ffcf9a0c12ee2ef72606ae36a6bbebcceea7597eeb0b458a09c4a972844",
+      "sha16": "57b98ffcf9a0c12e",
+      "tracked": true,
+      "status": "EXECUTED_DONE"
     }
   ],
-  "lineage_note": "V85 4461B / V86 35128B / V87 24612B：三包同日共存于仓根，账面行数增长（6277->6689->8611）是演进，不是错账；V85 未执行、V86 已 EXECUTED_DONE（FEED_STATUS_V86 在机床）、V87 本批执行批0。"
+  "lineage_note": "V85 4461B / V86 35128B / V87 24612B：三包同日共存于仓根，账面行数增长（6277->6689->8611）是演进，不是错账；V85 未执行、V86 已 EXECUTED_DONE（FEED_STATUS_V86 在机床）、V87 本批执行批0。V111 2026-12-10：投喂件 13429B/141 行 + 提示词资产 jp_fed_prompt_spec.md 5923B/69 行，均 EXECUTED_DONE；C 件已入 SUMS，投喂件未入 SUMS。"
 }

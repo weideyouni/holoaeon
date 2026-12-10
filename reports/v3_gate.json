@@ -348,10 +348,14 @@
         "ci_steps": 16,
         "claimed_steps": 16,
         "last_preflight": {
-          "failed": [],
-          "passed": 16,
+          "failed": [
+            "unit_tests",
+            "contract_tests",
+            "claims_gate"
+          ],
+          "passed": 13,
           "total": 16,
-          "verdict": "PASS"
+          "verdict": "FAIL"
         },
         "missing": [],
         "unused": [],
@@ -382,7 +386,7 @@
       "ok": true
     }
   ],
-  "doc_version": "0.9.3",
+  "doc_version": "0.9.107",
   "evidence_class": "simulated",
   "failed": [],
   "gate": "v3",

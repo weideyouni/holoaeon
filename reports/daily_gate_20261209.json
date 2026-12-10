@@ -1,0 +1,379 @@
+{
+  "ticket": "SG-HOLOAEON-DAILY-GATE-20261209",
+  "task_id": "14761733914370",
+  "automation": "HoloAeon V4 每日基线闸门自检",
+  "generated_at": "2026-12-09 09:08:00",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "evidence_class": "simulated",
+  "readonly": true,
+  "code_changed": false,
+  "git_push": false,
+  "auto_admission": false,
+  "repo_root": "F:\\doubaowork\\holoaeon",
+  "head": {
+    "commit": "b9d5ac6",
+    "subject": "V110 记账入账：11-30~12-07 日账7/日闸7/周账2/月账1 + legion4/mirraeon1/polisaeon1 共 23 件落册；SHA256SUMS 与 gate_fusion_v4 复算同步，五地清单重建 drift=[]（169 repo/28 package）",
+    "prev": [
+      "4f903c8",
+      "09c4084"
+    ]
+  },
+  "worktree": {
+    "dirty_lines": 6,
+    "counts": {
+      "M": 0,
+      "A": 0,
+      "??": 5,
+      "other": 1
+    },
+    "lines": [
+      " M reports/daily_gate.json",
+      "?? AGENT_FEED_DAILY_GATE_20261209_REPAIR_20261209.md",
+      "?? reports/daily_baseline_20261208.md",
+      "?? reports/daily_baseline_20261209.md",
+      "?? reports/daily_gate_20261208.json",
+      "?? reports/daily_gate_20261209.json"
+    ],
+    "note": "七闸运行前 git status --porcelain 快照（regression_20261209.json 实测）。",
+    "post_write_dirty_lines": 6,
+    "post_write_note": "本票据落盘前已在 untracked 列表内；写票后 dirty 仍为 6，未新增其他改动。"
+  },
+  "verdict": "GREEN_SIMULATED_NOT_ADMITTABLE",
+  "red_gates": [],
+  "green_gates": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+  ],
+  "timings_seconds": {
+    "g1": 4.377,
+    "g2": 74.848,
+    "g3": 0.258,
+    "g4": 0.284,
+    "g5": 0.53,
+    "g6": 0.199,
+    "g7": 0.751
+  },
+  "timings_total_seconds": 81.247,
+  "timings_note": "g2 wall 74.848s 含解释器启动与 ResourceWarning 输出开销；unittest 自报 2525 tests in 72.568s。",
+  "a1_detail": {
+    "agents": 25,
+    "skills": 47,
+    "packs": 9,
+    "source": "v3_gate A1 断言原文『维度不变 25/47/9』",
+    "live": true
+  },
+  "gate_artifacts": {
+    "gate_fusion_v4_json": {
+      "size": 7864,
+      "mtime": "2026-12-09 09:05:47",
+      "sha16": "713165488640113c",
+      "note": "闸①按任务书授权以 --json 重写该文件；写后字节数与 SHA256 与写入前完全一致（7864 B / 713165488640113c…），故与 SHA256SUMS 第 194 行仍逐字节一致，不触发自指回环。"
+    },
+    "sha256sums": {
+      "size": 44424,
+      "mtime": "2026-12-07 10:43:08",
+      "lines": 464,
+      "line194_sha16": "713165488640113c",
+      "match": true,
+      "note": "闸①内 [SUMS] OK → 464 条复算一致（report_only，不自动重建）。"
+    }
+  },
+  "gates": [
+    {
+      "id": "g1",
+      "name": "v3_gate 结构/契约闸",
+      "cmd": "python scripts/v3_gate.py --json reports/gate_fusion_v4.json",
+      "passed": 34,
+      "total": 34,
+      "seconds": 4.377,
+      "status": "COUNT_DRIFT",
+      "detail": "SUMS 464 条复算一致；A1 维度不变 25/47/9；A4.1–A14.1 共 34 项断言全 PASS；failed=[]；verdict=PASS。",
+      "evidence": "{\"passed\": 34, \"total\": 34, \"failed\": [], \"verdict\": \"PASS\"}",
+      "expected": "32/32",
+      "match": false,
+      "script_path": "scripts/v3_gate.py",
+      "tree_source": "real_repo",
+      "script_md5": "84c30ec72eb7636b57382f1a10b11140",
+      "scope": "real_repo"
+    },
+    {
+      "id": "g2",
+      "name": "unittest 全量测试",
+      "cmd": "python -m unittest discover -s tests",
+      "passed": 2525,
+      "total": 2525,
+      "seconds": 74.848,
+      "status": "COUNT_DRIFT",
+      "detail": "Ran 2525 tests in 69.465s；OK；输出含 ResourceWarning（不影响判定）。",
+      "evidence": "Ran 2525 tests in 69.465s / OK",
+      "expected": "34 OK",
+      "match": false,
+      "script_path": "tests/（python -m unittest discover -s tests）",
+      "tree_source": "real_repo",
+      "script_md5": "N/A（目录，无单文件摘要）",
+      "scope": "real_repo"
+    },
+    {
+      "id": "g3",
+      "name": "launch_local selftest 自检包",
+      "cmd": "python scripts/launch_local.py selftest",
+      "passed": 26,
+      "total": 26,
+      "seconds": 0.258,
+      "status": "COUNT_DRIFT",
+      "detail": "G1–G26 全 PASS；==> 26/26；G15 packs agents=25/skills=47；G22 metab 52/52；G25 persona_quartet 8/8；G26 fairytale_king 7/7。",
+      "evidence": "==> 26/26",
+      "expected": "25/25",
+      "match": false,
+      "script_path": "scripts/launch_local.py",
+      "tree_source": "real_repo",
+      "script_md5": "62ba81c34e8c8046f512d3a4967f3690",
+      "scope": "real_repo"
+    },
+    {
+      "id": "g4",
+      "name": "verify_skill_matrix 技能矩阵",
+      "cmd": "python scripts/verify_skill_matrix.py",
+      "passed": 17,
+      "total": 17,
+      "seconds": 0.284,
+      "status": "PASS",
+      "detail": "selftest groups=17, passed=17, ok=true；runtime.skills=1199；runtime.digest=9a565741e1f72ab7；mount mounted=12 / core_before=0 / core_after=12；matrix_id=SG-MATRIX-SKILL-HOLOAEON-V3.0；distinct_mechanisms=3。",
+      "evidence": "groups=17, passed=17, ok=true",
+      "expected": "passed=17",
+      "match": true,
+      "script_path": "scripts/verify_skill_matrix.py",
+      "tree_source": "real_repo",
+      "script_md5": "436ee6105985380c95f56e32b65c9162",
+      "scope": "real_repo"
+    },
+    {
+      "id": "g5",
+      "name": "redline_scan 红线扫描",
+      "cmd": "python scripts/redline_scan.py",
+      "passed": 167,
+      "total": 167,
+      "seconds": 0.53,
+      "status": "PASS",
+      "detail": "扫描文件数：167；结果：干净（零违规）。",
+      "evidence": "扫描文件数：167 / 结果： 干净（零违规）",
+      "expected": "零违规",
+      "match": true,
+      "script_path": "scripts/redline_scan.py",
+      "tree_source": "real_repo",
+      "script_md5": "6e3f9412098e282dae2d89e5a6acac27",
+      "scope": "real_repo"
+    },
+    {
+      "id": "g6",
+      "name": "verify_fusion_upgrade 冷热插拔融合",
+      "cmd": "python scripts/verify_fusion_upgrade.py",
+      "passed": 17,
+      "total": 17,
+      "seconds": 0.199,
+      "status": "PASS",
+      "detail": "清单可复算 695abe24f02eb880；核心九包 9；扩展包 21；cold9/hot21；热插拔 8 技能+2 角色；往返恢复 {0,0}；核心包拒绝卸载；内部协议六步全通；外部协议零网络（cheapest→local / largest_context→cloud）；契约正例 CT-ed892808863b；回执封缄 c260b40d25b57ebb；六机制 6 行；12→17 显式映射 mapped12/pending5；十二批九字段写满；总工时 15.0；快照现算 {agents:25, skills:47, packs:9}。",
+      "evidence": "结果：17/17 全绿",
+      "expected": "17/17",
+      "match": true,
+      "script_path": "scripts/verify_fusion_upgrade.py",
+      "tree_source": "real_repo",
+      "script_md5": "562eaa1e32d383d527984b5bfea9ec28",
+      "scope": "real_repo"
+    },
+    {
+      "id": "g7",
+      "name": "ivsa 开源发布自检（integrative-rehab-vsa）",
+      "cmd": "cd F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa && python main.py",
+      "passed": 21,
+      "total": 21,
+      "seconds": 0.751,
+      "status": "PASS",
+      "detail": "G1–G21 全 PASS；自检 21/21 组 PASS | 断言 21/21 通过；含 G19 零剂量/雷公藤 E13、G20 三场证据卡、G21 模型适配横切层；红线声明含『仿真≠证明/不代决策/碳基终裁』。",
+      "evidence": "自检: 21/21 组 PASS | 断言 21/21 通过",
+      "expected": "21/21",
+      "match": true,
+      "script_path": "F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa\\main.py",
+      "tree_source": "external_repo",
+      "script_md5": "310e7ab9e08292becc24eb14ab57afb8",
+      "scope": "external_repo"
+    }
+  ],
+  "incidents": [],
+  "watch_items": [
+    {
+      "id": "a12_self_reference_recurrence_risk",
+      "status": "closed_today",
+      "detail": "闸①仍为『先校验 SHA256SUMS 再写 gate_fusion_v4.json』结构（机制面未改）。今日闸①输出字节与写入前一致（7864 B / 713165488640113c…），故第 194 行复算通过，未复发。若闸输出内容随日期/配置变化，仍可能再撞清单，需人工授权批次重建 P38-A 重钉。"
+    },
+    {
+      "id": "acceptance_criteria_drift",
+      "status": "open",
+      "detail": "任务书写 v3_gate 32/32、单测 34 OK、selftest 25/25；仓库真实为闸① 34 闸项、2525 单测、26 自检包。漂移源为台账 B0 行原文，票据双写不降级。"
+    },
+    {
+      "id": "batch_pointer_stale",
+      "status": "open",
+      "detail": "reports/current_batch.txt 仍为 V2.1（非法指针，同型第 7 次）；需人工指令修正，本任务只读不写。"
+    },
+    {
+      "id": "state_beacon_stale",
+      "status": "open",
+      "detail": "state_beacon.json 停在 batch V83 / updated_at 2026-11-14 / doc_version 0.9.77 / extra_packs 19，滞后多批（同型第 3+ 次）。"
+    },
+    {
+      "id": "v110_admission_unverified",
+      "status": "open",
+      "detail": "HEAD b9d5ac6『V110 记账入账』是否走完 B7 式准入（admission_ledger SIGNED/ADMITTED）未核；日检不评价，仅标注。"
+    },
+    {
+      "id": "third_party_baseline_20261208",
+      "status": "open",
+      "detail": "reports/daily_baseline_20261208.md（untracked，12-08 09:09 生成）非本任务产物，其结论『7/7 全绿 → 可推进批次』与本任务口径需人工裁定。"
+    }
+  ],
+  "failures": [
+    {
+      "gate": "g1",
+      "item": "v3_gate 闸项计数",
+      "expected": "32/32",
+      "actual": "34/34",
+      "kind": "验收口径与仓库现状不符（测试全通过，非代码回归）；计数漂移双写不降级，不删测试/降版本对齐。"
+    },
+    {
+      "gate": "g2",
+      "item": "unittest 用例计数",
+      "expected": "34 OK",
+      "actual": "2525 tests OK",
+      "kind": "验收口径与仓库现状不符（测试全通过，非代码回归）；计数漂移双写不降级。"
+    },
+    {
+      "gate": "g3",
+      "item": "launch_local selftest 计数",
+      "expected": "25/25",
+      "actual": "26/26",
+      "kind": "验收口径与仓库现状不符（自检全通过，非代码回归）；计数漂移双写不降级。"
+    }
+  ],
+  "acceptance_check": {
+    "criteria_drift": true,
+    "criteria_note": "任务书验收口径与仓库实测口径结构性不符：任务书 v3_gate 32/32 / 单测 34 OK / selftest 25/25，仓库实测闸① 34 闸项 / 2525 单测 / 26 自检包 / fusion 17/17。票据并列双写，不擅自降级或改写任务书口径。",
+    "items": [
+      {
+        "item": "v3_gate",
+        "expected_by_task": "32/32",
+        "actual": "34/34",
+        "verdict": "PASS(超集)",
+        "match": false
+      },
+      {
+        "item": "A1 detail",
+        "expected_by_task": "{\"agents\":25,\"skills\":47,\"packs\":9}",
+        "actual": "{\"agents\":25,\"skills\":47,\"packs\":9}",
+        "verdict": "MATCH",
+        "match": true
+      },
+      {
+        "item": "unittest",
+        "expected_by_task": "34 OK",
+        "actual": "2525 tests OK",
+        "verdict": "PASS(超集)",
+        "match": false
+      },
+      {
+        "item": "launch selftest",
+        "expected_by_task": "25/25",
+        "actual": "26/26",
+        "verdict": "PASS(超集)",
+        "match": false
+      },
+      {
+        "item": "skill_matrix",
+        "expected_by_task": "passed=17",
+        "actual": "groups=17, passed=17, ok=true",
+        "verdict": "MATCH",
+        "match": true
+      },
+      {
+        "item": "redline",
+        "expected_by_task": "零违规",
+        "actual": "167 文件 / 零违规",
+        "verdict": "MATCH",
+        "match": true
+      },
+      {
+        "item": "fusion",
+        "expected_by_task": "17/17",
+        "actual": "17/17",
+        "verdict": "MATCH",
+        "match": true
+      },
+      {
+        "item": "ivsa",
+        "expected_by_task": "21/21",
+        "actual": "21/21 组 PASS / 断言 21/21",
+        "verdict": "MATCH",
+        "match": true
+      }
+    ]
+  },
+  "batch_stop": false,
+  "batch_stop_reason": "七闸全部 exit 0、零失败，当日批次无需停工。注意：本票据只评价基线闸门，不构成自动准入；批次推进仍需人工授权。",
+  "signature": {
+    "brand": "桃花庵出品",
+    "project": "中科国度",
+    "seal": "潮起开门，潮落闭嘴",
+    "disclaimer": "仿真≠证明，碳基终裁；不构成自动准入"
+  },
+  "notes": [
+    "本轮全部操作只读：未 git add/commit/push，未改任何源码，未自动准入，未新建定时任务。",
+    "闸① --json 写盘为任务书明确要求；实测写入前后字节与 SHA256 一致（7864 B / 713165488640113c…）。",
+    "闸⑦ 目录 F:\\doubaowork\\开源发布_中西医融合康复工程_20261026\\integrative-rehab-vsa 存在且自检通过。",
+    "evidence_class=simulated：本票据为仿真基线自检记录，不代表临床或生产结论。",
+    "DG-REPAIR-20261209 修复：DG-01 恢复每闸 expected/match/status，计数漂移判 COUNT_DRIFT；DG-02 本票据落盘 holoaeon/reports/；DG-03 顶层补 workdir/tree_fingerprint/is_snapshot/snapshot_date；DG-04 补 admissible=false/auto_admit=false，verdict=GREEN_SIMULATED_NOT_ADMITTABLE；DG-05 登记 1199（去重唯一）/1229（索引原始条目）双口径；DG-06 每闸补 script_path/tree_source/script_md5。"
+  ],
+  "workdir": {
+    "repo_root": "F:\\doubaowork\\holoaeon",
+    "run_side": "real_repo",
+    "note": "七闸运行侧为真实仓工作树（git HEAD b9d5ac6）；_ci_sim/tree 为只读对照冻结快照。"
+  },
+  "tree_fingerprint": {
+    "snapshot_root": "F:\\doubaowork\\holoaeon_lathe\\_ci_sim\\tree",
+    "has_git": false,
+    "snapshot_date": "2026-11-13 22:02:46",
+    "note": "冻结快照无 .git、全量 mtime 2026-11-13 22:02:46；只读引用，未回写本体。",
+    "snapshot_script_md5": {
+      "g1": "495944140c69b00842863ac58ba1a4ef",
+      "g3": "2639192c083d6b7f8394f4d122668ed3",
+      "g4": "436ee6105985380c95f56e32b65c9162",
+      "g5": "6e3f9412098e282dae2d89e5a6acac27",
+      "g6": "eff9533f8dc17a9054e2b7f0a167eade"
+    }
+  },
+  "is_snapshot": false,
+  "snapshot_date": "2026-11-13 22:02:46",
+  "admissible": false,
+  "auto_admit": false,
+  "skills_count_source": "1199 = 运行时 runtime.rows 按 name 去重后的唯一技能数（verify_skill_matrix.py out.runtime.skills）；1229 = 索引 data/skill_matrix_index.json 原始条目数（index.count / len(skills)，含 30 条重名行）；两口径 digest 同为 9a565741e1f72ab7，非两个不同索引。",
+  "skills_count_raw": {
+    "index_count": 1229,
+    "runtime_unique": 1199,
+    "dup_name_rows": 30,
+    "dup_names_stat": 60,
+    "digest": "9a565741e1f72ab7",
+    "index_path": "data/skill_matrix_index.json",
+    "index_field": "index.count / len(index.skills)（含重名条目）",
+    "runtime_field": "scripts/verify_skill_matrix.py → out.runtime.skills = len(rt.rows)；skill_matrix/runtime.py 按 name 去重",
+    "verification": "两口径如实双写，不挑改任一数字"
+  },
+  "count_drift_gates": [
+    "g1",
+    "g2",
+    "g3"
+  ],
+  "repair_batch": "DG-REPAIR-20261209",
+  "version_tag": "20262101",
+  "repaired_at": "2026-12-10 02:43:06"
+}

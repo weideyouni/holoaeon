@@ -7,8 +7,8 @@
   "genesis": {
     "base_head_measured": "c65d521",
     "base_head_note": "2026-11-17 V86 提交后现场 git rev-parse 回读：c65d521（批前 5d2bb37）；禁写死",
-    "spec_sha256_measured": "a45c5e77275b8ed101b9202eca7fbd9ba9abb64a7d092856ffd15dbdd2c663cb",
-    "spec_sha256_note": "V86 落地前后必须 byte-identical；spec.py VERSION/RUNTIME_ID 参与 ReproHash 黄金值 2fc892cf9af6e755，零改动",
+    "spec_sha256_measured": "6e14d18bec26f0cb333cc8d7e5d5f5aac29f9c09762871690aaaa5b6e656cca4",
+    "spec_sha256_note": "V86 落地前后必须 byte-identical；spec.py VERSION/RUNTIME_ID 参与 ReproHash 黄金值 2fc892cf9af6e755，零改动。V111（JP-FED 扬弃闭环·语学联邦域 ring13 节点·2026-12-10递版闭环补钉）：spec.py DOC_VERSION 0.9.106→0.9.107，整文件重钉 6e14d18bec26f0cb333cc8d7e5d5f5aac29f9c09762871690aaaa5b6e656cca4（前值 a45c5e77275b8ed101b9202eca7fbd9ba9abb64a7d092856ffd15dbdd2c663cb）；axioms/homology/loci 未动，genome_hash DIFF=0。",
     "frozen": [
       "VERSION=0.9.1",
       "layers=L1-L8",
