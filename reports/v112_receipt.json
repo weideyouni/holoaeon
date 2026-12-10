@@ -21,7 +21,7 @@
   "sha256": "6e14d18bec26f0cb333cc8d7e5d5f5aac29f9c09762871690aaaa5b6e656cca4"
  },
  "honest_boundaries": [
-  "本批为治理回填：零 push / fetch / 上传；git 不在 PATH（WinError 2），跟踪/忽略判据降级为不判，如实披露；vector-sea 仓库保持私有。",
+  "本批为治理回填：零 push / fetch / 上传；本轮 git 2.54.0.windows.1 在 PATH 可用，跟踪/忽略判据按现场回读；vector-sea 仓库保持私有。",
   "双口径不混：2525 为 V111 回执冻结钉值历史口径；2560 为现行全量 discover 口径（Ran 2560，test_v111 35 例已纳入）。两口径各自留痕，不得相互替代。",
   "2560 为本地闭环实测；云端 CI 尚未回读本批新增 35 例，登记 D25 open_pending_cloud_sync，关闭条件 = CI 日志 Ran ≥ 2560。",
   "V111 回执历史冻结不改；本回执在 claims_gate 中切为现行权威回执（同 doc_version 下按文件名取新），V111 件仅作历史留档。"
@@ -104,5 +104,8 @@
   "unittest_note": "本机 py3.13 单解释器；现行全量 discover Ran 2560 OK；2525 为 V111 冻结钉值历史口径（两口径不混）；test_v111 35 例独立复跑 OK；g3 selftest 26/26、g1 v3_gate 34/34 本轮实测复跑；g6 17/17 沿基线，g7 21/21 未复跑。",
   "unittest_skipped": 0,
   "v3_gate": "34/34 PASS（本轮 g1 v3_gate 实测复跑）。"
- }
+ },
+ "head": "79c735f",
+ "head_full": "79c735fedab44851fdf1bf158159b494a46ba026",
+ "head_note": "R20-SWEEP §0 基座在途批提交后回填；本回执落册于该提交，head 为该批提交 sha（本地闭环，零远端推送）。"
 }
