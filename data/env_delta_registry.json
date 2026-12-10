@@ -213,7 +213,7 @@
    "title": "解释器矩阵：本机 3.13.14 vs CI 3.8 / 3.10 / 3.12"
   },
   {
-   "caliber_note": "V111 本机 2560/0/2560 对云端 2177/33/2144；ran −383 / executed −416 / skip +33，其中 D01 −5、D04 skip+3、D15 −103、D17 −43、D18 −46、D19 −18、D20 −23、D21 −29、D22 −15、D23 −12、D24 −54、D25 −35（合计 −383）",
+   "caliber_note": "V111 本机 2560/0/2560 对云端 2177/33/2144；ran −383 / executed −416 / skip +33，其中 D01 −5、D04 skip+3、D15 −103、D17 −43、D18 −46、D19 −18、D20 −23、D21 −29、D22 −15、D23 −12、D24 −54、D25 −35（合计 −383）；V116 本机 2572/0/2572 对云端 2177/33/2144，ran −395 / executed −428 / skip +33，新增 D26 −12（MNEMO 12 例尚未上云），合计 −395。",
    "cloud": {
     "evidence": "CI run 43643023044 · py3.12 job 132594550352 日志 Ran 2177 / skipped 33；py3.10 132594550278 / py3.8 132594550080 同值（三 job success）",
     "executed": 2144,
@@ -222,7 +222,7 @@
    },
    "dimension": "parity_main_suite",
    "gap": {
-    "executed_diff": -416,
+    "executed_diff": -428,
     "explained_by": [
      "D01",
      "D04",
@@ -235,23 +235,32 @@
      "D22",
      "D23",
      "D24",
-     "D25"
+     "D25",
+     "D26"
     ],
-    "ran_diff": -383,
+    "ran_diff": -395,
     "skip_diff": 33
    },
    "guards": [],
    "id": "D08",
    "local": {
-    "evidence": "本机 python -m unittest discover -s tests 实测（R20/V112 收口：Ran 2560 / skipped 0，py3.13；2525 + V111 test_v111_lingua_fed 35 例）",
-    "executed": 2560,
-    "ran": 2560,
+    "evidence": "本机 python -m unittest discover -s tests 实测（V117 R20-TAIL 收口：Ran 2572 / skipped 0，py3.13；含 mnemo_salvage 12 例 test_mnemo_salvage）",
+    "executed": 2572,
+    "ran": 2572,
     "skipped": 0
    },
    "measured_at": "2026-12-11",
    "risk_tier": "fast",
    "suite": "main",
-   "title": "主套双端计数对账（tests/）"
+   "title": "主套双端计数对账（tests/）",
+   "local_delta": {
+    "from": 2560,
+    "to": 2572,
+    "added": 12,
+    "batch": "V116",
+    "evidence": "reports/v116_receipt.json",
+    "note": "本机全量 discover 2572 = 2560 + mnemo_salvage 12 例；头条回读式刷新（禁写死），差值挂本批回执引证闭环。"
+   }
   },
   {
    "caliber_note": "临时条目生命周期已收口：本批 55 例在 run 43540948562 全部执行，not_discovered.cloud 置 0，D08 的 ran_diff 回到 -5、executed_diff 回到 -35。条目保留可追溯，但已不参与差值解释。",
@@ -728,6 +737,34 @@
    "status": "open_pending_cloud_sync",
    "suite": "main",
    "title": "本批 V111 新增 35 例尚未上云（待 CI 回读后关闭）"
+  },
+  {
+   "batch": "V116",
+   "title": "本批 V116 MNEMO 新增 12 例尚未上云（待 CI 回读后关闭）",
+   "dimension": "batch_not_yet_on_cloud",
+   "suite": "main",
+   "status": "open_pending_cloud_sync",
+   "risk_tier": "fast",
+   "guards": [],
+   "cloud": {
+    "evidence": "本批尚未推送，云端口径仍为前批 2177",
+    "value": "pending"
+   },
+   "local": {
+    "evidence": "本机 2572 = V111 2560 + V116 MNEMO 12（Ran 2572 tests 实测，py3.13，skipped 0 / failures 0）",
+    "value": "present"
+   },
+   "not_discovered": {
+    "cloud": 12,
+    "local": 0
+   },
+   "skip_attributed": {
+    "cloud": 0,
+    "local": 0
+   },
+   "measured_at": "2026-12-11",
+   "caliber_note": "V116 MNEMO 新增 12 例（tests/test_mnemo_salvage.py，对话记忆营养挖掘引擎）仅在本机；推送前云端不得假装已跑。关闭条件 = CI 日志 Ran ≥ 2572。",
+   "id": "D26"
   }
  ],
  "measurement_protocol": {
@@ -746,5 +783,5 @@
   "simulation": "本机云端条件模拟（v80_cloud_sim2.py：patch os.path.isdir/exists 判 F 盘与客仓/交付包不存在）"
  },
  "schema": "ENV-DELTA-REGISTRY-v1",
- "self_digest": "e35c867d7d9ed674"
+ "self_digest": "2b4b4ee21f4bc5de"
 }

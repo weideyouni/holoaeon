@@ -10,7 +10,7 @@
 四接口（规格 §3.6）
 ==================
 · ``collect(export_bundle)`` -> raw_manifest   只吃官方导出/手动复制的本地源
-· ``distill(raw_manifest)``  -> cards          三类卡 + 评分 + 溯源
+· ``distill(raw_manifest)``  -> cards          三类卡 + 命中标志 + 溯源
 · ``query(keywords|coord)``  -> hits           委托向量海/语义坐标的本地确定性索引
 · ``inject(query_ctx)``       -> nutrient_pack 注入五人组工作流（不自动生效）
 
@@ -23,6 +23,9 @@
   红线项（令牌、路径、账号ID、手机号）确定性剥离；其余泛化列入待办。
 · 诚实边界：evidence_class=simulated ≠ 证明；任一价值指标未知即整体记 None，
   禁估算；卡状态标签与溯源指针必填，无溯源不得入池。
+· 零评分：``value.hit_flags`` 仅为 0/1 确定性命中布尔位，非加权评分，禁聚合
+  公式；任何连续分值不入库。``origin.source_kind=local_trajectory`` 如实标注
+  本机工作区会话轨迹来源，不虚标官方分享导出。
 · 模块级挂载：不动 PACK_ORDER / layers / DIMENSION_FREEZE；ring23 打捞与经络
   检索的下游领域纵队，不新增环、不改环面调度顺序。
 """
@@ -43,6 +46,13 @@ EVIDENCE_CLASS = "simulated"
 SEAL = "潮起开门，潮落闭嘴"
 SCHEMA = "MNEMO-POOL-CARD/1.0"
 PLATFORM = "doubao"
+# A1 溯源如实标注：原料为本机工作区会话轨迹，非官方分享导出
+SOURCE_KIND = "local_trajectory"
+# A3 批次勘误：原始 BATCH 字段不改（append-only），实际提交序登记于此
+BATCH_ACTUAL = "V116"
+# 字段版本升级登记（1.1：origin.source_kind / origin.export_path 如实重标；
+# value.proxies 更名 value.hit_flags，0/1 确定性命中布尔语义，禁加权聚合公式）
+FIELD_REVISION = "1.1"
 
 CHAIN_POSITION: Dict[str, Any] = {
     "ring": 23,
@@ -321,7 +331,8 @@ def collect(export_bundle: Dict[str, Any]) -> Dict[str, Any]:
         "version": VERSION,
         "evidence_class": EVIDENCE_CLASS,
         "platform": PLATFORM,
-        "export_path": "official_share",
+        "source_kind": SOURCE_KIND,
+        "export_path": "local_workspace",
         "sources": {
             "trajectory": counts.get("trajectory", 0),
             "history_task": counts.get("history_task", 0),
@@ -351,12 +362,15 @@ def _build_card(seq: int, entry: Dict[str, Any], turns: List[Dict[str, Any]]) ->
     # 价值指标：可确定性派生的子分；novelty/insight/reusability/redundancy
     # 无对照语料不可算 → 记 None；任一未知则整体 value=None（禁估算）。
     kw_n = len(keywords)
-    proxies = {
-        "utility": round(min(1.0, kw_n / 10.0), 4),
-        "prompt_asset": 1.0 if seeds else 0.0,
+    # A2 零评分纪律：hit_flags 全为 0/1 确定性命中布尔位（未知记 None），
+    # 不产出连续加权分、禁任何聚合公式；novelty/insight/reusability/redundancy
+    # 无对照语料不可算 → 记 None，任一未知整体 value.score=None（禁估算）。
+    hit_flags = {
+        "keyword_hit": 1 if keywords else 0,
+        "prompt_asset": 1 if seeds else 0,
         "novelty": None, "insight": None, "reusability": None, "redundancy": None,
     }
-    value: Optional[Dict[str, Any]] = {"proxies": proxies, "score": None}
+    value: Optional[Dict[str, Any]] = {"hit_flags": hit_flags, "score": None}
 
     source_id = entry["source_id"]
     card_id = f"mnemo_{source_id}_{seq:04d}"
@@ -366,7 +380,8 @@ def _build_card(seq: int, entry: Dict[str, Any], turns: List[Dict[str, Any]]) ->
         "id": card_id,
         "origin": {
             "platform": PLATFORM,
-            "export_path": "official_share",
+            "source_kind": SOURCE_KIND,
+            "export_path": "local_workspace",
             "exported_at": None,
             "raw_hash": entry["raw_hash"],
         },
@@ -478,6 +493,8 @@ def distill(raw_manifest: Dict[str, Any]) -> Dict[str, Any]:
         "schema": SCHEMA,
         "engine_id": ENGINE_ID,
         "batch": BATCH,
+        "batch_actual": BATCH_ACTUAL,
+        "field_revision": FIELD_REVISION,
         "version": VERSION,
         "evidence_class": EVIDENCE_CLASS,
         "seal": SEAL,

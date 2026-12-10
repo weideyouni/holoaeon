@@ -92,6 +92,18 @@ class TestMnemoSalvage(unittest.TestCase):
                       "value", "provenance", "status"):
             self.assertIn(field, card)
         self.assertEqual(card["origin"]["platform"], "doubao")
+        # A1 溯源如实：本机工作区会话轨迹，非官方分享导出
+        self.assertEqual(card["origin"]["source_kind"], "local_trajectory")
+        self.assertEqual(card["origin"]["export_path"], "local_workspace")
+        # A2 零评分：hit_flags 为 0/1 确定性命中布尔位，无连续加权分、无 proxies
+        self.assertNotIn("proxies", card["value"])
+        self.assertIn("hit_flags", card["value"])
+        flags = card["value"]["hit_flags"]
+        self.assertIn(flags["keyword_hit"], (0, 1))
+        self.assertIn(flags["prompt_asset"], (0, 1))
+        # A3 批次勘误：原始 batch 不改，batch_actual 登记实际提交序
+        self.assertEqual(pool["batch_actual"], "V116")
+        self.assertEqual(pool["field_revision"], "1.1")
         self.assertEqual(card["status"], "在建")
 
     def test_04_secret_phone_redacted(self):

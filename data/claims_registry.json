@@ -457,12 +457,12 @@
   },
   "main_suite": {
    "authority": "unittest_discover_measured",
-   "caliber_note": "V106 主套实测 2471；V108/V109 discover 实测 2525（净增 54：compress_operators 16 + cost_shift_scheduler 12 + gap_monitor 12 + numeric_narcotics_scan 14）；V111 test_v111_lingua_fed 35 例纳入后全量 discover 2560（2525+35，本机 py3.13）。2525 为 V111 回执冻结钉值历史口径，2560 为现行全量 discover 口径，两口径不混。",
+   "caliber_note": "V106 主套实测 2471；V108/V109 discover 实测 2525（净增 54：compress_operators 16 + cost_shift_scheduler 12 + gap_monitor 12 + numeric_narcotics_scan 14）；V111 test_v111_lingua_fed 35 例纳入后全量 discover 2560（2525+35，本机 py3.13）。2525 为 V111 回执冻结钉值历史口径，2560 为现行全量 discover 口径，两口径不混。；V116 test_mnemo_salvage 12 例纳入后全量 discover 2572（2560+12，本机 py3.13），2572 为现行全量 discover 口径",
    "non_evidence": [
     "runtime_snapshot",
     "timeboxed_historical"
    ],
-   "observed": 2560,
+   "observed": 2572,
    "observed_at": "2026-12-11"
   },
   "redline": {
@@ -579,13 +579,13 @@
    "effective_from": "2025",
    "id": "PHC-2025",
    "max_age_days": 180,
-   "note": "只存文号指针，不复制规范全文（V89-A 插入济世主旨段后按整文件实测重算 sha16）；NA-V1 2026-11-22 台账行 V90 改号致 README.zh-CN.md 变（186830B），pin 随源更新（仅台账行，公卫口径段未改）；NA-V1 复算闸活体行 362→363 同步致 README.zh-CN.md sha16 再变，pin 随源更新；MR-V10 2026-11-24 A1 修法后 README.zh-CN.md 台账增 V96 行（188611B），pin 随源按整文件 _file_sha16 重算；QC-V1（2026-11-25）：README.zh-CN.md 台账增 V97 行（qicangaeon 启藏建仓批），整文件 sha16 随源重算 fc83325e856d4dd4；QC-V2 2026-11-26 README.zh-CN.md 台账增 V98 行（190670B），pin 随源更新（仅台账行，公卫口径段未改）。；ED-V1 2026-11-26 README.zh-CN.md 台账增 V100 行（eduaeon 教育环第八员，193114B），pin 随源按整文件 _file_sha16 重算（仅台账行，公卫口径段未改）；FG-V2 2026-11-28 README.zh-CN.md 台账随 V101 批次变动，pin 随源按整文件 _file_sha16 重算 d266f306bb6f3d99（仅台账行，公卫口径段未改）。；V102 2026-11-28 README.zh-CN.md 台账随 V102 批次变动（195108B），pin 随源按整文件 _file_sha16 重算 670d9787d505d2b0（仅台账行，公卫口径段未改）；V103 2026-11-28 README.zh-CN.md 台账随 V103 批次变动，pin 随源按整文件 _file_sha16 重算 9efd4ca52667efd2（仅台账行，公卫口径段未改）；V104 2026-11-29 README.zh-CN.md 随方剂速查插件批次变动（197504B），pin 随源按整文件 _file_sha16 重算 72b69277171f4e7b（仅台账行，公卫口径段未改）。；V105 2026-12-01 README.zh-CN.md 随童话之王创作联盟批次变动（199471B），pin 随源按整文件 _file_sha16 重算 2f67b3f3d5c60da2（仅台账行，公卫口径段未改）。；V109 2026-12-06 README.zh-CN.md 门禁行随 V109 批次刷新（167 文件 0 违规 / 464 条 0 不匹配，201397B），pin 随源按整文件 _file_sha16 重算 e064b6300193d1b6（仅门禁/验收行，公卫口径段未改）。；V109 2026-12-06 README.zh-CN.md 验收/门禁行随 V108/V109 批次刷新（主套 2525 OK / 合计 2557，167 文件 0 违规 / 464 条 0 不匹配），pin 随源按整文件 _file_sha16 重算 8b6933005771f0eb（仅门禁/验收行，公卫口径段未改）。；V111 2026-12-10 README.zh-CN.md 随 JP-FED-LINGUA 语学联邦引擎批次变动（204585B），pin 随源按整文件 _file_sha16 重算 6f499c59aed7e3cb（仅批次表/门禁枚举/验收复算闸/引擎专段，公卫口径段未改）。；V111 2026-12-10 README.zh-CN.md 门禁/验收段 redline 167→168 随源刷新，pin 重算 a79acfe43cb60709（仅门禁/验收行，公卫口径段未改）。；R20/V112 2026-12-11 README.zh-CN.md 门禁/验收段随 readme 回读式改造与 #179 钩子三件套入册再次变动，pin 随源按整文件 _file_sha16 重算 5f10f2d8734bb90f（仅门禁/验收/复算闸行，公卫口径段未改）。；R20-SWEEP 2026-12-11 README.zh-CN.md 复算闸条目数 469→500 随源刷新，pin 按整文件 _file_sha16 重算 f82306413ea02221（仅门禁/验收/复算闸行，公卫口径段未改）；V116 2026-12-11 README.zh-CN.md 门禁/验收/复算闸段 redline 168→169、复算闸 500→503 随源刷新，pin 按整文件 _file_sha16 重算 52d7b2de169440ed（仅门禁/验收/复算闸行，公卫口径段未改）",
+   "note": "只存文号指针，不复制规范全文（V89-A 插入济世主旨段后按整文件实测重算 sha16）；NA-V1 2026-11-22 台账行 V90 改号致 README.zh-CN.md 变（186830B），pin 随源更新（仅台账行，公卫口径段未改）；NA-V1 复算闸活体行 362→363 同步致 README.zh-CN.md sha16 再变，pin 随源更新；MR-V10 2026-11-24 A1 修法后 README.zh-CN.md 台账增 V96 行（188611B），pin 随源按整文件 _file_sha16 重算；QC-V1（2026-11-25）：README.zh-CN.md 台账增 V97 行（qicangaeon 启藏建仓批），整文件 sha16 随源重算 fc83325e856d4dd4；QC-V2 2026-11-26 README.zh-CN.md 台账增 V98 行（190670B），pin 随源更新（仅台账行，公卫口径段未改）。；ED-V1 2026-11-26 README.zh-CN.md 台账增 V100 行（eduaeon 教育环第八员，193114B），pin 随源按整文件 _file_sha16 重算（仅台账行，公卫口径段未改）；FG-V2 2026-11-28 README.zh-CN.md 台账随 V101 批次变动，pin 随源按整文件 _file_sha16 重算 d266f306bb6f3d99（仅台账行，公卫口径段未改）。；V102 2026-11-28 README.zh-CN.md 台账随 V102 批次变动（195108B），pin 随源按整文件 _file_sha16 重算 670d9787d505d2b0（仅台账行，公卫口径段未改）；V103 2026-11-28 README.zh-CN.md 台账随 V103 批次变动，pin 随源按整文件 _file_sha16 重算 9efd4ca52667efd2（仅台账行，公卫口径段未改）；V104 2026-11-29 README.zh-CN.md 随方剂速查插件批次变动（197504B），pin 随源按整文件 _file_sha16 重算 72b69277171f4e7b（仅台账行，公卫口径段未改）。；V105 2026-12-01 README.zh-CN.md 随童话之王创作联盟批次变动（199471B），pin 随源按整文件 _file_sha16 重算 2f67b3f3d5c60da2（仅台账行，公卫口径段未改）。；V109 2026-12-06 README.zh-CN.md 门禁行随 V109 批次刷新（167 文件 0 违规 / 464 条 0 不匹配，201397B），pin 随源按整文件 _file_sha16 重算 e064b6300193d1b6（仅门禁/验收行，公卫口径段未改）。；V109 2026-12-06 README.zh-CN.md 验收/门禁行随 V108/V109 批次刷新（主套 2525 OK / 合计 2557，167 文件 0 违规 / 464 条 0 不匹配），pin 随源按整文件 _file_sha16 重算 8b6933005771f0eb（仅门禁/验收行，公卫口径段未改）。；V111 2026-12-10 README.zh-CN.md 随 JP-FED-LINGUA 语学联邦引擎批次变动（204585B），pin 随源按整文件 _file_sha16 重算 6f499c59aed7e3cb（仅批次表/门禁枚举/验收复算闸/引擎专段，公卫口径段未改）。；V111 2026-12-10 README.zh-CN.md 门禁/验收段 redline 167→168 随源刷新，pin 重算 a79acfe43cb60709（仅门禁/验收行，公卫口径段未改）。；R20/V112 2026-12-11 README.zh-CN.md 门禁/验收段随 readme 回读式改造与 #179 钩子三件套入册再次变动，pin 随源按整文件 _file_sha16 重算 5f10f2d8734bb90f（仅门禁/验收/复算闸行，公卫口径段未改）。；R20-SWEEP 2026-12-11 README.zh-CN.md 复算闸条目数 469→500 随源刷新，pin 按整文件 _file_sha16 重算 f82306413ea02221（仅门禁/验收/复算闸行，公卫口径段未改）；V116 2026-12-11 README.zh-CN.md 门禁/验收/复算闸段 redline 168→169、复算闸 500→503 随源刷新，pin 按整文件 _file_sha16 重算 52d7b2de169440ed（仅门禁/验收/复算闸行，公卫口径段未改）；V117 R20-TAIL 2026-12-11 README.zh-CN.md 徽章/验收/门禁行主套 2560→2572 随源刷新（204608B），pin 按整文件 _file_sha16 重算 40b02fbcf489752d（仅门禁/验收/徽章行，公卫口径段未改）",
    "risk_tier": "annual",
    "runtime_pointer": "holoaeon/phc_chronic_engine.py#L4-L5",
    "runtime_role": "current",
    "runtime_value": "2025",
    "source_pointer": "README.zh-CN.md#公卫口径段（V41 小节）",
-   "source_sha16": "962b090b1c46d4e2",
+   "source_sha16": "40b02fbcf489752d",
    "status": "current",
    "verified_at": "2026-12-11",
    "version": "2025",
@@ -734,7 +734,7 @@
   }
  ],
  "schema": "CLAIMS-GATE-v1",
- "self_digest": "294f57f1ed45b019",
+ "self_digest": "a7aca6ba62470ae0",
  "totals": {
   "doc_claims": 22,
   "historical": 4,

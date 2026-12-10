@@ -2,17 +2,17 @@
  "batch": "V116",
  "date": "2026-12-11",
  "doc_pins": {
-  "mnemo_salvage_engine": "7d15d16a659a70a0",
-  "test_mnemo_salvage": "fc7a86d0921e2b1c",
+  "mnemo_salvage_engine": "709e225a0b67f6e7",
+  "test_mnemo_salvage": "98425832a38d31a4",
   "build_mnemo_index": "809341fbb6fbdc60",
-  "mnemo_pool_manifest": "2219abeb78227834",
+  "mnemo_pool_manifest": "f984f7ce565677f3",
   "mnemo_keyword_glossary": "fe8d270506d7c7d0"
  },
  "doc_version": "0.9.107",
  "doc_version_before": "0.9.107",
  "executor": "doubao mainagent (local windows powershell, py3.13)",
  "genome_change_class": "governance",
- "sub_batch": "AEON-MNEMO 对话记忆营养挖掘模块（SG-AEON-MNEMO-V1.0）落位 + 批次治理回填（注册簿基线 / 内部基准哈希 / SUMS / README 双份对账）",
+ "sub_batch": "AEON-MNEMO 对话记忆营养挖掘模块（SG-AEON-MNEMO-V1.0）落位 + 批次治理回填；§A 三修正：origin.source_kind=local_trajectory 如实重标、value.proxies 更名 hit_flags 0/1 确定性命中布尔、batch 增 batch_actual=V116（原值不改）；§B D08 头条 2560→2572 回读式刷新 + explained_by 闭环。",
  "repo": "holoaeon",
  "repo_path": "F:\\doubaowork\\holoaeon",
  "schema": "holoaeon.receipt/v1",
@@ -24,17 +24,17 @@
  "honest_boundaries": [
   "本批为本地闭环：零 push / fetch / 上传；本轮 git 2.54.0.windows.1 在 PATH 可用，跟踪/忽略判据按现场回读；vector-sea 仓库保持私有。",
   "MNEMO 为独立模块（非 pack），不入 EXTRA_PACK_ORDER，G15 25 agents / 47 skills / 9 packs 与维度锁 12 维未动；链位 ring23 下游，不 listen / 不常驻 / 不起线程 / 不写盘。",
-  "双口径不混：2560 为冻结头条口径；本机全量 discover 实测 2572（含 MNEMO 12 例 test_mnemo_salvage）。D08 本地头条刷新与 explained_by 闭环列入下一批治理，本回执头条不替代现场 discover。",
+  "D08 头条已闭环：本机全量 discover 实测 2572（含 MNEMO 12 例），badge/验收/门禁行回读式刷新与回执同源；云端 py3.12 2177/skip33 差值仍逐条登记于 env_delta_registry D08，未上云批次不冒认。",
   "营养池只存聚合卡片 / 关键词 / 提示词资产，不存原始线程；手机号与绝对路径在抽取层脱敏；EVIDENCE_CLASS=simulated，不估算未知指标。",
   "v112 回执历史冻结不改；本回执在 claims_gate 中切为现行权威回执（同 doc_version 下按文件名取新），v112 件仅作历史留档。"
  ],
  "main_suite_after": {
-  "attribution": "MNEMO 12 例独立复跑 OK；注册表四基线 core_py 168→169，两条内部基准 source_sha16 随提交参考字节重钉，self_digest 重算 9b6350d709815265；SHA256SUMS 500→503 条零 mismatch。",
-  "before_vs_after": "主套冻结头条 2560（本机 discover 2572，含 MNEMO 12 例；契约套 184）。",
+  "attribution": "MNEMO 12 例独立复跑 OK；注册表四基线 core_py 168→169，两条内部基准 source_sha16 随提交参考字节重钉；SHA256SUMS 504 条零 mismatch；§A 三修正后 manifest 1065 卡/8 域/2854 关键词重建。",
+  "before_vs_after": "主套本机全量 discover 2572（含 MNEMO 12 例；契约套 184）。",
   "py313": {
    "errors": 0,
    "failures": 0,
-   "ran": 2560,
+   "ran": 2572,
    "rc": 0,
    "skipped": 0,
    "verdict": "OK"
@@ -49,7 +49,7 @@
   }
  },
  "notes": [
-  "口径区分：verification.unittest_main=2560 为冻结头条口径；本机全量 discover 2572（MNEMO 12 例 test_mnemo_salvage）待下一批 D08 本地头条刷新与 explained_by 闭环。",
+  "口径区分：verification.unittest_main=2572 为本机全量 discover 实测（含 MNEMO 12 例 test_mnemo_salvage）；D08 本地头条刷新与 explained_by 闭环已随本批落册（D08.local_delta 挂 reports/v116_receipt.json 指针）。",
   "claims_registry self_digest=9b6350d709815265；env_delta_registry 25 条、self_digest=e35c867d7d9ed674 本批未动。",
   "SHA256SUMS 重建 504 条零 mismatch（注册表在册条目哈希重算；回执按历史先例入册）。",
   "g5 redline_scan 实测 169 文件 0 违规；g3 selftest 26/26；g1 v3_gate 34/34；genome_dna_gate PASS（spec_sha256 6e14d18b… 不变）。",
@@ -62,16 +62,16 @@
   },
   "zh": {
    "ledger": "最新 V107",
-   "sha16": "962b090b1c46d4e2"
+   "sha16": "40b02fbcf489752d"
   }
  },
  "registration_readback": {
   "claims_registry_json": {
-   "self_digest": "294f57f1ed45b019"
+   "self_digest": "a7aca6ba62470ae0"
   },
   "env_delta_registry_json": {
-   "entries": 25,
-   "self_digest": "e35c867d7d9ed674"
+   "entries": 26,
+   "self_digest": "2b4b4ee21f4bc5de"
   },
   "genome_spec_sha256_measured": "6e14d18bec26f0cb333cc8d7e5d5f5aac29f9c09762871690aaaa5b6e656cca4",
   "ledger_sources_doc_version": {
@@ -93,19 +93,19 @@
   "selftest": "26/26 PASS（g3 launch_local selftest 实测复跑）。",
   "unittest_errors": 0,
   "unittest_failures": 0,
-  "unittest_main": 2560,
+  "unittest_main": 2572,
   "unittest_main_py313": {
    "failed": 0,
-   "ran": 2560,
+   "ran": 2572,
    "rc": 0,
    "skipped": 0,
    "verdict": "OK"
   },
-  "unittest_note": "本机 py3.13 单解释器；冻结头条 discover Ran 2560 OK；本机全量 discover 2572（含 MNEMO 12 例），待下一批 D08 刷新；test_mnemo_salvage 12 例独立复跑 OK；g3 selftest 26/26、g1 v3_gate 34/34 本轮实测复跑；g6 17/17、g7 21/21 未复跑。",
+  "unittest_note": "本机 py3.13 单解释器；全量 discover Ran 2572 OK（含 MNEMO 12 例 test_mnemo_salvage）；D08 头条 2560→2572 回读式刷新并挂本回执引证闭环（explained_by 闭环登记于 env_delta_registry D08.local_delta）；test_mnemo_salvage 12 例独立复跑 OK；g3 selftest 26/26、g1 v3_gate 34/34 本轮实测复跑；g6 17/17、g7 21/21 未复跑。",
   "unittest_skipped": 0,
   "v3_gate": "34/34 PASS（g1 v3_gate 实测复跑）。"
  },
- "head": "b66c97f",
- "head_full": "b66c97f5654f72f57d59e585d2fb4eaa698bb1c8",
+ "head": "826ddf2",
+ "head_full": "826ddf21bf39985e40d0260df395dc20b19845fd",
  "head_note": "R20 在途批提交前基线 HEAD；本回执落册于本批提交，head 为提交前基线 sha（本地闭环，零远端推送）。"
 }
