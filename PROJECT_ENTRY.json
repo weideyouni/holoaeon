@@ -25,6 +25,6 @@
     "AGENT_FEED_*.md"
   ],
   "not_committed": "PROJECT_ENTRY.json 与 AGENT_FEED_*.md 属不提交件；只做入口索引，不进 SHA256SUMS",
-  "head": "89a8c08bd4c5c8a768403ac0de7cde3efbd81fea",
-  "head_lag": 0
+  "head": "a4bee05901363c6526cc948e87a694b6c1d5f8d1",
+  "head_lag": 1
 }
