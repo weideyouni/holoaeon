@@ -1,10 +1,10 @@
-# HoloAeon V3 gate run  (2026-11-22T10:39:17)
+# HoloAeon V3 gate run  (2026-12-11T02:23:38)
 
 ===== status =====
 $ scripts/launch_local.py status
 {
   "runtime_id": "HOLOAEON-RUNTIME-0.9.1",
-  "uptime_s": 0.0,
+  "uptime_s": 0.001,
   "agents": [
     "writing_planner",
     "writing_drafter",
@@ -136,18 +136,19 @@ $ scripts/launch_local.py selftest
 [PASS] G23 nephron — 62/62 肾单位 P0 包（24技能/0agent/7工作流/41字段/27码/10审视）
 [PASS] G24 uplift — 46/46 补齐短板升级包（24技能/0agent/7工作流/6单元/10审视/5缺陷/10裁决/22验收）
 [PASS] G25 persona_quartet — 8/8 四人全维度数字分身包（4技能/5角色/1工作流/4主体×7维度/归因仿真）
-==> 25/25
+[PASS] G26 fairytale_king — 7/7 童话之王创作联盟包（13技能/0角色/84条IP库/双笔法8维/五人组/只读mirraeon）
+==> 26/26
 exit=0
 
 ===== unittest34 =====
 $ -m unittest discover -s tests
-.....................F:\doubaowork\holoaeon\tests\test_check_sums.py:65: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmpzlwycqx7\\SHA256SUMS' mode='r' encoding='utf-8'>
+.....................F:\doubaowork\holoaeon\tests\test_check_sums.py:65: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmp15hvxj26\\SHA256SUMS' mode='r' encoding='utf-8'>
   encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-F:\doubaowork\holoaeon\tests\test_check_sums.py:68: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmpzlwycqx7\\SHA256SUMS' mode='r' encoding='utf-8'>
+F:\doubaowork\holoaeon\tests\test_check_sums.py:68: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmp15hvxj26\\SHA256SUMS' mode='r' encoding='utf-8'>
   encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-............................................................................................................................................................................................{
+....................................................................................................................................................................................................................................{
   "module": "klein_projection",
   "version": "V27",
   "schema": "KLEIN-PROJECTION-v1.0",
@@ -162,7 +163,7 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
   ],
   "library": "F:\\doubaowork\\holoaeon_lathe\\project_library.json",
   "atlas_entries": 10,
-  "collected_at": "2026-11-22T10:39:18"
+  "collected_at": "2026-12-11T02:23:39"
 }
 TensorCoupler    收敛判定       -> klein_convergence        [quartet_toolkit]
 HoloEvaluator    全息评估       -> concept_anatomy          [V19 概念解剖器]
@@ -177,15 +178,18 @@ ProjectLibrary   账面查询       -> memory_of_yuan           [V17 专用记�
 total: 10
 usage: python -m holoaeon.klein_projection status|atlas|assess <candidate.json>|frontend <candidate.json>|library
 unknown command: nope
-..................................................................................................................................................................................................................................................{"spdx": "mit", "class": "permissive", "mode": "absorb", "allow": true}
+.............................................................................................................................................................................................................................................................................................{"spdx": "mit", "class": "permissive", "mode": "absorb", "allow": true}
 ring 0 · 进化编排（环面调度，不新增环） ← mobius_vortex → klein_projection → holo_forge → doc_anatomy → machine_tool
 合入后经 mobius 回流并回写清单，形成进化闭环；缺环则降级为仅出计划
 P01 全息 — 局部包含整体：一条能力的缺口即全局演进方向的一条线索
 P02 万物互联 — 契约即接口：候选只需可判定的元数据即可入链，不必强耦合
-...................................................................F:\doubaowork\holoaeon\tests\test_v12_v17_integration.py:203: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\butler_os.py' mode='r' encoding='utf-8'>
+..............................................................................................................................F:\doubaowork\holoaeon\tests\test_v111_lingua_fed.py:219: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\data\\jp_fed_prompt_spec.md' mode='r' encoding='utf-8'>
+  text = open(PROMPT_SPEC, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...F:\doubaowork\holoaeon\tests\test_v12_v17_integration.py:204: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\butler_os.py' mode='r' encoding='utf-8'>
   source = open(butler_os.__file__, encoding='utf-8').read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-..................sss......{
+...........................{
   "available_concepts": [
     "经络",
     "心跳机制",
@@ -245,7 +249,7 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
   "seal": "潮起开门，潮落闭嘴"
 }
 .未知技能: nope（可选: grill_plan, session_handoff, re_explain, quick_prototype, deterministic_tdd, dual_axis_review, hypothesis_debug, shared_glossary）
-..............................F:\doubaowork\holoaeon\tests\test_v46_pharma_probe.py:108: ResourceWarning: unclosed file <_io.BufferedWriter name='C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmpxuhiyp98\\test-model.gguf'>
+..............................F:\doubaowork\holoaeon\tests\test_v46_pharma_probe.py:108: ResourceWarning: unclosed file <_io.BufferedWriter name='C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmpnx64ux8f\\test-model.gguf'>
   open(os.path.join(d, "test-model.gguf"), "wb").write(b"\x00" * 10)
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 .F:\doubaowork\holoaeon\tests\test_v46_pharma_probe.py:129: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\bridges\\local_model_probe.py' mode='r' encoding='utf-8'>
@@ -276,14 +280,14 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
   doc = json.load(io.open(DATA_MAIN, encoding="utf-8"))
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 .----------------------------------------------------------------------
-Ran 35 tests in 4.338s
+Ran 35 tests in 4.161s
 
 OK
 .F:\doubaowork\holoaeon\holoaeon\palette_gate.py:216: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\data\\cinema_palettes.json' mode='r' encoding='utf-8'>
   doc = json.load(io.open(p, encoding="utf-8"))
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ----------------------------------------------------------------------
-Ran 37 tests in 0.946s
+Ran 37 tests in 0.819s
 
 OK
 .F:\doubaowork\holoaeon\holoaeon\palette_gate.py:216: ResourceWarning: unclosed file <_io.TextIOWrapper name='data\\cinema_palettes.json' mode='r' encoding='utf-8'>
@@ -561,7 +565,7 @@ units: 361 条（首条 {'i': 'C01', 'j': 'C01', 'w_phase': 1.0, 'semantic_cos':
    "hits": 1
   }
  ],
- "root_scanned": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\salvage_fx_63q2rzbs",
+ "root_scanned": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\salvage_fx_ympc3pqp",
  "note": "指针登记不复制（原件不移动）；knowledge_600=本模块实体（碳基 2026-11-12 授权落地）"
 }
 .{
@@ -948,7 +952,7 @@ units: 361 条（首条 {'i': 'C01', 'j': 'C01', 'w_phase': 1.0, 'semantic_cos':
 ................................................................[PASS] registry 完全匹配（五源 import 对账） 
 [PASS] named 碳基点名 17 条对账 
 [PASS] linkage 穷举 300 格三态对账 
-.ledger -> C:\Users\Administrator\AppData\Local\Temp\tmpvo1j0uw2\ledger.json cells=300 linkage_pass=True
+.ledger -> C:\Users\Administrator\AppData\Local\Temp\tmprsz94qnd\ledger.json cells=300 linkage_pass=True
 .--out 需要路径参数
 .cang=holoaeon-c03-meridian dim=D03 fragments=12 mechanisms=25 cells=300 linked=19
   X1   1331×1331 节点矩阵 linked=2
@@ -980,7 +984,7 @@ microsoft/agent-framework              M08  runtime            linked   编排(l
 全库医学知识库1331x1331超级矩阵V3实战化_20261020     M04  经络                 linked   总线(leg)
 全库医学知识库1331x1331超级矩阵V3实战化_20261020     M06  语义通信基座             linked   协议(essence)
 cells=300 linked=19 pending=214 unlinked=67
-ledger -> C:\Users\Administrator\AppData\Local\Temp\tmpn976sdpm\t.json
+ledger -> C:\Users\Administrator\AppData\Local\Temp\tmp3py3tcdq\t.json
 .crewAIInc/crewAI                       M08  runtime            linked   编排(leg)
 apache/kafka                           M04  经络                 linked   总线(leg); 事件(essence)
 apache/kafka                           M11  城邦架构               linked   日志(essence)
@@ -1013,7 +1017,7 @@ cross_thread: from holoaeon.forge_bureau import forge_absorb
 [PASS] product_lines 产品线穷举 10 条 
 [PASS] protocols 平台适配 12+缺口 12 
 [PASS] absorb 共振磁吸附入库 
-.ledger -> C:\Users\Administrator\AppData\Local\Temp\tmp9_f5a9ab\l.json cells=350 meridian_pass=True
+.ledger -> C:\Users\Administrator\AppData\Local\Temp\tmpmr1yfed8\l.json cells=350 meridian_pass=True
 .--out 需要路径参数
 .P1 需求 APP 设计          anchored forge_gate.FrontendBriefCard、forge_gate.DeployModeMatrix
 P2 虚拟测试               anchored magic_lamp.EphemeralFirstTester、machine_tool.LabVerify
@@ -1061,7 +1065,7 @@ F7 双模块    doc_anatomy、forge_gate、holo_forge
 F8 适配成型   protocol_plugins.export_skill_to_protocol
 .usage: forge_bureau check|rail|products|protocols|absorb|ledger [--out PATH]
 .usage: forge_bureau check|rail|products|protocols|absorb|ledger [--out PATH]
-...................................................................................................................................................................................................................................................................................................................................................................................F........................................................................................{
+............................................................................................................................................................................................................................................................................................................................................................................................................................................................................{
   "ok": true,
   "failures": [],
   "report": {
@@ -1556,7 +1560,9 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
   }
 }
 .usage: python -m holoaeon.prehistory_tutor [verify|report]
-.{
+.F:\doubaowork\holoaeon\holoaeon\claims_gate.py:519: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).date()
+{
   "cross_ledger": {
     "by_kind": {
       "caliber_difference": 1,
@@ -1575,9 +1581,9 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
     ],
     "sources": 7
   },
-  "digest": "96e54885bd35dc2f",
+  "digest": "c42590895bc523af",
   "env_delta": {
-    "entries": 20,
+    "entries": 25,
     "face": "env_delta_consistency",
     "guards_attributed": 26,
     "guards_total": 26,
@@ -1604,7 +1610,7 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
           "ran": 2177,
           "skipped": 33
         },
-        "executed_diff": -271,
+        "executed_diff": -416,
         "explained_by": [
           "D01",
           "D04",
@@ -1612,14 +1618,19 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
           "D17",
           "D18",
           "D19",
-          "D20"
+          "D20",
+          "D21",
+          "D22",
+          "D23",
+          "D24",
+          "D25"
         ],
         "id": "D08",
         "local": {
-          "ran": 2415,
+          "ran": 2560,
           "skipped": 0
         },
-        "ran_diff": -238
+        "ran_diff": -383
       }
     },
     "unregistered": []
@@ -1634,7 +1645,7 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
     "env_delta_consistency": true,
     "historical_timeboxed": true,
     "pin_freshness": true,
-    "readback_consistent": false,
+    "readback_consistent": true,
     "registry_coverage": true,
     "regulation_pinned": true,
     "regulation_semantic_consistency": true
@@ -1655,7 +1666,7 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
     {
       "id": "PHC-2025",
       "status": "current",
-      "verified_at": "2026-11-20",
+      "verified_at": "2026-12-11",
       "version": "2025"
     },
     {
@@ -1684,20 +1695,20 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
     }
   ],
   "readbacks": {
-    "acceptance_suite_en": 2415,
-    "acceptance_suite_zh": 2415,
-    "badge_tests_en": 2415,
-    "badge_tests_zh": 2415,
+    "acceptance_suite_en": 2560,
+    "acceptance_suite_zh": 2560,
+    "badge_tests_en": 2560,
+    "badge_tests_zh": 2560,
     "batch_count_zh": true,
     "batch_order_monotonic": true,
-    "checklist_entries": 362,
-    "doc_version_spec": "0.9.90",
+    "checklist_entries": 500,
+    "doc_version_spec": "0.9.107",
     "en_timeline_version": true,
-    "gate_redline_zh": 160,
-    "gate_suite_zh": 2415,
+    "gate_redline_zh": 168,
+    "gate_suite_zh": 2560,
     "ledger_depth_le3": true,
     "pyfiles_command_zh": true,
-    "redline_files_computed": 160,
+    "redline_files_computed": 168,
     "ring_count_zh": true,
     "sums_disclosure_en": true,
     "sums_disclosure_zh": true,
@@ -1725,16 +1736,16 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
   },
   "schema": "CLAIMS-GATE-v1",
   "totals": {
-    "doc_claims": 21,
-    "historical": 3,
+    "doc_claims": 22,
+    "historical": 4,
     "narrative": 9,
     "regulation_pins": 7
   },
-  "verdict": "FAIL"
+  "verdict": "PASS"
 }
 .unknown command: 'bogus' (use: verify | report)
-.ERROR: FileNotFoundError [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\v75_claims_zupwdvue\\nope.json'
-.......................................F.............................................usage: python -m holoaeon.dual_caliber [verify|report|build]
+.ERROR: FileNotFoundError [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\v75_claims_e3808rhw\\nope.json'
+.....................................................................................usage: python -m holoaeon.dual_caliber [verify|report|build]
 .{
  "schema": "DUAL-CALIBER-v1",
  "as_of": "2026-11-13",
@@ -2277,10 +2288,12 @@ F8 适配成型   protocol_plugins.export_skill_to_protocol
   F5_deterministic_digest      OK
   F6_totals_consistent         OK
   F7_self_digest               OK
-.......................F.F.................F:\doubaowork\holoaeon\tests\test_v79_cross_ledger_gate.py:450: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\claims_gate.py' mode='r' encoding='utf-8'>
+...........................................F:\doubaowork\holoaeon\tests\test_v79_cross_ledger_gate.py:450: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\claims_gate.py' mode='r' encoding='utf-8'>
   tree = ast.parse(open(path, encoding="utf-8").read())
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-.............................................................................................................................................................................................................................................F:\doubaowork\holoaeon\tests\test_v83_topology_p23_disposal.py:188: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\topology_resonance_pack.py' mode='r' encoding='utf-8'>
+.............................................................................................................................................................F:\doubaowork\holoaeon\tests\test_v81_regulation_semantic.py:486: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  utc = datetime.datetime.utcnow()
+................................................................................F:\doubaowork\holoaeon\tests\test_v83_topology_p23_disposal.py:188: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\topology_resonance_pack.py' mode='r' encoding='utf-8'>
   src = io.open(T.__file__, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ......F:\doubaowork\holoaeon\tests\test_v83_topology_p23_disposal.py:217: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\topology_resonance_pack.py' mode='r' encoding='utf-8'>
@@ -2328,6 +2341,9 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\cluster.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\compress_operators.py' mode='r' encoding='utf-8'>
+  src = io.open(full, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\concept_anatomy.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
@@ -2341,6 +2357,9 @@ F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\cosmo_gate.py' mode='r' encoding='utf-8'>
+  src = io.open(full, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\cost_shift_scheduler.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\craft_gate.py' mode='r' encoding='utf-8'>
@@ -2391,6 +2410,9 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\gap_bridge.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\gap_monitor.py' mode='r' encoding='utf-8'>
+  src = io.open(full, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\genome_dna.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
@@ -2418,6 +2440,9 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\klein_projection.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\lingua_fed_engine.py' mode='r' encoding='utf-8'>
+  src = io.open(full, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\machine_tool.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
@@ -2425,6 +2450,9 @@ F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\math_gate.py' mode='r' encoding='utf-8'>
+  src = io.open(full, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\math_universe_book.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\mcp_adapter.py' mode='r' encoding='utf-8'>
@@ -2488,6 +2516,9 @@ F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\protocol_plugins.py' mode='r' encoding='utf-8'>
+  src = io.open(full, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\receipt_guard.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\redline.py' mode='r' encoding='utf-8'>
@@ -2685,6 +2716,12 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\engineering_skills_pack.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\fairytale_king_pack.py' mode='r' encoding='utf-8'>
+  src = io.open(full, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\fangji_speedlook_pack.py' mode='r' encoding='utf-8'>
+  src = io.open(full, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\fusion_upgrade_pack.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
@@ -2769,16 +2806,16 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:308: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\skill_matrix\\selftest.py' mode='r' encoding='utf-8'>
   src = io.open(full, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-F:\doubaowork\holoaeon\tests\test_v84_tautology_golden_watch.py:267: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\data\\tautology_allowlist.json' mode='r' encoding='utf-8'>
+F:\doubaowork\holoaeon\tests\test_v84_tautology_golden_watch.py:273: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\data\\tautology_allowlist.json' mode='r' encoding='utf-8'>
   cls.entries = json.load(io.open(
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-.................F:\doubaowork\holoaeon\tests\test_v84_tautology_golden_watch.py:362: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\data\\tautology_allowlist.json' mode='r' encoding='utf-8'>
+.................F:\doubaowork\holoaeon\tests\test_v84_tautology_golden_watch.py:372: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\data\\tautology_allowlist.json' mode='r' encoding='utf-8'>
   doc = json.load(io.open(
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-.........F:\doubaowork\holoaeon\tests\test_v84_tautology_golden_watch.py:378: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\data\\tautology_allowlist.json' mode='r' encoding='utf-8'>
+.........F:\doubaowork\holoaeon\tests\test_v84_tautology_golden_watch.py:388: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\data\\tautology_allowlist.json' mode='r' encoding='utf-8'>
   doc = json.load(io.open(
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-...............................F...............................................................F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\base.py' mode='r' encoding='utf-8'>
+...............................................................................................F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\base.py' mode='r' encoding='utf-8'>
   tree = ast.parse(io.open(full, encoding="utf-8").read())
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\business.py' mode='r' encoding='utf-8'>
@@ -2794,6 +2831,12 @@ F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed
   tree = ast.parse(io.open(full, encoding="utf-8").read())
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\engineering_skills_pack.py' mode='r' encoding='utf-8'>
+  tree = ast.parse(io.open(full, encoding="utf-8").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\fairytale_king_pack.py' mode='r' encoding='utf-8'>
+  tree = ast.parse(io.open(full, encoding="utf-8").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\fangji_speedlook_pack.py' mode='r' encoding='utf-8'>
   tree = ast.parse(io.open(full, encoding="utf-8").read())
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\fusion_upgrade_pack.py' mode='r' encoding='utf-8'>
@@ -2865,76 +2908,21 @@ ResourceWarning: Enable tracemalloc to get the object allocation traceback
 F:\doubaowork\holoaeon\holoaeon\tautology_scan.py:473: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\holoaeon\\packs\\writing.py' mode='r' encoding='utf-8'>
   tree = ast.parse(io.open(full, encoding="utf-8").read())
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-..........F.F:\doubaowork\holoaeon\tests\test_v88_p2c_supply.py:53: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\reports\\security_tier_self_assessment_20261119.md' mode='r' encoding='utf-8'>
+............F:\doubaowork\holoaeon\tests\test_v88_p2c_supply.py:53: ResourceWarning: unclosed file <_io.TextIOWrapper name='F:\\doubaowork\\holoaeon\\reports\\security_tier_self_assessment_20261119.md' mode='r' encoding='utf-8'>
   text = io.open(self.report, encoding="utf-8").read()
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ...........................
-======================================================================
-FAIL: test_real_site_build_passes (test_v71_prehistory_family.RealSiteTest.test_real_site_build_passes)
-V86 起单源：现场期望值只写在 holoaeon/prehistory_family.py 的
 ----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "F:\doubaowork\holoaeon\tests\test_v71_prehistory_family.py", line 383, in test_real_site_build_passes
-    self.assertTrue(ok, problems[:6])
-AssertionError: False is not true : ['bytes 99097955 != 99096450']
+Ran 2560 tests in 44.113s
 
-======================================================================
-FAIL: test_06_baseline_green (test_v75_claims_gate.TestReadback.test_06_baseline_green)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "F:\doubaowork\holoaeon\tests\test_v75_claims_gate.py", line 132, in test_06_baseline_green
-    self.assertEqual(v["verdict"], "PASS", json.dumps(v["faces"], ensure_ascii=False)[:600])
-AssertionError: 'FAIL' != 'PASS'
-- FAIL
-+ PASS
- : {"claim_registered": {"ok": true, "fails": []}, "readback_consistent": {"ok": false, "fails": [{"face": "readback_consistent", "id": "doc_version_spec", "detail": "MISMATCH readback='0.9.90' expected='0.9.89'"}]}, "historical_timeboxed": {"ok": true, "fails": []}, "regulation_pinned": {"ok": true, "fails": []}, "pin_freshness": {"ok": true, "fails": []}, "determinism_self_digest": {"ok": true, "fails": []}, "chain_position_coverage": {"ok": true, "fails": []}, "registry_coverage": {"ok": true, "fails": []}, "regulation_semantic_consistency": {"ok": true, "fails": []}, "cross_ledger_consistency
-
-======================================================================
-FAIL: test_real_repo_pass (test_v77_registry_coverage.T8RealRepoEightFaces.test_real_repo_pass)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "F:\doubaowork\holoaeon\tests\test_v77_registry_coverage.py", line 196, in test_real_repo_pass
-    self.assertEqual(v["verdict"], "PASS", msg=str(v["faces"]))
-AssertionError: 'FAIL' != 'PASS'
-- FAIL
-+ PASS
- : {'claim_registered': {'ok': True, 'fails': []}, 'readback_consistent': {'ok': False, 'fails': [{'face': 'readback_consistent', 'id': 'doc_version_spec', 'detail': "MISMATCH readback='0.9.90' expected='0.9.89'"}]}, 'historical_timeboxed': {'ok': True, 'fails': []}, 'regulation_pinned': {'ok': True, 'fails': []}, 'pin_freshness': {'ok': True, 'fails': []}, 'determinism_self_digest': {'ok': True, 'fails': []}, 'chain_position_coverage': {'ok': True, 'fails': []}, 'registry_coverage': {'ok': True, 'fails': []}, 'regulation_semantic_consistency': {'ok': True, 'fails': []}, 'cross_ledger_consistency': {'ok': True, 'fails': []}, 'env_delta_consistency': {'ok': True, 'fails': []}, 'batch_order_monotonic': {'ok': True, 'fails': []}, 'ci_step_names_readback': {'ok': True, 'fails': []}}
-
-======================================================================
-FAIL: test_report_has_all_faces (test_v77_registry_coverage.T9SelfDigestAndReport.test_report_has_all_faces)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "F:\doubaowork\holoaeon\tests\test_v77_registry_coverage.py", line 224, in test_report_has_all_faces
-    self.assertTrue(all(snap["faces"][f] for f in cg.FACES))
-AssertionError: False is not true
-
-======================================================================
-FAIL: test_n3_other_faces_still_pass (test_v85_ci_step_names.TestNoRegression.test_n3_other_faces_still_pass)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "F:\doubaowork\holoaeon\tests\test_v85_ci_step_names.py", line 186, in test_n3_other_faces_still_pass
-    self.assertTrue(rep["faces"][f]["ok"], "%s 面色变" % f)
-AssertionError: False is not true : readback_consistent 面色变
-
-======================================================================
-FAIL: test_gate_green_real (test_v88_p2c_supply.TestV88SupplyChain.test_gate_green_real)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "F:\doubaowork\holoaeon\tests\test_v88_p2c_supply.py", line 63, in test_gate_green_real
-    self.assertEqual(res["mismatch"], 0)
-AssertionError: 1 != 0
-
-----------------------------------------------------------------------
-Ran 2415 tests in 50.681s
-
-FAILED (failures=6, skipped=3)
-exit=1
+OK
+exit=0
 
 ===== unittest-verax =====
 $ -m unittest discover -s tests/verax
 .....................
 ----------------------------------------------------------------------
-Ran 21 tests in 0.154s
+Ran 21 tests in 0.155s
 
 OK
 exit=0
@@ -2943,14 +2931,14 @@ exit=0
 $ -m unittest discover -s tests/v3
 ...........
 ----------------------------------------------------------------------
-Ran 11 tests in 0.437s
+Ran 11 tests in 0.402s
 
 OK
 exit=0
 
 ===== redline =====
 $ scripts/redline_scan.py
-扫描文件数：160
+扫描文件数：168
 结果： 干净（零违规）
 exit=0
 
@@ -2959,19 +2947,19 @@ $ scripts/verax_verify.py --out reports
 ========================================================================
 VERAX 门禁：红线 → 自检 → 复现 → 篡改 → 诚实 → 热插拔 → 策略
 ========================================================================
-[1/7] 红线扫描：files=160 violations=0
-[2/7] 自检：25/25
+[1/7] 红线扫描：files=168 violations=0
+[2/7] 自检：26/26
 [3/7] 复现 data_describe    stable=True  golden=True  hash=8cd80c70ad275455
 [3/7] 复现 guard_eval       stable=True  golden=True  hash=98b9b7b340f7f980
 [3/7] 复现 guard_os_system  stable=True  golden=True  hash=a7deb622e17a2b55
 [3/7] 复现 quant_sharpe     stable=True  golden=True  hash=8ee7170326666303
 [3/7] 复现 word_count       stable=True  golden=True  hash=e1b6c4ba5c26943b
-[5/7] 诚实契约：h1=0 h2=10
+[5/7] 诚实契约：h1=0 h2=13
 [4/7] 篡改自检：mutations=5 changed=5 sensitive=True base=8cd80c70ad275455
 [6/7] 热插拔：40 → 47（新增 7，未重启）
 [7/7] 策略：green hits=[] downgradable=False（spec-diff0 v0.2 §8）
 ------------------------------------------------------------------------
-conclusion=yellow verdict_hash=886af2388a2b7560
+conclusion=yellow verdict_hash=61ddef273f645191
 md=reports\attestation.md
 jsonl=reports\attestation.jsonl
 VERAX_EXIT=2
@@ -2985,9 +2973,9 @@ HoloAeon 公开基准 v0.9.1
 [1/3] DIFF=0    run1=6d119b2a9f2df687 run2=6d119b2a9f2df687 equal=True
        敏感性   base=6d119b2a9f2df687 tampered=8f424d9ee3ebfb9b sensitive=True
 [2/3] 拦截率     16/16 = 100%；合法放行 4/4
-[3/3] 足迹       build=48.46ms peak=1.69MiB agents=25 skills=47
+[3/3] 足迹       build=31.17ms peak=1.69MiB agents=25 skills=47
 ------------------------------------------------------------------------
-DIFF=0 6d119b2a9f2df687 | 拦截 100% | 冷装配 48.46ms / 峰值 1.69MiB
+DIFF=0 6d119b2a9f2df687 | 拦截 100% | 冷装配 31.17ms / 峰值 1.69MiB
 written: F:\doubaowork\holoaeon\benchmarks\results-0.9.1.json
 BENCH_EXIT=0
 exit=0
@@ -2995,7 +2983,7 @@ exit=0
 ===== bench_semvec =====
 $ scripts/bench_semvec.py
 ========================================================================
-semvec 实测  corpus=47 docs  vocab=334  dim=32  fit=213.09ms
+semvec 实测  corpus=47 docs  vocab=334  dim=32  fit=184.37ms
 确定性  digest_a=789b71a36bfcd66a digest_b=789b71a36bfcd66a equal=True
 ------------------------------------------------------------------------
 意图                           基线               语义               混合0.75          
@@ -3027,6 +3015,6 @@ exit=0
 $ scripts/make_snapshot.py
 snapshot json: F:\doubaowork\holoaeon\snapshot\project_snapshot.json
 snapshot md  : F:\doubaowork\holoaeon\snapshot\SNAPSHOT.md
-snapshot_sha16=d7f2dfc98b6fd2b3
-code: holoaeon/ 160 files / 49803 lines
+snapshot_sha16=1acb1274d59cc06a
+code: holoaeon/ 168 files / 53983 lines
 exit=0
