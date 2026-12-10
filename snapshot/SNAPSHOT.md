@@ -18,7 +18,7 @@ HoloAeon 是一个**零依赖、默认离线、确定性、带回执**的多智�
 | 领域包 | 9 个（writing / literature / research / data / growth / business / quant / optimization / gaoyi） |
 | 扩展包 | 21 个（sovereignty / subdistill / omnilife / omnicore / metab / nephron / uplift / persona_quartet / skill_matrix / fusion_upgrade / tcm_rehab / topology_resonance / quartet_director / vector_sea / dehallucination / super_agent / concept_anatomy / eng_skills / swarm_intel / fangji_speedlook / fairytale_king） |
 | 全装后 | 66 智能体 / 305 技能 |
-| 代码量 | holoaeon/ 168 文件 / 53983 行 |
+| 代码量 | holoaeon/ 169 文件 / 54645 行 |
 
 ## 三 · 三个数字（证据入口）
 
@@ -190,7 +190,7 @@ python scripts/ledger_view.py --sample data/ledger_sample.jsonl
 | `GENOME_DNA_MASTER_20261117.json` | file | 10044 B |
 | `HONESTY_V3_20261101.md` | file | 3410 B |
 | `LICENSE` | file | 11541 B |
-| `PROJECT_ENTRY.json` | file | 1256 B |
+| `PROJECT_ENTRY.json` | file | 1909 B |
 | `QUARTET_SYSTEM_UPGRADE_20261103.md` | file | 21049 B |
 | `README.md` | file | 255439 B |
 | `README.zh-CN.md` | file | 204608 B |
@@ -200,7 +200,7 @@ python scripts/ledger_view.py --sample data/ledger_sample.jsonl
 | `README_MANIFESTO_v0.9.1.md` | file | 11420 B |
 | `README_V2.md` | file | 2135 B |
 | `README_VERAX_20261031.md` | file | 5565 B |
-| `SHA256SUMS` | file | 48044 B |
+| `SHA256SUMS` | file | 48426 B |
 | `SHA256SUMS.bak_p38a_20261206` | file | 42499 B |
 | `SHA256SUMS.bak_p38a_rerail_20261207` | file | 44424 B |
 | `STANDARD_BASED_EVALUATION_20261103.md` | file | 13679 B |
@@ -231,14 +231,15 @@ python scripts/ledger_view.py --sample data/ledger_sample.jsonl
 | `_backup_v89g_20261122/` | dir | 10 项 |
 | `_backup_v89h_20261122/` | dir | 10 项 |
 | `_backup_v89i_20261122/` | dir | 10 项 |
+| `_stash_mnemo/` | dir | 0 项 |
 | `bak_holo_red/` | dir | 2 项 |
 | `benchmarks/` | dir | 6 项 |
 | `bridges/` | dir | 12 项 |
 | `cookbooks/` | dir | 3 项 |
-| `data/` | dir | 100 项 |
+| `data/` | dir | 102 项 |
 | `docs/` | dir | 40 项 |
 | `examples/` | dir | 8 项 |
-| `holoaeon/` | dir | 103 项 |
+| `holoaeon/` | dir | 104 项 |
 | `holoaeon.egg-info/` | dir | 6 项 |
 | `holoaeon_os.bat` | file | 65 B |
 | `holoaeon_os.sh` | file | 116 B |
@@ -246,11 +247,11 @@ python scripts/ledger_view.py --sample data/ledger_sample.jsonl
 | `install.sh` | file | 1815 B |
 | `pyproject.toml` | file | 2797 B |
 | `releases/` | dir | 10 项 |
-| `reports/` | dir | 263 项 |
-| `scripts/` | dir | 128 项 |
+| `reports/` | dir | 264 项 |
+| `scripts/` | dir | 129 项 |
 | `skills/` | dir | 3 项 |
 | `snapshot/` | dir | 6 项 |
-| `tests/` | dir | 87 项 |
+| `tests/` | dir | 88 项 |
 | `tests_contract/` | dir | 21 项 |
 
 --

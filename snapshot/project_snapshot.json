@@ -250,6 +250,10 @@
           "path": "holoaeon/miniapp_prompt.py"
         },
         {
+          "lines": 662,
+          "path": "holoaeon/mnemo_salvage.py"
+        },
+        {
           "lines": 479,
           "path": "holoaeon/mobius_vortex.py"
         },
@@ -694,8 +698,8 @@
           "path": "holoaeon/skill_matrix/selftest.py"
         }
       ],
-      "files": 168,
-      "lines": 53983
+      "files": 169,
+      "lines": 54645
     }
   },
   "dimensions": {
@@ -943,7 +947,7 @@
     "python scripts/bench_semvec.py",
     "python scripts/ledger_view.py --sample data/ledger_sample.jsonl"
   ],
-  "generated_at": "2026-12-10T18:24:27Z",
+  "generated_at": "2026-12-10T19:47:51Z",
   "how_to_join": [
     "读 snapshot/SNAPSHOT.md 的「不变量」与「入口」，先在本地跑通 3 条命令",
     "改动前用 tests\\ + selftest + redline 三闸确认基线全绿",
@@ -1481,7 +1485,7 @@
         "type": "file"
       },
       {
-        "bytes": 1256,
+        "bytes": 1909,
         "path": "PROJECT_ENTRY.json",
         "type": "file"
       },
@@ -1531,7 +1535,7 @@
         "type": "file"
       },
       {
-        "bytes": 48044,
+        "bytes": 48426,
         "path": "SHA256SUMS",
         "type": "file"
       },
@@ -1686,6 +1690,11 @@
         "type": "dir"
       },
       {
+        "files": 0,
+        "path": "_stash_mnemo/",
+        "type": "dir"
+      },
+      {
         "files": 2,
         "path": "bak_holo_red/",
         "type": "dir"
@@ -1706,7 +1715,7 @@
         "type": "dir"
       },
       {
-        "files": 100,
+        "files": 102,
         "path": "data/",
         "type": "dir"
       },
@@ -1721,7 +1730,7 @@
         "type": "dir"
       },
       {
-        "files": 103,
+        "files": 104,
         "path": "holoaeon/",
         "type": "dir"
       },
@@ -1761,12 +1770,12 @@
         "type": "dir"
       },
       {
-        "files": 263,
+        "files": 264,
         "path": "reports/",
         "type": "dir"
       },
       {
-        "files": 128,
+        "files": 129,
         "path": "scripts/",
         "type": "dir"
       },
@@ -1781,7 +1790,7 @@
         "type": "dir"
       },
       {
-        "files": 87,
+        "files": 88,
         "path": "tests/",
         "type": "dir"
       },
