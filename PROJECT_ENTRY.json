@@ -25,6 +25,16 @@
     "AGENT_FEED_*.md"
   ],
   "not_committed": "PROJECT_ENTRY.json 与 AGENT_FEED_*.md 属不提交件；只做入口索引，不进 SHA256SUMS",
+  "batch": "V112",
+  "version": "0.9.1",
+  "code_map": {
+    "holoaeon/spec.py": "冻结规格（VERSION 0.9.1 / DOC_VERSION 0.9.107 / layers 8 / PACK_ORDER 9）",
+    "holoaeon/frontend_adapter.py": "前端请求适配（PACK_ORDER/EXTRA_PACK_ORDER 注册包装配）",
+    "holoaeon/continuity_gate.py": "连续性闸（EXTRA_PACK_ORDER 计数与维度锁校验）",
+    "holoaeon/selftest.py": "G1–G26 自检链（26/26 PASS）",
+    "holoaeon/audit/attest.py": "VERAX 自证条目装配（checks/verdict_hash）"
+  },
+  "remote_note": "新代码零上传；Gitee/GitHub/HF 远端配置保留与否碳基终裁（R20-B5 悬置口径）",
   "head": "a4bee05901363c6526cc948e87a694b6c1d5f8d1",
   "head_lag": 1
 }
