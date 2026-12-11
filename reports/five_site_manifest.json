@@ -128,19 +128,19 @@
   "repo": {
     "README.md": {
       "bytes": 258929,
-      "sha256": "af65fe31ef1c9a5600e3dcc0b50e1e40851ef61b98b815846d3404d00e2a2e8a"
+      "sha256": "96fd9040df5ce2def86acaa0a3c026a0d57e021050596abc9850a0fa1faa3296"
     },
     "README.zh-CN.md": {
       "bytes": 207057,
-      "sha256": "dd7f59e22723f092d2314bc288f2518b02ecf3b6732bedae8cdf413e31ef1ef1"
+      "sha256": "ecda380c15ef617277182293c0c14c5fbcd200c62ee70a7411b03cfe27892f88"
     },
     "README_FUSION_V4_20261102.md": {
       "bytes": 56256,
       "sha256": "faa420e7a225b76e556d66e7616bba53f1409e0c0575f4abbb3286086cbd4afa"
     },
     "SHA256SUMS": {
-      "bytes": 48627,
-      "sha256": "c434c013f8c43fbda9ebd7f1ad8b80df4de66e568105314e423930e9e2d20102"
+      "bytes": 48730,
+      "sha256": "82a4e732bd08a1d0572f02a9385f3ec12936104717f69b26d5baf42faeaa27c3"
     },
     "data/B0_基线票据_v4fusion.md": {
       "bytes": 6662,
@@ -292,7 +292,7 @@
     },
     "data/dual_repo_sums.json": {
       "bytes": 2819,
-      "sha256": "0ddec3721d12a5f481893f0254bea3b3d38ab4c37cd3693bdfb31537847c4857"
+      "sha256": "3f8829d7f70894edcb24659b24c727fdface2c7421b0c5d831f20bd43fec750b"
     },
     "data/extension_slots.json": {
       "bytes": 6540,
@@ -492,7 +492,7 @@
     },
     "reports/b8_dual_sync.json": {
       "bytes": 612,
-      "sha256": "9c668f09cd3e353e3690b11969e7babc9752aa6a1c297e40d7b3d06444421bd1"
+      "sha256": "b8bd8d932b10ff60ccb6a1d86a99c430dbc0eaf46da26ee9bd1296cf58bf229a"
     },
     "reports/contract_v1_check.json": {
       "bytes": 635,
