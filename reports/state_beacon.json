@@ -1,7 +1,7 @@
 {
   "batch": "V83",
   "created_at": "2026-11-13T23:06:38",
-  "doc_version": "0.9.77",
+  "doc_version": "0.9.107",
   "extra_packs": 19,
   "five_site": {
     "S1_local": {
@@ -276,10 +276,10 @@
     "workflow_scope_deferred_by_carbon": true,
     "zero_copy_ast_scan": true
   },
-  "head": "7453b3a",
-  "head_full": "7453b3a915017814710b9de21b954a3ad965ea38",
-  "head_note": "两笔：3091ac8 主体（13 文件 +622/−56）/ 6363acf 云端对账回写；本笔为收口件（feed_index），终值 head 以 five_site_confirm_V82 与机床 STATE 为准",
-  "head_short": "caa855d",
+  "head": "003a67fd0baf91edee78f803f7234a4ad05cf922",
+  "head_full": "003a67fd0baf91edee78f803f7234a4ad05cf922",
+  "head_note": "R20-TAIL §D-1 重钉：基座本地 HEAD=003a67f / DOC=0.9.107；本轮零远端闭环，S2 Gitee / S3 GitHub / S5 HF 远端匹配留待五地复验后回写，历史 gates 与 lessons_absorbed 原样保留。",
+  "head_short": "003a67f",
   "lessons": [],
   "lessons_absorbed": [
     {
@@ -503,8 +503,28 @@
       "lesson_id": "V82-A5"
     }
   ],
+  "refresh": {
+    "base_head": "003a67fd0baf91edee78f803f7234a4ad05cf922",
+    "base_head_short": "003a67f",
+    "batch": "R20-TAIL",
+    "doc_version": "0.9.107",
+    "five_site_policy": "本地闭环批：仅 S1_local 实测；S2/S3/S5 未做远端回读，pending_reverify，禁止冒称 five_site 5/5",
+    "legacy_block_note": "原 V83 five_site/gates/lessons 为历史快照，本块不回写远端真值",
+    "mnemo": {
+      "cards": 1065,
+      "domains": 8,
+      "evidence_class": "simulated",
+      "glossary": "data/mnemo_keyword_glossary.json",
+      "keywords": 2854,
+      "manifest": "data/mnemo_pool_manifest.json",
+      "module": "holoaeon.mnemo_salvage",
+      "note": "对话记忆营养池为本地轨迹深耕挖掘；卡片 evidence_class=simulated，转 done 待碳基复核"
+    },
+    "refreshed_at": "2026-12-11T08:10:01+08:00",
+    "worktree_clean": true
+  },
   "repo": "F:\\doubaowork\\holoaeon",
   "schema_version": "MOBIUS-BEACON-v1.0",
   "seal": "潮起开门，潮落闭嘴",
-  "updated_at": "2026-11-14"
+  "updated_at": "2026-12-11"
 }
