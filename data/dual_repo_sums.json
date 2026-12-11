@@ -28,7 +28,7 @@
     ],
     "manifest": "SHA256SUMS",
     "root": "F:/doubaowork/holoaeon",
-    "sums_sha256": "a429ae05db868699edad5709fb8f688b1bf87a364c6ee886b8e0101f9c180df3",
+    "sums_sha256": "25c64d67998f19d16e96e74b928de5d2e687ff086a483994bcad4705d3439f0a",
     "v78b_note": "P0-A：文本文件 LF 归一化口径（CRLF 工作区与 Linux checkout 同清单）；P0-B：运行期产物移出（旧清单 251 条中在列的 5 条）+ 重建只收 git 已跟踪文件（追平 V 系批次新增的已跟踪件），251→332"
   },
   "interface": {

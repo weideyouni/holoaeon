@@ -1326,7 +1326,7 @@ An axiom here is not a slogan; it is a clause you can verify with a command. Eac
 ## Deploying in Practice (institution-side engineer entry)
 
 - **Deployment guide**: `docs/DEPLOY_GUIDE.zh-CN.md` (install / debug / parameters / scenarios / upgrade — ten chapters, exhaustive)
-- **Operator/developer manual**: [`docs/manual/holoaeon_operator_developer_manual.pdf`](docs/manual/holoaeon_operator_developer_manual.pdf) — integrated handbook (author/project background + 54-page developer manual); Markdown source alongside
+- **Operator/developer manual**: [`docs/manual/holoaeon_operator_developer_manual.pdf`](docs/manual/holoaeon_operator_developer_manual.pdf) — integrated handbook (author/project background + 54-page developer manual); Markdown source alongside; the original source PDFs (résumé, original developer manual) are kept in `docs/manual/source/` and open-distributed as well. **Redaction note**: the SecretId inside the embedded Tencent COS signed link in the résumé copy is masked in place (`AKID****`); the unredacted original is kept locally only and never entered a public repo; all other résumé text and the original developer manual PDF are kept verbatim
 - **One-command self-check**: `python scripts/install_check.py` (7/7 PASS means ready)
 - **Vector baseline**: `python scripts/bench_vector_baseline.py` (literal 100% / paraphrase Top-5 ≈ 33%)
 

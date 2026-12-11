@@ -67,5 +67,4 @@ reports/r20_baseline_recheck_*.json
 reports/*.log
 reports/*.err
 
-# 手册原始出处件（含个人资质/证件号段）：仅本地留存，不随开源仓分发；对外分发件为 docs/manual/ 下整合 PDF 与 Markdown
-docs/manual/source/
+# 手册原始出处件（简历/原开发者手册 PDF）经持有人授权一并开源分发，留存于 docs/manual/source/

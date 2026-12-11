@@ -6,7 +6,7 @@
  "doc_version_before": "0.9.108",
  "executor": "doubao mainagent (local windows powershell, py3.13)",
  "genome_change_class": "docs",
- "sub_batch": "操作者·开发者整合手册附件落位：docs/manual/ 整合 PDF（前置件 5 页 + 开发者手册正文 54 页）与 Markdown 源稿；双份 README 挂下载指针；claims_registry PHC-2025 随 README.zh-CN.md 源变更重钉 source_sha16 与 self_digest；dual_repo_sums 清单摘要与 b8 检查件回写。",
+ "sub_batch": "①整合手册附件落位：docs/manual/ 整合 PDF（前置件 5 页 + 开发者手册正文 54 页）与 Markdown 源稿，双份 README 挂下载指针；claims_registry PHC-2025 随 README.zh-CN.md 源变更重钉 source_sha16 与 self_digest；dual_repo_sums 清单摘要与 b8 检查件回写。②原件一并开源批：两份原始出处件（简历、原开发者手册 PDF）纳入 docs/manual/source/ 跟踪；简历公开件内嵌腾讯云对象存储签名链接中的 SecretId 做等长掩码（AKID****），未脱敏原件仅留存本机、未入公开仓；双份 README 补脱敏口径注。",
  "repo": "holoaeon",
  "repo_path": "F:\\doubaowork\\holoaeon",
  "schema": "holoaeon.receipt/v1",
@@ -18,7 +18,7 @@
  "honest_boundaries": [
   "本批为本地闭环：零 push / fetch / 上传；git 2.54.0.windows.1 在 PATH 可用，跟踪/忽略判据按现场回读；vector-sea 仓库保持私有。",
   "手册前置件按证据等级分档：已核实项与待核实项分列；规划/转述不写成既成事实；医疗处置权刚性保留给医师与患者，框架停在辅助位。",
-  "源 PDF 原始出处件（含个人资质/证件号段）仅本地留存于 docs/manual/source/，已入 .gitignore，不随开源仓分发；对外分发件为 docs/manual/ 下整合 PDF 与 Markdown。",
+  "两份原始出处件经持有人授权一并开源分发；简历公开件内嵌云签名链接的 SecretId 已等长掩码，未脱敏原件仅留存本机、未入任何公开仓；其余简历正文与原开发者手册 PDF 原样保留。",
   "registry 基线（主套 2602、红线 170、DOC 0.9.108）沿上一批实测口径，本批未改内核与语义基线；env_delta 29 条本批未动。"
  ],
  "main_suite_after": {
@@ -42,24 +42,25 @@
   }
  },
  "notes": [
-  "claims_registry self_digest=2535c93a4b41d3a9；env_delta_registry 29 条、self_digest=d03556a4b5558de3 本批未动。",
+  "claims_registry self_digest=3a13ac58e6e746aa；env_delta_registry 29 条、self_digest=d03556a4b5558de3 本批未动。",
   "SHA256SUMS 重建 508 条零 mismatch（注册表在册条目哈希重算；dual_repo_sums/b8 检查件摘要随源回写）。",
   "g5 redline_scan 实测 170 文件 0 违规；g3 selftest 26/26；g1 v3_gate 34/34；genome_dna_gate PASS（spec_sha256 51386b4f… 不变）。",
-  "PHC-2025 pin 随 README.zh-CN.md 整文件实测重算 ecda380c15ef6172→c68e0c08cc358700；手册指针行不涉及公卫口径段。",
+  "PHC-2025 pin 随 README.zh-CN.md 整文件实测重算 c68e0c08cc358700→04700ac31ec74bf9；手册指针行不涉及公卫口径段。",
   "本批零远端推送；老仓 remote 去留待碳基终裁，本端不代裁。"
  ],
  "readme": {
   "en": {
-   "ledger": "Latest V108"
+   "ledger": "Latest V108",
+   "sha16": "23b4420c324ab4df"
   },
   "zh": {
    "ledger": "最新 V108",
-   "sha16": "c68e0c08cc358700"
+   "sha16": "04700ac31ec74bf9"
   }
  },
  "registration_readback": {
   "claims_registry_json": {
-   "self_digest": "2535c93a4b41d3a9"
+   "self_digest": "3a13ac58e6e746aa"
   },
   "env_delta_registry_json": {
    "entries": 29,
@@ -97,7 +98,7 @@
   "unittest_skipped": 0,
   "v3_gate": "34/34 PASS（g1 v3_gate 实测复跑）。"
  },
- "head": "85154e9",
- "head_full": "85154e9ecf1fad270de7209e0eb95327e3a69359",
+ "head": "4e35994",
+ "head_full": "4e35994640178b06b030bbccf7f447609aed476c",
  "head_note": "R20 在途批提交前基线 HEAD；本回执落册于本批提交，head 为提交前基线 sha（本地闭环，零远端推送）。"
 }

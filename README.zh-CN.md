@@ -315,7 +315,7 @@ HoloAeon 纯标准库、全离线、确定性。零依赖、零安装、零成�
 ## 实战部署（机构端工程师入口）
 
 - **部署手册**：`docs/DEPLOY_GUIDE.zh-CN.md`（安装/调试/参数/场景/升级，十章穷举）
-- **操作者·开发者手册**：[`docs/manual/holoaeon_operator_developer_manual.pdf`](docs/manual/holoaeon_operator_developer_manual.pdf) — 整合手册（作者/项目背景 + 54 页开发者手册正文）；同目录附 Markdown 源稿
+- **操作者·开发者手册**：[`docs/manual/holoaeon_operator_developer_manual.pdf`](docs/manual/holoaeon_operator_developer_manual.pdf) — 整合手册（作者/项目背景 + 54 页开发者手册正文）；同目录附 Markdown 源稿；原始出处件（简历、原开发者手册 PDF）留存于 `docs/manual/source/`，一并开源分发。**脱敏口径**：简历公开件内嵌的腾讯云对象存储签名链接中的 SecretId 已做等长掩码（`AKID****`），未脱敏原件仅留存本机、未入公开仓；简历其余正文与原开发者手册 PDF 原样保留
 - **一键自检**：`python scripts/install_check.py`（7/7 PASS 即就绪）
 - **向量库基线**：`python scripts/bench_vector_baseline.py`（字面 100% / 同义 Top-5≈33%）
 
