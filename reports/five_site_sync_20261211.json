@@ -1,18 +1,18 @@
 {
   "receipt_id": "FIVE-SITE-HOLOAEON-20261211",
   "date": "2026-12-11",
-  "built_at": "2026-12-11T19:02:12+08:00",
+  "built_at": "2026-12-11T19:06:17+08:00",
   "seal": "潮起开门，潮落闭嘴",
   "signature": "桃花庵出品｜中科国度",
   "doc_version": "0.9.108",
   "authoritative_source": "S1_local: F:\\doubaowork\\holoaeon（本地唯一写源，单向）",
-  "head": "a429a95b761f",
-  "head_full": "a429a95b761f34409ad9041a631542993211f8c2",
+  "head": "fe5b1c0e99a9",
+  "head_full": "fe5b1c0e99a9e9c54e8d6fd812e45073cafd6824",
   "status": "SUCCESS",
   "sites": {
-    "S1_local": "a429a95b761f34409ad9041a631542993211f8c2",
+    "S1_local": "fe5b1c0e99a9e9c54e8d6fd812e45073cafd6824",
     "S2_gitee": {
-      "remote_head": "a429a95b761f34409ad9041a631542993211f8c2",
+      "remote_head": "fe5b1c0e99a9e9c54e8d6fd812e45073cafd6824",
       "verified": true,
       "pushed": true,
       "token_source": "file:~/.gitee_token",
@@ -21,7 +21,7 @@
       "force_push": false
     },
     "S3_github": {
-      "remote_head": "a429a95b761f34409ad9041a631542993211f8c2",
+      "remote_head": "fe5b1c0e99a9e9c54e8d6fd812e45073cafd6824",
       "verified": true,
       "pushed": true,
       "token_source": "file:~/.github_token",
@@ -47,7 +47,7 @@
       "repo_type": "model",
       "account": "weideyouni",
       "remote_files": 843,
-      "model_sha": "e80611cba37ea5b138473d559a1592b2d8bac638",
+      "model_sha": "69d1005f92e9ff913fa8accd9b7ce1a35f4181dd",
       "mismatch": [],
       "token_source": "file:~/.hf_token",
       "token_mask": "****zgXR",
@@ -76,6 +76,21 @@
           "base": "dd5dcb32d0ca2d3045451f69f69e6c966ed6a41a",
           "head": "HEAD",
           "uploaded": 4
+        },
+        {
+          "base": "ba10a75a35dbab9429295a3c8870fe0e85344584",
+          "head": "HEAD",
+          "uploaded": 8
+        },
+        {
+          "base": "dd5dcb32d0ca2d3045451f69f69e6c966ed6a41a",
+          "head": "HEAD",
+          "uploaded": 4
+        },
+        {
+          "base": "703446d908678bd51ded2ee9968f6a3e3cc629ab",
+          "head": "HEAD",
+          "uploaded": 1
         }
       ]
     }
