@@ -7,16 +7,12 @@
     "unused": [],
     "workflow": ".github/workflows/ci.yml"
   },
-  "doc_version": "0.9.106",
+  "doc_version": "0.9.108",
   "evidence_class": "measured",
-  "failed": [
-    "unit_tests",
-    "contract_tests",
-    "claims_gate"
-  ],
+  "failed": [],
   "gate": "ci_preflight",
   "note": "本地复刻 ci.yml 命令；判定归各门禁自身；本地绿不代表云端绿，只代表差异已被压到最小",
-  "passed": 13,
+  "passed": 16,
   "python": "3.13.16",
   "steps": [
     {
@@ -34,20 +30,20 @@
       "desc": "主套 unittest（V73 起含真语料组，无 F 盘素材时按守卫跳过）",
       "id": "unit_tests",
       "kind": "run",
-      "ok": false,
-      "rc": 1,
-      "seconds": 75.9,
-      "summary": "AssertionError: 6 != 0 | ---------------------------------------------------------------------- | Ran 2501 tests in 74.827s | FAILED (failures=5)"
+      "ok": true,
+      "rc": 0,
+      "seconds": 45.08,
+      "summary": "........................... | ---------------------------------------------------------------------- | Ran 2602 tests in 44.359s | OK"
     },
     {
       "ci_name": "Contract tests",
       "desc": "契约测试（客仓/交付包不在本机时按守卫跳过）",
       "id": "contract_tests",
       "kind": "run",
-      "ok": false,
-      "rc": 1,
-      "seconds": 1.51,
-      "summary": ": [\"R6\"] | ---------------------------------------------------------------------- | Ran 184 tests in 0.739s | FAILED (failures=3)"
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.66,
+      "summary": "............................................................................................... | ---------------------------------------------------------------------- | Ran 184 tests in 0.402s | OK"
     },
     {
       "ci_name": "Dimension lock",
@@ -56,8 +52,8 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.2,
-      "summary": "- spec_doc_version: 冻结=0.9.4  当前=0.9.106  ← 演进（正常） | - holoaeon_domain_packs: 冻结=9  当前=9  ← 一致 | - holoaeon_extra_packs: 冻结=9  当前=21  ← 演进（正常） | - holoaeon_unittests: 冻结=34/21/5  当前=(见实测，不自动跑)  ← 见 README 实测值"
+      "seconds": 0.15,
+      "summary": "- spec_doc_version: 冻结=0.9.107  当前=0.9.108  ← 演进（正常） | - holoaeon_domain_packs: 冻结=9  当前=9  ← 一致 | - holoaeon_extra_packs: 冻结=21  当前=21  ← 一致 | - holoaeon_unittests: 冻结=2528/11/21  当前=(见实测，不自动跑)  ← 见 README 实测值"
     },
     {
       "ci_name": "Design vocabulary gate",
@@ -66,7 +62,7 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.15,
+      "seconds": 0.12,
       "summary": "PASS D7 分流 18、最堵通道 blood | PASS D8 维度锁 {'holoaeon_agents': 25, 'holoaeon_skills': 47, 'holoaeon_domain_packs': 9} | verdict=PASS 8/8  registry_sha16=7631bf8ea7b6caed | written: reports/design_vocab_check.json"
     },
     {
@@ -76,7 +72,7 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.3,
+      "seconds": 0.24,
       "summary": "[PASS] G24 uplift — 46/46 补齐短板升级包（24技能/0agent/7工作流/6单元/10审视/5缺陷/10裁决/22验收） | [PASS] G25 persona_quartet — 8/8 四人全维度数字分身包（4技能/5角色/1工作流/4主体×7维度/归因仿真） | [PASS] G26 fairytale_king — 7/7 童话之王创作联盟包（13技能/0角色/84条IP库/双笔法8维/五人组/只读mirraeon） | ==> 26/26"
     },
     {
@@ -86,8 +82,8 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.56,
-      "summary": "扫描文件数：165 | 结果： 干净（零违规）"
+      "seconds": 0.55,
+      "summary": "扫描文件数：170 | 结果： 干净（零违规）"
     },
     {
       "ci_name": "NEPHRON A1 verdict",
@@ -96,17 +92,17 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.43,
-      "summary": "A1 = PASS (sha256=8e89abc924486bd1) | 变异证明：基线 PASS → 篡改后 FAIL （差异步 3） | A2 = full 中位 11.7712 ms / off 中位 11.5364 ms → 额外 2.04%（runs=3） | 机器： {'python': '3.13.16', 'implementation': 'CPython', 'system': 'Windows', 'release': '10', 'machine': 'AMD64', 'cpu_count': 32, 'processor': 'Intel64 Family 6 Model 183 Stepping 1, GenuineIntel'}"
+      "seconds": 0.36,
+      "summary": "A1 = PASS (sha256=8e89abc924486bd1) | 变异证明：基线 PASS → 篡改后 FAIL （差异步 3） | A2 = full 中位 11.5413 ms / off 中位 11.4935 ms → 额外 0.42%（runs=3） | 机器： {'python': '3.13.16', 'implementation': 'CPython', 'system': 'Windows', 'release': '10', 'machine': 'AMD64', 'cpu_count': 32, 'processor': 'Intel64 Family 6 Model 183 Stepping 1, GenuineIntel'}"
     },
     {
       "ci_name": "Claims gate",
       "desc": "八面闸：叙述位 + 外部规定版本双注册簿",
       "id": "claims_gate",
       "kind": "run",
-      "ok": false,
-      "rc": 1,
-      "seconds": 0.71,
+      "ok": true,
+      "rc": 0,
+      "seconds": 0.69,
       "summary": "[PASS] batch_order_monotonic | [PASS] ci_step_names_readback | F:\\doubaowork\\holoaeon\\holoaeon\\claims_gate.py:519: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC). | return (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).date()"
     },
     {
@@ -116,7 +112,7 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.24,
+      "seconds": 0.22,
       "summary": "\"action_note\": \"重建由批次流程执行，闸只阻断\", | \"caliber\": \"lf_normalized_text_raw_binary\", | \"seal\": \"潮起开门，潮落闭嘴\" | }"
     },
     {
@@ -126,7 +122,7 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 1.56,
+      "seconds": 1.5,
       "summary": "[PASS] A12.1                      零依赖未破 | [PASS] A13.1                      ci.yml ↔ ci_preflight 步骤表双向对齐 | [PASS] A14.1                      恒真判据常驻金哨（A 口径 + 白名单 + 扫描器自检） | {\"passed\": 34, \"total\": 34, \"failed\": [], \"verdict\": \"PASS\"}"
     },
     {
@@ -136,7 +132,7 @@
       "kind": "multi",
       "ok": true,
       "rc": 0,
-      "seconds": 0.63,
+      "seconds": 0.48,
       "summary": "已安装： 25 个 agent， 47 个技能 | 描述统计： {'count': 3, 'mean': 2.0, 'std': 0.816, 'min': 1.0, 'max': 3.0} | 夏普比率： {'sharpe': 5.7752} | SMART 检查： {'specific': True, 'measurable': True, 'achievable': True, 'relevant': True, 'time_bound': True}"
     },
     {
@@ -146,7 +142,7 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 1.04,
+      "seconds": 1.02,
       "summary": "[PASS] tautology_scan  hits=15 allowlisted=15 unregistered=0 drift=0 selfcheck=ok"
     },
     {
@@ -156,7 +152,7 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.24,
+      "seconds": 0.16,
       "summary": "\"pass\": true, | \"problems\": [], | \"seal\": \"潮起开门，潮落闭嘴\" | }"
     },
     {
@@ -166,8 +162,8 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.55,
-      "summary": "credential_exclusion_check: PASS | L1 gitignore 规则: ok | L2 清单扫描: 7 份 / 红 0 份 | L3 文本扫描: 1040 文件 / 明文命中 0"
+      "seconds": 0.53,
+      "summary": "credential_exclusion_check: PASS | L1 gitignore 规则: ok | L2 清单扫描: 7 份 / 红 0 份 | L3 文本扫描: 1087 文件 / 明文命中 0"
     },
     {
       "ci_name": "Asset census",
@@ -176,11 +172,11 @@
       "kind": "run",
       "ok": true,
       "rc": 0,
-      "seconds": 0.23,
-      "summary": "census: top=742 (483 目录/259 文件) | 净候选=207 | V3族=149 | top_zip=70 | 四件齐=0"
+      "seconds": 0.19,
+      "summary": "census: top=769 (486 目录/283 文件) | 净候选=207 | V3族=149 | top_zip=70 | 四件齐=0"
     }
   ],
   "total": 16,
-  "verdict": "FAIL",
+  "verdict": "PASS",
   "workflow": ".github/workflows/ci.yml"
 }
