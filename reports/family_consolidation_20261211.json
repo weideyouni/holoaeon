@@ -1,0 +1,485 @@
+{
+  "schema": "FAMILY-CONSOLIDATION-v1",
+  "version": "1.0.0",
+  "seal": "潮起开门，潮落闭嘴",
+  "signature": "桃花庵出品",
+  "batch": "V108 段2 · 家族融合巩固 F1–F4",
+  "generated_at": "2026-12-11",
+  "scope": "本地闭环：零远端 push/fetch/上传；远程头本批未回读，标 not_remote_verified。",
+  "family": {
+    "schema": "ENGINE-FAMILY-v1",
+    "version": "1.0.0",
+    "seal": "潮起开门，潮落闭嘴",
+    "engines": [
+      {
+        "key": "ssyd",
+        "module": "holoaeon.ssyd_chronic_engine",
+        "label": "世殊医道·中西医融合慢病管理域（ring12）",
+        "engine_id": "SG-SSYD-CHRONIC-ENGINE-ARCH-V1.0",
+        "version": "1.1.0",
+        "evidence_class": "simulated",
+        "seal": "潮起开门，潮落闭嘴",
+        "ring": 12,
+        "domain": "世殊医道·中西医融合慢病管理域（慢病管理智能引擎）",
+        "upstream": [
+          "phc_chronic_engine",
+          "academic_gate",
+          "shengui_gate",
+          "pharma_gate"
+        ],
+        "zero_discipline": [
+          "zero_dose",
+          "zero_diagnosis",
+          "zero_pixel",
+          "zero_network"
+        ]
+      },
+      {
+        "key": "lingua",
+        "module": "holoaeon.lingua_fed_engine",
+        "label": "语学联邦域·日语学习联邦 JP-FED（ring13）",
+        "engine_id": "SG-LINGUA-JP-FED-ENGINE-V1.0",
+        "version": "1.0.0",
+        "evidence_class": "simulated",
+        "seal": "潮起开门，潮落闭嘴",
+        "ring": 13,
+        "domain": "语学联邦域 · 日语学习联邦 JP-FED",
+        "upstream": [
+          "ssyd_chronic_engine",
+          "phc_chronic_engine",
+          "kernel",
+          "bus"
+        ],
+        "zero_discipline": [
+          "zero_network"
+        ]
+      },
+      {
+        "key": "mnemo",
+        "module": "holoaeon.mnemo_salvage",
+        "label": "史前记忆营养池·会话记忆深耕挖掘（ring23 下游）",
+        "engine_id": "SG-AEON-MNEMO-V1.0",
+        "version": "1.0.0",
+        "evidence_class": "simulated",
+        "seal": "潮起开门，潮落闭嘴",
+        "ring": 23,
+        "domain": "史前记忆营养池（会话记忆深耕挖掘）",
+        "upstream": [
+          "salvage_gate(ring23 打捞局)",
+          "meridian_link(经络检索)",
+          "vector_sea_pack(知识向量海)"
+        ],
+        "zero_discipline": [
+          "zero_network",
+          "zero_score"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "ssyd",
+        "to": "lingua",
+        "relation": "family_consolidation",
+        "protocol_family": "HOLOAEON",
+        "link_back": 1
+      },
+      {
+        "from": "ssyd",
+        "to": "mnemo",
+        "relation": "family_consolidation",
+        "protocol_family": "HOLOAEON",
+        "link_back": 1
+      },
+      {
+        "from": "lingua",
+        "to": "mnemo",
+        "relation": "family_consolidation",
+        "protocol_family": "HOLOAEON",
+        "link_back": 1
+      }
+    ],
+    "counts": {
+      "engines": 3,
+      "edges": 3,
+      "rings": [
+        12,
+        13,
+        23
+      ]
+    },
+    "digest": "25696977105b6051"
+  },
+  "growth": {
+    "pass": true,
+    "verdict": "growth",
+    "problems": [],
+    "axiom": "G-DNA-01",
+    "delta_edges": 3,
+    "delta_copies": 0,
+    "link_back": 1
+  },
+  "nutrient_count": 3,
+  "nutrients": [
+    {
+      "card_id": "mnemo_001746ff74afefa4_0931",
+      "source_id": "001746ff74afefa4",
+      "raw_hash": "sha256:bdfe23dad960fa71e931b3ec9a2c49b681fbfb76030edc27c1d9c6f3add1fdcd",
+      "domains": [
+        "AI多智能体"
+      ],
+      "keywords": [
+        "pdfplumber",
+        "pymupdf",
+        "pypdf",
+        "python",
+        "reportlab",
+        "fitz",
+        "print",
+        "data",
+        "foreach",
+        "object",
+        "exit",
+        "import"
+      ],
+      "provenance": {
+        "pool": "mnemo_pool",
+        "dimension": "D3",
+        "query": "pdfplumber pymupdf pypdf python reportlab fitz",
+        "hits": [
+          "AI多智能体"
+        ],
+        "assimilation": "营养卡片",
+        "verification": "source=001746ff74afefa4"
+      },
+      "status": "在建",
+      "assimilation_target": "prehistory_nutrient_pool"
+    },
+    {
+      "card_id": "mnemo_001b055578556971_0968",
+      "source_id": "001b055578556971",
+      "raw_hash": "sha256:5409d976ceace422e7c7676f53d53f8bcf2c43a4bbc56368b671fe2bc173a610",
+      "domains": [
+        "安全纪律"
+      ],
+      "keywords": [
+        "数据",
+        "文件",
+        "data",
+        "元数",
+        "exif",
+        "分组",
+        "标签",
+        "用户",
+        "解析",
+        "jpeg",
+        "length",
+        "marker"
+      ],
+      "provenance": {
+        "pool": "mnemo_pool",
+        "dimension": "D3",
+        "query": "数据 文件 data 元数 exif 分组",
+        "hits": [
+          "安全纪律"
+        ],
+        "assimilation": "营养卡片",
+        "verification": "source=001b055578556971"
+      },
+      "status": "在建",
+      "assimilation_target": "prehistory_nutrient_pool"
+    },
+    {
+      "card_id": "mnemo_009105a25a0b611b_0720",
+      "source_id": "009105a25a0b611b",
+      "raw_hash": "sha256:67dea01d64f0fa399f6350e27c76eb9c15d777b44afab39b20d5f6fc5a43529a",
+      "domains": [
+        "中医经方",
+        "经络腧穴",
+        "康复医学",
+        "AI多智能体",
+        "记忆治理",
+        "创作通史",
+        "安全纪律"
+      ],
+      "keywords": [
+        "矩阵",
+        "通用",
+        "实战",
+        "战化",
+        "阵实",
+        "文件",
+        "get",
+        "spec",
+        "text",
+        "伯华",
+        "孔伯",
+        "seed"
+      ],
+      "provenance": {
+        "pool": "mnemo_pool",
+        "dimension": "D3",
+        "query": "矩阵 通用 实战 战化 阵实 文件",
+        "hits": [
+          "中医经方",
+          "经络腧穴",
+          "康复医学",
+          "AI多智能体",
+          "记忆治理",
+          "创作通史",
+          "安全纪律"
+        ],
+        "assimilation": "营养卡片",
+        "verification": "source=009105a25a0b611b"
+      },
+      "status": "在建",
+      "assimilation_target": "prehistory_nutrient_pool"
+    }
+  ],
+  "engines": [
+    {
+      "key": "ssyd",
+      "engine_id": "SG-SSYD-CHRONIC-ENGINE-ARCH-V1.0",
+      "version": "1.1.0",
+      "ring": 12,
+      "domain": "世殊医道·中西医融合慢病管理域（慢病管理智能引擎）",
+      "evidence_class": "simulated",
+      "zero_discipline": [
+        "zero_dose",
+        "zero_diagnosis",
+        "zero_pixel",
+        "zero_network"
+      ]
+    },
+    {
+      "key": "lingua",
+      "engine_id": "SG-LINGUA-JP-FED-ENGINE-V1.0",
+      "version": "1.0.0",
+      "ring": 13,
+      "domain": "语学联邦域 · 日语学习联邦 JP-FED",
+      "evidence_class": "simulated",
+      "zero_discipline": [
+        "zero_network"
+      ]
+    },
+    {
+      "key": "mnemo",
+      "engine_id": "SG-AEON-MNEMO-V1.0",
+      "version": "1.0.0",
+      "ring": 23,
+      "domain": "史前记忆营养池（会话记忆深耕挖掘）",
+      "evidence_class": "simulated",
+      "zero_discipline": [
+        "zero_network",
+        "zero_score"
+      ]
+    }
+  ],
+  "repo_snapshot": {
+    "count": 16,
+    "repos": [
+      {
+        "alias": "holoaeon",
+        "clan": "基座本体",
+        "path_label": "holoaeon",
+        "head": "c63f188",
+        "present": true,
+        "dirty_files": 2,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "polisaeon",
+        "clan": "纪元族",
+        "path_label": "polisaeon",
+        "head": "6470d50",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "mirraeon",
+        "clan": "纪元族",
+        "path_label": "mirraeon",
+        "head": "5a515f7",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "legionaeon",
+        "clan": "纪元族",
+        "path_label": "legionaeon",
+        "head": "52c6828",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "netaeon",
+        "clan": "纪元族",
+        "path_label": "netaeon",
+        "head": "2e31371",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "forgaeon",
+        "clan": "纪元族",
+        "path_label": "forgaeon",
+        "head": "0ce3aa4",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "jingluoaeon",
+        "clan": "经络腧穴族",
+        "path_label": "jingluoaeon",
+        "head": "871cc20",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "freq155aeon",
+        "clan": "频率族",
+        "path_label": "freq155aeon",
+        "head": "d376ec3",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "litaeon",
+        "clan": "理察族",
+        "path_label": "litaeon",
+        "head": "018d6c2",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "rushidao_aeon",
+        "clan": "儒释道族",
+        "path_label": "rushidao_aeon",
+        "head": "a3b1dfe",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "medaeon",
+        "clan": "医药族",
+        "path_label": "medaeon",
+        "head": "3943488",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "qicangaeon",
+        "clan": "岐黄族",
+        "path_label": "qicangaeon",
+        "head": "f9b4649",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "qixiaeon",
+        "clan": "启曦族",
+        "path_label": "qixiaeon",
+        "head": "33b1bec",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "eduaeon",
+        "clan": "教育环族",
+        "path_label": "eduaeon",
+        "head": "2844bb7",
+        "present": true,
+        "dirty_files": 0,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "longaeon",
+        "clan": "抗衰长寿族",
+        "path_label": "longaeon-rejuvenation-matrix",
+        "head": "d03b5ef",
+        "present": true,
+        "dirty_files": 1,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      },
+      {
+        "alias": "neike1331",
+        "clan": "NEIKE 表典族",
+        "path_label": "实用中医内科表典金刚1331x1331超级矩阵V3实战化_20261020",
+        "head": "78164ed",
+        "present": true,
+        "dirty_files": 1,
+        "note": "现场 git rev-parse 回读；本地闭环，未远程回读"
+      }
+    ],
+    "caliber": "git rev-parse --short HEAD 现场回读；dirty_files 为未提交条目计数，非质量判定"
+  },
+  "alignment_tests": {
+    "file": "tests/test_engine_alignment.py",
+    "cases": 15,
+    "coverage": [
+      "成员数/engine_id/ring 唯一非空",
+      "claim=0 同族同封",
+      "回读式零写死",
+      "互引边守恒+回连指针",
+      "G-DNA-01 growth/split/invalid 反例",
+      "三卡确定性首通+溯源指针+不复制原文",
+      "绝对路径零泄漏"
+    ]
+  },
+  "redproofs": {
+    "count": 8,
+    "note": "对齐守卫内可证红的反例（≥6）：任一守护条件被破坏，对应用例必须失败。",
+    "cases": [
+      {
+        "test": "test_04_evidence_class_all_simulated",
+        "enforces": "三引擎 evidence_class 必须同为 simulated，混入实据/虚构类即红"
+      },
+      {
+        "test": "test_05_seal_same_family",
+        "enforces": "同族同封：seal 集合必须唯一等于本批封，异封即红"
+      },
+      {
+        "test": "test_06_readback_no_drift",
+        "enforces": "身份回读：表内 engine_id/version/ring 必须等于模块现场常量，漂移即红"
+      },
+      {
+        "test": "test_07_mutual_edges_conserved_with_backpointer",
+        "enforces": "互引边数守恒 3、每条边 link_back≥1、protocol_family=HOLOAEON"
+      },
+      {
+        "test": "test_08_verify_pass_and_no_path_leak",
+        "enforces": "verify 零问题且家族序列化内绝对路径零泄漏（禁 F:\\ / /f/）"
+      },
+      {
+        "test": "test_10_split_falsifier_dcopies_positive",
+        "enforces": "Δcopies>0 判 split（分化拷贝不可冒称生长），pass=False"
+      },
+      {
+        "test": "test_11_invalid_falsifier_zero_edges_no_link",
+        "enforces": "Δedges=0 ∧ link_back=0 判 split，problems 必含「回连」指针缺失"
+      },
+      {
+        "test": "test_14_nutrient_no_source_text_copy",
+        "enforces": "营养卡只登记指针与关键词，禁 full_text/thread_title 原文搬运"
+      }
+    ]
+  },
+  "verify": {
+    "pass": true,
+    "problems": []
+  },
+  "spec_touched": false,
+  "neural": false,
+  "claim": 0
+}

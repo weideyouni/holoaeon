@@ -7,7 +7,9 @@
     "genome_dna": "ae3b501fdf3c9199",
     "spec_py": "51386b4f582bf0f7",
     "ssyd_chronic_engine": "b2533e830deb33be",
-    "test_ssyd_chronic_engine": "8795c1d0bab784c3"
+    "test_ssyd_chronic_engine": "8795c1d0bab784c3",
+    "engine_family": "8b3762e48e908dce",
+    "test_engine_alignment": "7acee6ac06d96382"
   },
   "doc_version": "0.9.108",
   "doc_version_before": "0.9.107",
@@ -24,8 +26,8 @@
     "v116 回执历史冻结不改；本回执在 claims_gate 中切为现行权威回执（同口径下按 doc_version 最高取），v116 件仅作历史留档。"
   ],
   "main_suite_after": {
-    "attribution": "TestNeikeSupport 15 例独立复跑 OK；既有 chronic 61 例全绿不变；SHA256SUMS 504 条零 mismatch。",
-    "before_vs_after": "主套本机全量 discover 2587（2572+15；ssyd 76=61+15；契约套 184）。",
+    "attribution": "TestEngineAlignment 15 例独立复跑 OK；既有套件全绿不变；SHA256SUMS 505 条零 mismatch。",
+    "before_vs_after": "主套本机全量 discover 2602（2587+15；契约套 184）。",
     "py311": {
       "errors": null,
       "failures": null,
@@ -48,7 +50,9 @@
     "claims_registry self_digest=72661a7c6c39f711；env_delta_registry 27 条、self_digest=1bafedfff04f0e6b。",
     "SHA256SUMS 重建 504 条零 mismatch（在册条目哈希重算；回执按历史先例入册）。",
     "g5 redline_scan 实测 169 文件 0 违规；g3 selftest 26/26；g1 v3_gate 34/34；genome_dna_gate PASS（spec_sha256 51386b4f…，genome_hash 不变）。",
-    "本批零远端推送；老仓 remote 去留待碳基终裁，本端不代裁。"
+    "本批零远端推送；老仓 remote 去留待碳基终裁，本端不代裁。",
+    "V108-段2 2026-12-11：主套 2602（+15）、红线 170 文件 0 违规、复算闸 505 条 0 不匹配；四条 internal_baselines core_py_count 169→170，语义基线数值未重测；PHC-2025 随源重算 sha16。",
+    "V108-段2 2026-12-11：主套 2602（+15）、红线 170 文件 0 违规、复算闸 506 条 0 不匹配；四条 internal_baselines core_py_count 169→170，语义基线数值未重测；PHC-2025 随源重算 sha16。"
   ],
   "readme": {
     "en": {
@@ -70,7 +74,7 @@
     "genome_spec_sha256_measured": "51386b4f582bf0f7d130c0d6139b6b7152336e1e3da801a5bfb8057b543a1f48",
     "ledger_sources_doc_version": {
       "as_of": "2026-12-11",
-      "observed": "0.9.108"
+      "observed": "2602"
     }
   },
   "repo": "holoaeon",
@@ -80,26 +84,26 @@
     "doc_version": "0.9.108（V108 治理回填；VERSION/MATRIX_ID/RUNTIME_ID/layers/PACK_ORDER 冻结未动；纯标准库零第三方依赖；本机 py3.13 单解释器）",
     "sha256": "51386b4f582bf0f7d130c0d6139b6b7152336e1e3da801a5bfb8057b543a1f48"
   },
-  "sub_batch": "批3 基座 ssyd V1.1.0 NEIKE 表典指针支撑层：probe_neike 三态（ENHANCED/ABSENT/DEGRADED）、alignment_registry 只读对齐快照、Engine.run 产出 neike_support 报告块；A 类 3 病种 htn/t2dm/copd 与 25 机制轴对齐指针登记；零表典/零剂量/零诊断复制。",
+  "sub_batch": "批3 基座 ssyd V1.1.0 NEIKE 表典指针支撑层：probe_neike 三态（ENHANCED/ABSENT/DEGRADED）、alignment_registry 只读对齐快照、Engine.run 产出 neike_support 报告块；A 类 3 病种 htn/t2dm/copd 与 25 机制轴对齐指针登记；零表典/零剂量/零诊断复制。；V108-段2 家族融合巩固：holoaeon/engine_family.py 三引擎家族互引表（ring12/13/23，G-DNA-01 growth）+ tests/test_engine_alignment.py 15 例对齐守卫；MNEMO 3 卡史前养分首通；16 仓 HEAD 现场回读快照；称谓双口径注入 README 双份。；V108-段2 家族融合巩固：holoaeon/engine_family.py 三引擎家族互引表（ring12/13/23，G-DNA-01 growth）+ tests/test_engine_alignment.py 15 例对齐守卫；MNEMO 3 卡史前养分首通；16 仓 HEAD 现场回读快照；称谓双口径注入 README 双份。",
   "updated_at": "2026-12-11T00:00:00+08:00",
   "verification": {
     "check_sums": {
       "mismatches": [],
       "ok": true,
-      "total": 504
+      "total": 506
     },
-    "checklist_entries": 504,
+    "checklist_entries": 506,
     "contract_suite": "契约套 tests_contract discover 184：宿主仓 SUMS 504 零失配；余 3 例（test_dual_sync/test_ivsa_recon）为 ivsa 远程仓 ivsa/eda_pipeline.py 预存工作区未提交改动（+6/-3）所致，非本批引入；按零远端纪律不回退、不推送。",
     "genome_dna_gate": "PASS（spec_sha256_measured 51386b4f…，genome_hash 不变）",
-    "new_suites": "15/15 OK（TestNeikeSupport / test_ssyd_chronic_engine）",
-    "redline": 169,
+    "new_suites": "15/15 OK（test_engine_alignment 三引擎对齐守卫）",
+    "redline": 170,
     "selftest": "26/26 PASS（g3 launch_local selftest 实测复跑）。",
     "unittest_errors": 0,
     "unittest_failures": 0,
-    "unittest_main": 2587,
+    "unittest_main": 2602,
     "unittest_main_py313": {
       "failed": 0,
-      "ran": 2587,
+      "ran": 2602,
       "rc": 0,
       "skipped": 0,
       "verdict": "OK"

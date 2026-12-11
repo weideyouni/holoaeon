@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-11",
-  "batch": "V109",
-  "caliber_note": "本注册簿登记「环境与环境之间的差异」，与 claims_registry 的 ledger_sources（账与账一致）不相交。云端值是执行端对账时登记的实测值，闸不联网不读 CI 日志。V89 起本机口径按程序化 result.skipped 实测（2415 / skipped 0），不再沿用 V88 的 skipped=3。V104 起本机口径为 2444 / skipped 0（本批净增 29 例，登记为 D21 尚未上云）。V105 起本机口径为 2459 / skipped 0（py3.11，本批净增 15 例，登记为 D22 尚未上云）。V106 起本机口径为 2471 / skipped 0（py3.11，本批净增 12 例，登记为 D23 尚未上云）。 V109 起本机口径为 2525 / skipped 0（py3.11，本批净增 54 例，登记为 D24 尚未上云）。 V111 起本机口径为 2560 / skipped 0（py3.13，本批净增 35 例 test_v111_lingua_fed，登记为 D25 尚未上云）。 V108 起本机口径为 2587 / skipped 0（py3.13，本批净增 15 例，登记为 D27 尚未上云）。",
+  "batch": "V108-段2",
+  "caliber_note": "本注册簿登记「环境与环境之间的差异」，与 claims_registry 的 ledger_sources（账与账一致）不相交。云端值是执行端对账时登记的实测值，闸不联网不读 CI 日志。V89 起本机口径按程序化 result.skipped 实测（2415 / skipped 0），不再沿用 V88 的 skipped=3。V104 起本机口径为 2444 / skipped 0（本批净增 29 例，登记为 D21 尚未上云）。V105 起本机口径为 2459 / skipped 0（py3.11，本批净增 15 例，登记为 D22 尚未上云）。V106 起本机口径为 2471 / skipped 0（py3.11，本批净增 12 例，登记为 D23 尚未上云）。 V109 起本机口径为 2525 / skipped 0（py3.11，本批净增 54 例，登记为 D24 尚未上云）。 V111 起本机口径为 2560 / skipped 0（py3.13，本批净增 35 例 test_v111_lingua_fed，登记为 D25 尚未上云）。 V108 起本机口径为 2587 / skipped 0（py3.13，本批净增 15 例，登记为 D27 尚未上云）。 V108-段2 起本机口径为 2602 / skipped 0（py3.13，本批净增 15 例 test_engine_alignment，登记为 D29 尚未上云）。 V108-段2 起本机口径为 2602 / skipped 0（py3.13，本批净增 15 例 test_engine_alignment，登记为 D29 尚未上云）。 V108-段2 起本机口径为 2602 / skipped 0（py3.13，本批净增 15 例 test_engine_alignment，登记为 D29 尚未上云）。",
   "entries": [
     {
       "caliber_note": "v70:26 是 HAVE_SITE 模块级探测因子（装饰器 L321 的判据来源），非独立跳过点；v72:291 是 setUpClass 抛 SkipTest → skip 记 1、类内 5 个 test 不计入 Ran，这是云端 Ran 少 5 的全部来源",
@@ -213,7 +213,7 @@
       "title": "解释器矩阵：本机 3.13.14 vs CI 3.8 / 3.10 / 3.12"
     },
     {
-      "caliber_note": "V111 本机 2560/0/2560 对云端 2177/33/2144；ran −383 / executed −416 / skip +33，其中 D01 −5、D04 skip+3、D15 −103、D17 −43、D18 −46、D19 −18、D20 −23、D21 −29、D22 −15、D23 −12、D24 −54、D25 −35（合计 −383）；V116 本机 2572/0/2572 对云端 2177/33/2144，ran −395 / executed −428 / skip +33，新增 D26 −12（MNEMO 12 例尚未上云），合计 −395。；V108 本机 2587/0/2587 对云端 2177/33/2144，ran −410 / executed −443 / skip +33，新增 D27 −15（ssyd 支撑层 15 例尚未上云），合计 −410。",
+      "caliber_note": "V111 本机 2560/0/2560 对云端 2177/33/2144；ran −383 / executed −416 / skip +33，其中 D01 −5、D04 skip+3、D15 −103、D17 −43、D18 −46、D19 −18、D20 −23、D21 −29、D22 −15、D23 −12、D24 −54、D25 −35（合计 −383）；V116 本机 2572/0/2572 对云端 2177/33/2144，ran −395 / executed −428 / skip +33，新增 D26 −12（MNEMO 12 例尚未上云），合计 −395。；V108 本机 2587/0/2587 对云端 2177/33/2144，ran −410 / executed −443 / skip +33，新增 D27 −15（ssyd 支撑层 15 例尚未上云），合计 −410。；V108-段2 本机 2602/0/2602 对云端 2177/33/2144，ran −425 / executed −458 / skip +33，新增 D29 −15（三引擎对齐守卫 15 例尚未上云），合计 −425。；V108-段2 本机 2602/0/2602 对云端 2177/33/2144，ran −425 / executed −458 / skip +33，新增 D29 −15（三引擎对齐守卫 15 例尚未上云），合计 −425。；V108-段2 本机 2602/0/2602 对云端 2177/33/2144，ran −425 / executed −458 / skip +33，新增 D29 −15（三引擎对齐守卫 15 例尚未上云），合计 −425。",
       "cloud": {
         "evidence": "CI run 43643023044 · py3.12 job 132594550352 日志 Ran 2177 / skipped 33；py3.10 132594550278 / py3.8 132594550080 同值（三 job success）",
         "executed": 2144,
@@ -222,7 +222,7 @@
       },
       "dimension": "parity_main_suite",
       "gap": {
-        "executed_diff": -443,
+        "executed_diff": -458,
         "explained_by": [
           "D01",
           "D04",
@@ -237,26 +237,27 @@
           "D24",
           "D25",
           "D26",
-          "D27"
+          "D27",
+          "D29"
         ],
-        "ran_diff": -410,
+        "ran_diff": -425,
         "skip_diff": 33
       },
       "guards": [],
       "id": "D08",
       "local": {
-        "evidence": "本机 python -m unittest discover -s tests 实测（V108 NEIKE 支撑层收口：Ran 2587 / skipped 0，py3.13；含 ssyd 三态支撑层 15 例 test_ssyd_chronic_engine）",
-        "executed": 2587,
-        "ran": 2587,
+        "evidence": "本机 python -m unittest discover -s tests 实测（V108-段2 家族融合：Ran 2602 / skipped 0，py3.13；含 test_engine_alignment 三引擎对齐守卫 15 例）",
+        "executed": 2602,
+        "ran": 2602,
         "skipped": 0
       },
       "local_delta": {
         "added": 15,
-        "batch": "V108",
+        "batch": "V108-段2",
         "evidence": "reports/v108_receipt.json",
-        "from": 2572,
-        "note": "本机全量 discover 2587 = 2572 + ssyd 支撑层 15 例；头条回读式刷新（禁写死），差值挂本批回执引证闭环。",
-        "to": 2587
+        "from": 2587,
+        "note": "本机全量 discover 2602 = 2587 + 三引擎对齐守卫 15 例；头条回读式刷新（禁写死），差值挂本批回执引证闭环。",
+        "to": 2602
       },
       "measured_at": "2026-12-11",
       "risk_tier": "fast",
@@ -809,7 +810,7 @@
       ],
       "id": "D28",
       "local": {
-        "evidence": "宿主仓 SHA256SUMS 504 零失配；红例为 test_dual_sync.test_10_dual_doc_verdict_and_counts、test_ivsa_recon.test_02_ivsa_sums_91、test_09_recon_all_green，根因 ivsa/eda_pipeline.py 工作区 +6/-3 未提交改动。",
+        "evidence": "宿主仓 SHA256SUMS 506 零失配；红例为 test_dual_sync.test_10_dual_doc_verdict_and_counts、test_ivsa_recon.test_02_ivsa_sums_91、test_09_recon_all_green，根因 ivsa/eda_pipeline.py 工作区 +6/-3 未提交改动。",
         "value": "present"
       },
       "measured_at": "2026-12-11",
@@ -819,6 +820,34 @@
       "status": "closed_local_commit",
       "suite": "contract",
       "title": "ivsa 远程仓 eda_pipeline.py 预存工作区改动致契约套 3 例红（非本批引入）"
+    },
+    {
+      "batch": "V108-段2",
+      "caliber_note": "V108-段2 新增 15 例（tests/test_engine_alignment.py，三引擎家族对齐守卫）仅在本机；推送前云端不得假装已跑。关闭条件 = CI 日志 Ran ≥ 2602。",
+      "cloud": {
+        "evidence": "本批尚未推送，云端口径仍为前批 2177",
+        "value": "pending"
+      },
+      "dimension": "batch_not_yet_on_cloud",
+      "guards": [],
+      "id": "D29",
+      "local": {
+        "evidence": "本机 2602 = V108 2587 + V108-段2 test_engine_alignment 15（Ran 2602 OK，py3.13，skipped 0 / failures 0）",
+        "value": "present"
+      },
+      "measured_at": "2026-12-11",
+      "not_discovered": {
+        "cloud": 15,
+        "local": 0
+      },
+      "risk_tier": "fast",
+      "skip_attributed": {
+        "cloud": 0,
+        "local": 0
+      },
+      "status": "open_pending_cloud_sync",
+      "suite": "main",
+      "title": "本批 V108-段2 家族融合 15 例尚未上云（待 CI 回读后关闭）"
     }
   ],
   "measurement_protocol": {
@@ -837,5 +866,5 @@
     "simulation": "本机云端条件模拟（v80_cloud_sim2.py：patch os.path.isdir/exists 判 F 盘与客仓/交付包不存在）"
   },
   "schema": "ENV-DELTA-REGISTRY-v1",
-  "self_digest": "1bafedfff04f0e6b"
+  "self_digest": "d03556a4b5558de3"
 }
