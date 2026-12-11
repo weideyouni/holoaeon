@@ -1,18 +1,18 @@
 {
   "receipt_id": "FIVE-SITE-HOLOAEON-20261211",
   "date": "2026-12-11",
-  "built_at": "2026-12-11T19:00:48+08:00",
+  "built_at": "2026-12-11T19:02:12+08:00",
   "seal": "潮起开门，潮落闭嘴",
   "signature": "桃花庵出品｜中科国度",
   "doc_version": "0.9.108",
   "authoritative_source": "S1_local: F:\\doubaowork\\holoaeon（本地唯一写源，单向）",
-  "head": "dd5dcb32d0ca",
-  "head_full": "dd5dcb32d0ca2d3045451f69f69e6c966ed6a41a",
+  "head": "a429a95b761f",
+  "head_full": "a429a95b761f34409ad9041a631542993211f8c2",
   "status": "SUCCESS",
   "sites": {
-    "S1_local": "dd5dcb32d0ca2d3045451f69f69e6c966ed6a41a",
+    "S1_local": "a429a95b761f34409ad9041a631542993211f8c2",
     "S2_gitee": {
-      "remote_head": "dd5dcb32d0ca2d3045451f69f69e6c966ed6a41a",
+      "remote_head": "a429a95b761f34409ad9041a631542993211f8c2",
       "verified": true,
       "pushed": true,
       "token_source": "file:~/.gitee_token",
@@ -21,7 +21,7 @@
       "force_push": false
     },
     "S3_github": {
-      "remote_head": "dd5dcb32d0ca2d3045451f69f69e6c966ed6a41a",
+      "remote_head": "a429a95b761f34409ad9041a631542993211f8c2",
       "verified": true,
       "pushed": true,
       "token_source": "file:~/.github_token",
@@ -47,7 +47,7 @@
       "repo_type": "model",
       "account": "weideyouni",
       "remote_files": 843,
-      "model_sha": "008090accffee81d2ec9c16db9d920b193b991b3",
+      "model_sha": "e80611cba37ea5b138473d559a1592b2d8bac638",
       "mismatch": [],
       "token_source": "file:~/.hf_token",
       "token_mask": "****zgXR",
@@ -66,6 +66,16 @@
           "base": "ba10a75a35dbab9429295a3c8870fe0e85344584",
           "head": "HEAD",
           "uploaded": 8
+        },
+        {
+          "base": "ba10a75a35dbab9429295a3c8870fe0e85344584",
+          "head": "HEAD",
+          "uploaded": 8
+        },
+        {
+          "base": "dd5dcb32d0ca2d3045451f69f69e6c966ed6a41a",
+          "head": "HEAD",
+          "uploaded": 4
         }
       ]
     }
