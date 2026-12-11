@@ -2,7 +2,7 @@
   "batch": "V108",
   "date": "2026-12-11",
   "doc_pins": {
-    "claims_registry": "7da62e8f09399fdd",
+    "claims_registry": "8257c12a609369e7",
     "env_delta_registry": "68375097f5ec124c",
     "genome_dna": "ae3b501fdf3c9199",
     "spec_py": "51386b4f582bf0f7",
@@ -90,9 +90,9 @@
     "check_sums": {
       "mismatches": [],
       "ok": true,
-      "total": 506
+      "total": 507
     },
-    "checklist_entries": 506,
+    "checklist_entries": 507,
     "contract_suite": "契约套 tests_contract discover 184：宿主仓 SUMS 504 零失配；余 3 例（test_dual_sync/test_ivsa_recon）为 ivsa 远程仓 ivsa/eda_pipeline.py 预存工作区未提交改动（+6/-3）所致，非本批引入；按零远端纪律不回退、不推送。",
     "genome_dna_gate": "PASS（spec_sha256_measured 51386b4f…，genome_hash 不变）",
     "new_suites": "15/15 OK（test_engine_alignment 三引擎对齐守卫）",

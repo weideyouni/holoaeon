@@ -1,0 +1,170 @@
+{
+  "receipt_id": "FIVE-SITE-HOLOAEON-20261211",
+  "date": "2026-12-11",
+  "built_at": "2026-12-11T18:51:10+08:00",
+  "seal": "潮起开门，潮落闭嘴",
+  "signature": "桃花庵出品｜中科国度",
+  "doc_version": "0.9.108",
+  "authoritative_source": "S1_local: F:\\doubaowork\\holoaeon（本地唯一写源，单向）",
+  "head": "ba10a75a35db",
+  "head_full": "ba10a75a35dbab9429295a3c8870fe0e85344584",
+  "status": "SUCCESS",
+  "sites": {
+    "S1_local": "ba10a75a35dbab9429295a3c8870fe0e85344584",
+    "S2_gitee": {
+      "remote_head": "ba10a75a35dbab9429295a3c8870fe0e85344584",
+      "verified": true,
+      "pushed": true,
+      "token_source": "file:~/.gitee_token",
+      "token_mask": "****2af7",
+      "fast_forward": true,
+      "force_push": false
+    },
+    "S3_github": {
+      "remote_head": "ba10a75a35dbab9429295a3c8870fe0e85344584",
+      "verified": true,
+      "pushed": true,
+      "token_source": "file:~/.github_token",
+      "token_mask": "****bpM1",
+      "fast_forward": true,
+      "force_push": false
+    },
+    "S4_vector_sea": {
+      "archive_dir": "F:\\doubaowork\\vector-sea\\holoaeon-v4-cold-hot-plug",
+      "entries": 293,
+      "dir_files": 293,
+      "sums_74_in_sync": true,
+      "missing": [],
+      "extra": [],
+      "bad_sha256": [],
+      "bad_bytes": [],
+      "dna_package": 28,
+      "dna_repo": 169,
+      "dna_drift": []
+    },
+    "S5_hf": {
+      "repo_id": "weideyouni/holoaeon",
+      "repo_type": "model",
+      "account": "weideyouni",
+      "remote_files": 842,
+      "model_sha": "df391cf43e8b3bf1a04bbc0e7489fa8256223de5",
+      "mismatch": [],
+      "token_source": "file:~/.hf_token",
+      "token_mask": "****zgXR",
+      "mirror_passes": [
+        {
+          "base": "b9d5ac6084947c3f03c16288f38338ed165700de",
+          "head": "HEAD",
+          "uploaded": 77
+        },
+        {
+          "base": "89f06690f94a3b9141edb6a17d54b2b4d4c75623",
+          "head": "HEAD",
+          "uploaded": 1
+        }
+      ]
+    }
+  },
+  "gates": {
+    "unittest_main": "2602 OK（discover，63.9s）",
+    "unittest_contract": "184 OK",
+    "selftest": "26/26 PASS",
+    "v3_gate": "34/34 PASS",
+    "redline": "170 文件 0 违规",
+    "check_sums": "506 条 0 mismatch",
+    "claims_gate": "PASS / mismatch=0",
+    "credential_exclusion": "1085 文件扫描 / 明文命中 0"
+  },
+  "secondary_repos": {
+    "scope_note": "本轮核心仓五地链已追平；次要 aeon 仓仅只读回读，未推送。B5 四仓 lit/qc/qx/edu 远端保留/移除属挂起裁决项。",
+    "held_pending": [
+      {
+        "alias": "polisaeon",
+        "local_head": "6470d50875f8",
+        "gitee": "ssh 公钥拒绝",
+        "origin": "d86f7f9f64e2",
+        "match": false
+      },
+      {
+        "alias": "mirraeon",
+        "local_head": "5a515f7d7c11",
+        "gitee": "no main",
+        "origin": "090bff37e7b5",
+        "match": false
+      },
+      {
+        "alias": "netaeon",
+        "local_head": "2e31371368cd",
+        "gitee": "no main",
+        "origin": "f5ffbb690589",
+        "match": false
+      },
+      {
+        "alias": "forgaeon",
+        "local_head": "0ce3aa42f594",
+        "gitee": "no main",
+        "origin": "no main",
+        "match": false
+      },
+      {
+        "alias": "litaeon",
+        "local_head": "018d6c2280d7",
+        "B5_held": true,
+        "gitee": "b8974e1e8b26",
+        "origin": "b8974e1e8b26",
+        "match": false
+      },
+      {
+        "alias": "eduaeon",
+        "local_head": "2844bb77f4d4",
+        "B5_held": true,
+        "gitee": "no main",
+        "origin": "no main",
+        "match": false
+      },
+      {
+        "alias": "qicangaeon",
+        "local_head": "f9b464919383",
+        "B5_held": true,
+        "origin": "no main",
+        "match": false
+      },
+      {
+        "alias": "qixiaeon",
+        "local_head": "33b1becfd2ea",
+        "B5_held": true,
+        "origin": "no main",
+        "match": false
+      },
+      {
+        "alias": "longaeon",
+        "local_head": "d03b5efcfc9b",
+        "gitee": "e02ddf0d56ba",
+        "github": "e02ddf0d56ba",
+        "match": false
+      },
+      {
+        "alias": "neike1331",
+        "local_head": "78164edea24c",
+        "gitee": "937117dc2195",
+        "origin": "937117dc2195",
+        "match": false
+      },
+      {
+        "alias": "ssyd",
+        "local_head": "ebf6d0210ae9",
+        "gitee": "ebf6d0210ae9",
+        "github": "repo not found",
+        "match": true
+      }
+    ]
+  },
+  "honest_boundaries": [
+    "推送为快进（fast-forward），未使用 --force，未改写任何历史；远端分叉场景回执会 verified=false。",
+    "核心 holoaeon 五地链 S2/S3/S5 已追平本地 ba10a75a；S4 为本地归档清单自洽对账，不产生远端头。",
+    "次要 aeon 仓本轮未推送：远端头与本地不一致，B5 四仓（lit/qc/qx/edu）去留待裁决，执行端不代裁、不冒认同步。",
+    "HF 镜像 weideyouni/holoaeon 历史即 public（private=false），本轮未改可见性；用户锁定的私有偏好针对 vector-sea 仓，vector-sea 保持 Gitee 私有不改开源。",
+    "令牌明文只存本机仓外文件；回执、清单、提交与日志零明文；凭据不入 git 历史。",
+    "运行期日报件 daily_baseline_20261211.md / daily_gate_20261211.json 按既定口径不入册、不推送。"
+  ]
+}
