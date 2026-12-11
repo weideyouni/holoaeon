@@ -1,0 +1,111 @@
+{
+  "batch": "V108",
+  "date": "2026-12-11",
+  "doc_pins": {
+    "claims_registry": "7da62e8f09399fdd",
+    "env_delta_registry": "68375097f5ec124c",
+    "genome_dna": "ae3b501fdf3c9199",
+    "spec_py": "51386b4f582bf0f7",
+    "ssyd_chronic_engine": "b2533e830deb33be",
+    "test_ssyd_chronic_engine": "8795c1d0bab784c3"
+  },
+  "doc_version": "0.9.108",
+  "doc_version_before": "0.9.107",
+  "executor": "doubao mainagent (local windows powershell, py3.13)",
+  "genome_change_class": "governance",
+  "head": "683a9db",
+  "head_full": "683a9db636f2265014de7d7f1e29a1c8eacfb632",
+  "head_note": "R20 在途批提交前基线 HEAD；本回执落册于本批提交，head 为提交前基线 sha（本地闭环，零远端推送）。",
+  "honest_boundaries": [
+    "本批为本地闭环：零 push / fetch / 上传；vector-sea 仓库保持私有。",
+    "支撑层为既有 ssyd_chronic_engine.py 内增量，不新增独立 .py，core_py 保持 169；链位 ring12。",
+    "NEIKE 对齐分数 0.644 为现场回读引用，本引擎不重算；与 LA fusion 0.864 两套口径分离，禁混写 README。",
+    "默认离线 ABSENT；try-import 临时插入 sys.path 后 finally 移除，模块引用不出进程；DEGRADED 显式登记 error.class/error.message。",
+    "v116 回执历史冻结不改；本回执在 claims_gate 中切为现行权威回执（同口径下按 doc_version 最高取），v116 件仅作历史留档。"
+  ],
+  "main_suite_after": {
+    "attribution": "TestNeikeSupport 15 例独立复跑 OK；既有 chronic 61 例全绿不变；SHA256SUMS 504 条零 mismatch。",
+    "before_vs_after": "主套本机全量 discover 2587（2572+15；ssyd 76=61+15；契约套 184）。",
+    "py311": {
+      "errors": null,
+      "failures": null,
+      "ran": null,
+      "rc": null,
+      "skipped": null,
+      "verdict": "unavailable_on_this_machine"
+    },
+    "py313": {
+      "errors": 0,
+      "failures": 0,
+      "ran": 2587,
+      "rc": 0,
+      "skipped": 0,
+      "verdict": "OK"
+    }
+  },
+  "notes": [
+    "口径区分：verification.unittest_main=2587 为本机全量 discover 实测（含 TestNeikeSupport 15 例 test_ssyd_chronic_engine）。",
+    "claims_registry self_digest=72661a7c6c39f711；env_delta_registry 27 条、self_digest=1bafedfff04f0e6b。",
+    "SHA256SUMS 重建 504 条零 mismatch（在册条目哈希重算；回执按历史先例入册）。",
+    "g5 redline_scan 实测 169 文件 0 违规；g3 selftest 26/26；g1 v3_gate 34/34；genome_dna_gate PASS（spec_sha256 51386b4f…，genome_hash 不变）。",
+    "本批零远端推送；老仓 remote 去留待碳基终裁，本端不代裁。"
+  ],
+  "readme": {
+    "en": {
+      "ledger": "Latest V108"
+    },
+    "zh": {
+      "ledger": "最新 V108",
+      "sha16": "ea6550d5ba7cbebb"
+    }
+  },
+  "registration_readback": {
+    "claims_registry_json": {
+      "self_digest": "72661a7c6c39f711"
+    },
+    "env_delta_registry_json": {
+      "entries": 28,
+      "self_digest": "1bafedfff04f0e6b"
+    },
+    "genome_spec_sha256_measured": "51386b4f582bf0f7d130c0d6139b6b7152336e1e3da801a5bfb8057b543a1f48",
+    "ledger_sources_doc_version": {
+      "as_of": "2026-12-11",
+      "observed": "0.9.108"
+    }
+  },
+  "repo": "holoaeon",
+  "repo_path": "F:\\doubaowork\\holoaeon",
+  "schema": "holoaeon.receipt/v1",
+  "spec": {
+    "doc_version": "0.9.108（V108 治理回填；VERSION/MATRIX_ID/RUNTIME_ID/layers/PACK_ORDER 冻结未动；纯标准库零第三方依赖；本机 py3.13 单解释器）",
+    "sha256": "51386b4f582bf0f7d130c0d6139b6b7152336e1e3da801a5bfb8057b543a1f48"
+  },
+  "sub_batch": "批3 基座 ssyd V1.1.0 NEIKE 表典指针支撑层：probe_neike 三态（ENHANCED/ABSENT/DEGRADED）、alignment_registry 只读对齐快照、Engine.run 产出 neike_support 报告块；A 类 3 病种 htn/t2dm/copd 与 25 机制轴对齐指针登记；零表典/零剂量/零诊断复制。",
+  "updated_at": "2026-12-11T00:00:00+08:00",
+  "verification": {
+    "check_sums": {
+      "mismatches": [],
+      "ok": true,
+      "total": 504
+    },
+    "checklist_entries": 504,
+    "contract_suite": "契约套 tests_contract discover 184：宿主仓 SUMS 504 零失配；余 3 例（test_dual_sync/test_ivsa_recon）为 ivsa 远程仓 ivsa/eda_pipeline.py 预存工作区未提交改动（+6/-3）所致，非本批引入；按零远端纪律不回退、不推送。",
+    "genome_dna_gate": "PASS（spec_sha256_measured 51386b4f…，genome_hash 不变）",
+    "new_suites": "15/15 OK（TestNeikeSupport / test_ssyd_chronic_engine）",
+    "redline": 169,
+    "selftest": "26/26 PASS（g3 launch_local selftest 实测复跑）。",
+    "unittest_errors": 0,
+    "unittest_failures": 0,
+    "unittest_main": 2587,
+    "unittest_main_py313": {
+      "failed": 0,
+      "ran": 2587,
+      "rc": 0,
+      "skipped": 0,
+      "verdict": "OK"
+    },
+    "unittest_note": "本机 py3.13 单解释器；全量 discover Ran 2587 OK；TestNeikeSupport 15 例独立复跑 OK；g3 selftest 26/26、g1 v3_gate 34/34 本轮实测复跑。",
+    "unittest_skipped": 0,
+    "v3_gate": "34/34 PASS（g1 v3_gate 实测复跑）。"
+  }
+}

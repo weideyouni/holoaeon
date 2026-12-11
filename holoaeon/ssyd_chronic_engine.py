@@ -23,13 +23,49 @@
 from __future__ import annotations
 
 import hashlib
+import importlib
 import json
+import os
+import sys
 
 SEAL = "潮起开门，潮落闭嘴"
 ENGINE_ID = "SG-SSYD-CHRONIC-ENGINE-ARCH-V1.0"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 EVIDENCE_CLASS = "simulated"
 FINAL_AUTHORITY = "碳基执业医师终裁"
+
+#: NEIKE 表典指针支撑层（V1.1.0）。指针纪律：基座只持有 repo + 包名 + 版本线 +
+#: 行域来源指针，不复制任何表典条目 / 剂量 / 诊断文本；try-import 三态优雅降级。
+NEIKE_SUPPORT = {
+    "layer": "neike_biaodian_pointer",
+    "version": "1.1.0",
+    "repo": "weideyouni/tcm-internal-medicine-king-1331",
+    "package": "runtime_v3.neike1331_runtime",
+    "version_line": "V3.1.0",
+    "states": ("NEIKE_ENHANCED", "NEIKE_ABSENT", "NEIKE_DEGRADED"),
+    "source_domain": "runtime_v3/neike1331_runtime/knowledge.py",
+}
+
+#: A 类 3 病种 → 25 机制慢病相关轴对齐映射（只登记映射指针与对齐分数引用）。
+#: 非 1:1 诊断等价；不含任何表典条目、剂量或诊断结论。
+NEIKE_ALIGNMENT_POINTERS = {
+    "htn": {"mechanism_axes": ("M01", "M04"),
+            "note": "高血压慢病节律 / 经络轴指针；多对多，不落单一诊断"},
+    "t2dm": {"mechanism_axes": ("M05", "M08"),
+             "note": "2 型糖尿病代谢协同 / 运行时轴指针；多对多，不落单一诊断"},
+    "copd": {"mechanism_axes": ("M01", "M07"),
+             "note": "慢阻肺呼吸节律 / 相似性轴指针；多对多，不落单一诊断"},
+}
+
+#: 对齐分数引用：现场回读自 NEIKE `mechanism_alignment.json`；本引擎不重算、不沿用旧值。
+NEIKE_ALIGNMENT_SCORE_REF = 0.644
+NEIKE_ALIGNMENT_SOURCE = "runtime_v3/neike1331_runtime/mechanism_alignment.json"
+#: 25 机制轴合法 id（与 meridian_link.KERNEL_MECHANISMS 同族，本地守子集防越界）。
+_NEIKNOWN_AXES = {
+    "A1", "A2", "X1", "X2", "M01", "M02", "M03", "M04", "M05", "M06", "M07",
+    "M08", "M09", "M10", "M11", "C1", "C2", "R1", "R2", "R3", "R4", "R5",
+    "R6", "R7", "R8",
+}
 
 #: 编排链位置：ring 11 公共卫生慢病引擎之后，ring 12 为世殊医道中西医融合慢病域。
 CHAIN_POSITION = {
@@ -521,6 +557,64 @@ def capacity_plan(population=None, adult35_ratio=None, prevalence=None):
     }
 
 
+def probe_neike(neike_root=None):
+    """try-import NEIKE 运行时，返回三态描述符（零复制、离线、确定性）。
+
+    * ``NEIKE_ABSENT``：未给根目录或包不在位（``ModuleNotFoundError``）；既有路径完全不变。
+    * ``NEIKE_ENHANCED``：包在位且可导入；描述符只带指针元数据，模块引用不出进程。
+    * ``NEIKE_DEGRADED``：包在位但导入失败（非缺失异常），显式登记不静默、不崩。
+    """
+    descriptor = {
+        "state": "NEIKE_ABSENT",
+        "repo": NEIKE_SUPPORT["repo"],
+        "package": NEIKE_SUPPORT["package"],
+        "version_line": NEIKE_SUPPORT["version_line"],
+        "alignment_score_ref": NEIKE_ALIGNMENT_SCORE_REF,
+        "alignment_source": NEIKE_ALIGNMENT_SOURCE,
+        "error": None,
+        "module": None,
+    }
+    if not neike_root or not os.path.isdir(neike_root):
+        return descriptor
+    root = os.path.abspath(neike_root)
+    inserted = root not in sys.path
+    if inserted:
+        sys.path.insert(0, root)
+    try:
+        module = importlib.import_module(NEIKE_SUPPORT["package"])
+    except ModuleNotFoundError:
+        descriptor["state"] = "NEIKE_ABSENT"
+    except Exception as exc:  # 在位但破损 → DEGRADED，显式登记异常类别
+        descriptor["state"] = "NEIKE_DEGRADED"
+        descriptor["error"] = {"class": type(exc).__name__,
+                               "message": str(exc)[:120]}
+    else:
+        descriptor["state"] = "NEIKE_ENHANCED"
+        descriptor["module"] = module
+    finally:
+        if inserted and root in sys.path:
+            sys.path.remove(root)
+    return descriptor
+
+
+def alignment_registry():
+    """A 类 3 病种 × 机制轴对齐指针登记（只读快照，零表典数据）。"""
+    diseases = {}
+    for disease, entry in NEIKE_ALIGNMENT_POINTERS.items():
+        axes = list(entry["mechanism_axes"])
+        diseases[disease] = {
+            "mechanism_axes": axes,
+            "note": entry["note"],
+            "known_axes": all(a in _NEIKNOWN_AXES for a in axes),
+        }
+    return {
+        "source": NEIKE_ALIGNMENT_SOURCE,
+        "alignment_score_ref": NEIKE_ALIGNMENT_SCORE_REF,
+        "rule": "指针登记 + 分数引用；不复制表典，不做剂量/诊断结论",
+        "diseases": diseases,
+    }
+
+
 class Engine:
     """单入口编排：急症 → 风险 → 证候 → 用药 → MDT → 随访。"""
 
@@ -528,7 +622,7 @@ class Engine:
         self.audit = AuditChain()
 
     def run(self, profile, diseases, meds=None, control_ok=True,
-            acute_referral=False, entries=None):
+            acute_referral=False, entries=None, neike=None):
         if not isinstance(profile, dict):
             raise ValueError("profile must be a dict")
         if not diseases:
@@ -556,6 +650,24 @@ class Engine:
                                      "entry_count": len(envelope)})
         self.audit.append("triage", {"e14": triage["e14"], "grade": risk["grade"]})
 
+        neike_desc = neike if isinstance(neike, dict) else probe_neike(None)
+        neike_block = {
+            "state": neike_desc["state"],
+            "pointer": {
+                "repo": NEIKE_SUPPORT["repo"],
+                "package": NEIKE_SUPPORT["package"],
+                "version_line": NEIKE_SUPPORT["version_line"],
+                "source_domain": NEIKE_SUPPORT["source_domain"],
+            },
+            "alignment": {
+                "score_ref": NEIKE_ALIGNMENT_SCORE_REF,
+                "source": NEIKE_ALIGNMENT_SOURCE,
+                "diseases": list(NEIKE_ALIGNMENT_POINTERS),
+            },
+        }
+        if neike_desc["error"]:
+            neike_block["error"] = neike_desc["error"]
+
         report = {
             "engine_id": ENGINE_ID,
             "version": VERSION,
@@ -575,6 +687,7 @@ class Engine:
             "zero_pixels": True,
             "zero_network": True,
             "final_authority": FINAL_AUTHORITY,
+            "neike_support": neike_block,
             "audit_tail": self.audit.tail(),
             "audit_ok": self.audit.verify(),
             "disclaimers": [
@@ -612,5 +725,11 @@ def audit():
         "zero_network": True,
         "evidence_class": EVIDENCE_CLASS,
         "final_authority": FINAL_AUTHORITY,
+        "neike_support": {
+            "version": NEIKE_SUPPORT["version"],
+            "states": list(NEIKE_SUPPORT["states"]),
+            "alignment_score_ref": NEIKE_ALIGNMENT_SCORE_REF,
+            "diseases": list(NEIKE_ALIGNMENT_POINTERS),
+        },
         "seal": SEAL,
     }

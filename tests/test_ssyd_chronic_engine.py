@@ -2,6 +2,8 @@
 """SSYD 慢病管理智能引擎单测（确定性、零网络、零剂量断言）。"""
 import json
 import os
+import sys
+import tempfile
 import unittest
 
 from holoaeon import ssyd_chronic_engine as se
@@ -332,6 +334,133 @@ class TestModuleHygiene(unittest.TestCase):
         self.assertEqual(a["risk_rule_count"], 14)
         self.assertEqual(a["emergency_flags"], sorted(se.EMERGENCY_FLAGS))
         self.assertTrue(a["zero_dose"])
+
+
+class TestNeikeSupport(unittest.TestCase):
+    """批3：NEIKE 表典指针支撑层三态与零复制纪律（V1.1.0）。"""
+
+    def setUp(self):
+        self._saved_modules = dict(sys.modules)
+
+    def tearDown(self):
+        for key in list(sys.modules):
+            if key not in self._saved_modules:
+                del sys.modules[key]
+
+    def _make_synthetic_root(self):
+        root = tempfile.mkdtemp(prefix="neike_synth_")
+        runtime = os.path.join(root, "runtime_v3")
+        pkg = os.path.join(runtime, "neike1331_runtime")
+        os.makedirs(pkg)
+        with open(os.path.join(runtime, "__init__.py"), "w"):
+            pass
+        with open(os.path.join(pkg, "__init__.py"), "w") as f:
+            f.write("KNOWLEDGE = {'pointer': True}\n")
+        self.addCleanup(lambda: __import__("shutil").rmtree(root, ignore_errors=True))
+        return root
+
+    def test_states_enum(self):
+        self.assertEqual(se.NEIKE_SUPPORT["states"],
+                         ("NEIKE_ENHANCED", "NEIKE_ABSENT", "NEIKE_DEGRADED"))
+
+    def test_probe_absent_default(self):
+        d = se.probe_neike(None)
+        self.assertEqual(d["state"], "NEIKE_ABSENT")
+        self.assertIsNone(d["module"])
+        self.assertEqual(d["repo"], se.NEIKE_SUPPORT["repo"])
+
+    def test_probe_absent_missing_root(self):
+        ghost = os.path.join(tempfile.gettempdir(), "neike_ghost_dir_xyz")
+        self.assertEqual(se.probe_neike(ghost)["state"], "NEIKE_ABSENT")
+
+    def test_probe_enhanced_synthetic(self):
+        root = self._make_synthetic_root()
+        d = se.probe_neike(root)
+        self.assertEqual(d["state"], "NEIKE_ENHANCED")
+        self.assertEqual(d["module"].KNOWLEDGE, {"pointer": True})
+        self.assertEqual(d["version_line"], "V3.1.0")
+
+    def test_probe_degraded(self):
+        root = self._make_synthetic_root()
+        original = se.importlib.import_module
+        se.importlib.import_module = lambda *a, **k: (_ for _ in ()).throw(
+            RuntimeError("boom"))
+        try:
+            d = se.probe_neike(root)
+        finally:
+            se.importlib.import_module = original
+        self.assertEqual(d["state"], "NEIKE_DEGRADED")
+        self.assertEqual(d["error"]["class"], "RuntimeError")
+
+    def test_alignment_registry_three_diseases(self):
+        reg = se.alignment_registry()
+        self.assertEqual(set(reg["diseases"]), {"htn", "t2dm", "copd"})
+        for entry in reg["diseases"].values():
+            self.assertTrue(entry["known_axes"])
+
+    def test_alignment_score_ref_and_source(self):
+        reg = se.alignment_registry()
+        self.assertEqual(reg["alignment_score_ref"], 0.644)
+        self.assertTrue(reg["source"].endswith("mechanism_alignment.json"))
+
+    def test_alignment_axes_known(self):
+        reg = se.alignment_registry()
+        for entry in reg["diseases"].values():
+            self.assertTrue(all(a in se._NEIKNOWN_AXES
+                                for a in entry["mechanism_axes"]))
+
+    def test_report_neike_block_absent(self):
+        r = se.Engine().run({"patient_id": "p-001", "sbp": 150, "dbp": 95},
+                            ["htn", "t2dm"])
+        block = r["neike_support"]
+        self.assertEqual(block["state"], "NEIKE_ABSENT")
+        self.assertEqual(block["pointer"]["package"], se.NEIKE_SUPPORT["package"])
+        self.assertEqual(block["alignment"]["diseases"],
+                         ["htn", "t2dm", "copd"])
+
+    def test_report_zero_flags_absent(self):
+        r = se.Engine().run({"patient_id": "p-001", "sbp": 150, "dbp": 95},
+                            ["htn"])
+        self.assertTrue(r["zero_dose"])
+        self.assertTrue(r["zero_diagnosis"])
+        self.assertTrue(r["zero_pixels"])
+        self.assertTrue(r["zero_network"])
+
+    def test_report_block_no_copy_fields(self):
+        r = se.Engine().run({"patient_id": "p-001", "sbp": 150, "dbp": 95},
+                            ["htn"])
+        block = r["neike_support"]
+        self.assertEqual(set(block), {"state", "pointer", "alignment"})
+        self.assertNotIn("table_entries", block)
+        self.assertNotIn("dose", json.dumps(block, ensure_ascii=False).lower())
+
+    def test_enhanced_passed_descriptor(self):
+        desc = {"state": "NEIKE_ENHANCED", "error": None}
+        r = se.Engine().run({"patient_id": "p-001", "sbp": 150, "dbp": 95},
+                            ["htn"], neike=desc)
+        self.assertEqual(r["neike_support"]["state"], "NEIKE_ENHANCED")
+        self.assertTrue(r["zero_dose"])
+
+    def test_deterministic_absent(self):
+        a = json.dumps(se.Engine().run({"patient_id": "p-001"}, ["htn"])["neike_support"],
+                       ensure_ascii=False, sort_keys=True)
+        b = json.dumps(se.Engine().run({"patient_id": "p-001"}, ["htn"])["neike_support"],
+                       ensure_ascii=False, sort_keys=True)
+        self.assertEqual(a, b)
+
+    def test_no_table_data_copied(self):
+        reg = se.alignment_registry()
+        for entry in reg["diseases"].values():
+            blob = json.dumps(entry, ensure_ascii=False).lower()
+            for token in ("mg", "ml", "剂量", "条目"):
+                self.assertNotIn(token, blob)
+
+    def test_audit_support_layer(self):
+        audit = se.audit()
+        self.assertEqual(audit["neike_support"]["version"], "1.1.0")
+        self.assertEqual(len(audit["neike_support"]["states"]), 3)
+        self.assertEqual(audit["neike_support"]["diseases"],
+                         ["htn", "t2dm", "copd"])
 
 
 if __name__ == "__main__":

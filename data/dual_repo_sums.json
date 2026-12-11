@@ -3,7 +3,7 @@
   "evidence_class": "simulated",
   "generated_at": "2026-11-14",
   "holoaeon": {
-    "entries": 500,
+    "entries": 504,
     "exclude_reason": "清单自身与派生件不入清单，避免自指循环；V78b 起另排除 5 条运行期产物（3 未跟踪 + 2 gitignore）",
     "excludes": [
       "SHA256SUMS",
@@ -28,7 +28,7 @@
     ],
     "manifest": "SHA256SUMS",
     "root": "F:/doubaowork/holoaeon",
-    "sums_sha256": "dd16c8947beeaff49c670e47d6ef844889b1b9c5eeecb0fb8dde735480a01828",
+    "sums_sha256": "9905b1847aa748bc945ef68e8c2ee0cc063a084f96bb8f10758dafd6ec2d7c7e",
     "v78b_note": "P0-A：文本文件 LF 归一化口径（CRLF 工作区与 Linux checkout 同清单）；P0-B：运行期产物移出（旧清单 251 条中在列的 5 条）+ 重建只收 git 已跟踪文件（追平 V 系批次新增的已跟踪件），251→332"
   },
   "interface": {
@@ -72,7 +72,7 @@
       "ok": true
     },
     "root": "F:/doubaowork/开源发布_中西医融合康复工程_20261026/integrative-rehab-vsa",
-    "sums_sha256": "9400b4811ab3b4870dc1b29b74dd14f9d74b491759324aa7af53451c58fc73bf"
+    "sums_sha256": "d43eabedfe7f489de45522b83140138dbf73b58a3b7acb07e872100c18477d34"
   },
   "license_layering": {
     "file": "data/许可分层清单.csv",
