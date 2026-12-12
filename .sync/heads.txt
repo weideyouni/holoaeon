@@ -1,0 +1,11 @@
+remote_add_rc=0
+fetch_rc=0
+gitee_head=c70cd080f5a3d939424a68a8d62723ad60dbd9de
+checkout_rc=0
+keep_workflows_rc=0
+commit_rc=1
+push_rc=0
+github_head=c70cd080f5a3d939424a68a8d62723ad60dbd9de
+file_count=1039
+nogithub_count=1034
+object_digest=037648db40fca1b6164759ee0e6d726611565666392e0a4f9f0d1770cf335b96
